@@ -8,7 +8,10 @@ const Footer = () => {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <img src={logo} alt="Z2Infinity" className="h-12" />
+            <div className="flex items-center space-x-3">
+              <img src={logo} alt="Z2Infinity" className="h-12" />
+              <span className="text-2xl font-bold text-primary">Z2Infinity</span>
+            </div>
             <p className="text-sm text-muted-foreground">
               Connecting talent with opportunities for growth and success.
             </p>

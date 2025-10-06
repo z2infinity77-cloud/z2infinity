@@ -22,8 +22,9 @@ const Navigation = () => {
     <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b border-border">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
-          <Link to="/" className="flex items-center space-x-2">
+          <Link to="/" className="flex items-center space-x-3">
             <img src={logo} alt="Z2Infinity Logo" className="h-10 md:h-12" />
+            <span className="text-2xl md:text-3xl font-bold text-primary">Z2Infinity</span>
           </Link>
 
           {/* Desktop Navigation */}
