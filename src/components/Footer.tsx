@@ -10,7 +10,7 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
               <img src={logo} alt="Z2Infinity" className="h-12" />
-              <span className="text-2xl font-bold text-primary">Z2Infinity</span>
+              <span className="text-xl font-bold text-primary">Z2Infinity</span>
             </div>
             <p className="text-sm text-muted-foreground">
               Connecting talent with opportunities for growth and success.
