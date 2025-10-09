@@ -83,7 +83,7 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="font-semibold text-lg text-foreground mb-6 relative">
               Services
-              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-accent to-purple-500 rounded-full"></div>
+              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-peach to-primary rounded-full"></div>
             </h3>
             <ul className="space-y-3 text-muted-foreground">
               <li className="hover:text-primary transition-colors cursor-pointer">Talent Acquisition</li>
@@ -96,7 +96,7 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="font-semibold text-lg text-foreground mb-6 relative">
               Connect
-              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-purple-500 to-primary rounded-full"></div>
+              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-primary to-peach rounded-full"></div>
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Ready to transform your team? Let's start a conversation about your talent needs.

@@ -8,82 +8,96 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
+    /* Professional palette aligned to logo (deep royal blue) */
     --background: 0 0% 100%;
-    --foreground: 240 10% 15%;
+    --foreground: 232 25% 14%; /* neutral slate on white */
 
     --card: 0 0% 100%;
-    --card-foreground: 240 10% 15%;
+    --card-foreground: 219 30% 16%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 15%;
+    --popover-foreground: 219 30% 16%;
 
-    --primary: 240 85% 35%;
+    /* Brand blue ~#1a237e */
+    --primary: 235 66% 30%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 80% 88%;
-    --secondary-foreground: 240 85% 35%;
+    /* Subtle cool-tint surface for sections */
+    --secondary: 235 20% 97%;
+    --secondary-foreground: 232 25% 14%;
 
-    --muted: 220 25% 94%;
-    --muted-foreground: 220 15% 35%;
+    --muted: 220 10% 94%;
+    --muted-foreground: 230 10% 40%;
 
-    --accent: 220 85% 45%;
+    /* Accent shifted to your cool blue scale (#0799ba) */
+    --accent: 191 92.7% 37.8%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84.2% 60.2%;
+    /* Extended brand scale (for badges, charts, subtle stripes) */
+    --brand-deep: 198 100% 29.2%; /* #006895 */
+    --brand-mid: 191 92.7% 37.8%; /* #0799ba (same as accent) */
+    --brand-teal: 185 70% 40.6%;  /* #1fa5b0 */
+    --brand-soft: 169 29.1% 65.7%; /* #8ec1b8 */
+    --neutral-soft: 45 15.8% 85.1%; /* #dfdcd3 */
+    --peach: 28 100% 86%;         /* #FFDAB9 */
+    --peach-soft: 28 100% 94%;   /* soft peach */
+
+    --destructive: 1 52% 36%; /* toned red ~#8a2d2b */
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 20% 85%;
-    --input: 220 20% 85%;
-    --ring: 240 85% 35%;
+    --border: 220 12% 88%;
+    --input: 220 12% 88%;
+    --ring: 235 66% 34%;
 
     --radius: 0.75rem;
 
-    /* Enhanced Brand gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(240 85% 35%) 0%, hsl(220 85% 45%) 50%, hsl(260 70% 50%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 80% 96%) 100%);
-    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(220 25% 98%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(220 85% 45%) 0%, hsl(240 85% 35%) 100%);
+    /* Brand gradients (subtle, executive) */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary) / 0.10) 0%, hsl(var(--accent) / 0.10) 70%, transparent 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 12% 98%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(220 12% 99%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 60%, hsl(var(--brand-teal)) 100%);
+    --gradient-peach: linear-gradient(135deg, hsl(var(--peach-soft)) 0%, hsl(var(--peach)) 100%);
 
-    /* Enhanced Shadows */
-    --shadow-elegant: 0 20px 40px -10px hsl(240 85% 35% / 0.15);
-    --shadow-lg: 0 25px 50px -15px hsl(240 85% 35% / 0.25);
-    --shadow-xl: 0 35px 60px -15px hsl(240 85% 35% / 0.3);
-    --shadow-glow: 0 0 50px hsl(220 85% 45% / 0.3);
+    /* Shadows tuned to navy */
+    --shadow-elegant: 0 12px 24px -8px hsl(235 40% 20% / 0.14);
+    --shadow-lg: 0 18px 36px -12px hsl(235 40% 20% / 0.17);
+    --shadow-xl: 0 24px 48px -16px hsl(235 40% 20% / 0.20);
+    --shadow-glow: 0 0 28px hsl(var(--accent) / 0.18);
 
-    /* Enhanced Transitions */
+    /* Transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     --transition-gentle: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   }
 
   .dark {
-    --background: 240 10% 10%;
-    --foreground: 0 0% 95%;
+    --background: 232 35% 8%;
+    --foreground: 0 0% 96%;
 
-    --card: 240 10% 12%;
-    --card-foreground: 0 0% 95%;
+    --card: 232 30% 10%;
+    --card-foreground: 0 0% 96%;
 
-    --popover: 240 10% 12%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 232 30% 10%;
+    --popover-foreground: 0 0% 96%;
 
-    --primary: 220 70% 50%;
+    --primary: 235 65% 55%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 240 10% 18%;
-    --secondary-foreground: 0 0% 95%;
+    --secondary: 232 22% 14%;
+    --secondary-foreground: 0 0% 96%;
 
-    --muted: 240 10% 18%;
-    --muted-foreground: 220 10% 60%;
+    --muted: 232 16% 22%;
+    --muted-foreground: 220 12% 70%;
 
-    --accent: 220 70% 50%;
+    --accent: 235 60% 60%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 95%;
+    --destructive: 1 52% 36%;
+    --destructive-foreground: 0 0% 96%;
 
-    --border: 240 10% 20%;
-    --input: 240 10% 20%;
-    --ring: 220 70% 50%;
+    --border: 232 16% 24%;
+    --input: 232 16% 24%;
+    --ring: 235 65% 55%;
   }
 }
 
@@ -100,7 +114,24 @@ All colors MUST be HSL.
 
 @layer components {
   .gradient-text {
-    @apply bg-gradient-to-r from-primary via-accent to-purple-600 bg-clip-text text-transparent;
+    /* Professional subtle brand text */
+    background: linear-gradient(90deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Professional badges using new palette */
+  .badge-cool {
+    background: linear-gradient(90deg, hsl(var(--brand-soft) / 0.35) 0%, hsl(var(--accent) / 0.20) 100%);
+    color: hsl(var(--foreground));
+    border: 1px solid hsl(var(--brand-soft));
+  }
+
+  .badge-peach {
+    background: hsl(var(--peach-soft));
+    color: hsl(var(--foreground));
+    border: 1px solid hsl(var(--peach));
   }
 
   .glass-morphism {
@@ -137,14 +168,8 @@ All colors MUST be HSL.
     animation: pulseGlow 2s ease-in-out infinite alternate;
   }
 
-  .hover-lift {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-
-  .hover-lift:hover {
-    transform: translateY(-8px);
-    box-shadow: var(--shadow-xl);
-  }
+  .hover-lift { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .hover-lift:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
 }
 
 @keyframes fadeIn {

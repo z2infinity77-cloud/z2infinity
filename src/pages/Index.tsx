@@ -38,17 +38,17 @@ const Index = () => {
         {/* Hero Section */}
         <section className="relative py-8 md:py-16 lg:py-20 overflow-hidden">
           {/* Background Elements */}
-          <div className="absolute inset-0 pattern-dots opacity-30"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-purple-500/5"></div>
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
-          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-purple-500/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-purple-500/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-8 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-primary/10 to-accent/10 border border-primary/20 mb-6">
+              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-6">
                 <span className="text-sm font-medium gradient-text">✨ Connecting Talent With Opportunities</span>
               </div>
 
@@ -132,15 +132,15 @@ const Index = () => {
                       <div className="w-2 h-2 bg-accent rounded-full"></div>
                       <span className="text-sm font-medium text-accent">Data-Driven</span>
                     </div>
-                    <div className="flex items-center gap-2 px-4 py-2 bg-purple-500/10 rounded-full">
-                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
-                      <span className="text-sm font-medium text-purple-600">Cultural Fit</span>
+                    <div className="flex items-center gap-2 px-4 py-2 bg-accent/10 rounded-full">
+                      <div className="w-2 h-2 bg-accent rounded-full"></div>
+                      <span className="text-sm font-medium text-accent">Cultural Fit</span>
                     </div>
                   </div>
                 </div>
 
                 <div className="relative">
-                  <div className="aspect-square bg-gradient-to-br from-primary/20 via-accent/20 to-purple-500/20 rounded-3xl p-8 animate-pulse-glow">
+                  <div className="aspect-square bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-8 animate-pulse-glow">
                     <div className="w-full h-full bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center">
                       <div className="text-center space-y-4">
                         <div className="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-full mx-auto flex items-center justify-center animate-float">
@@ -161,7 +161,7 @@ const Index = () => {
 
         {/* Services Section */}
         <section className="py-12 md:py-16 relative overflow-hidden">
-          <div className="absolute inset-0 pattern-dots opacity-20"></div>
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="text-center space-y-6 mb-16 animate-fade-in">
@@ -223,17 +223,17 @@ const Index = () => {
         {/* Testimonial Section */}
         <section className="py-12 md:py-16 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
-          <div className="absolute inset-0 pattern-dots opacity-10"></div>
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           {/* Decorative Elements */}
           <div className="absolute top-6 left-8 w-20 h-20 bg-gradient-to-br from-accent/10 to-primary/10 rounded-full animate-float"></div>
-          <div className="absolute bottom-6 right-8 w-16 h-16 bg-gradient-to-br from-primary/10 to-purple-500/10 rounded-full animate-float" style={{animationDelay: '3s'}}></div>
+          <div className="absolute bottom-6 right-8 w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-full animate-float" style={{animationDelay: '3s'}}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto">
               <div className="text-center mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-purple-500/10 to-accent/10 border border-purple-500/20 mb-4">
-                  <span className="text-sm font-medium text-purple-600">Client Success</span>
+                <div className="inline-flex items-center px-4 py-2 rounded-full badge-peach mb-4">
+                  <span className="text-sm font-medium text-accent">Client Success</span>
                 </div>
                 <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
                   What Our
