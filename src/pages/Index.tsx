@@ -57,7 +57,7 @@ const Index = () => {
                 <br />
                 <span className="gradient-text">Talent</span>
                 <br />
-                <span className="text-foreground">With</span>
+                <span className="text-foreground text-4xl md:text-6xl lg:text-7xl">With</span>
                 <br />
                 <span className="gradient-text">Opportunities</span>
               </h1>
