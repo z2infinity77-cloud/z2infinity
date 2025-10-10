@@ -17,7 +17,7 @@ const Footer = () => {
                 <img src={logo} alt="Z2Infinity" className="h-12 transition-transform group-hover:scale-105" />
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
               </div>
-              <span className="text-xl font-bold gradient-text">Z2Infinity</span>
+              <span className="text-xl font-bold text-primary">Z2Infinity</span>
             </div>
             <p className="text-muted-foreground leading-relaxed">
               Connecting talent with opportunities for growth and success. Building bridges between exceptional professionals and forward-thinking organizations.
@@ -83,7 +83,7 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="font-semibold text-lg text-foreground mb-6 relative">
               Services
-              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-peach to-primary rounded-full"></div>
+              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-primary to-accent rounded-full"></div>
             </h3>
             <ul className="space-y-3 text-muted-foreground">
               <li className="hover:text-primary transition-colors cursor-pointer">Talent Acquisition</li>
@@ -96,7 +96,7 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="font-semibold text-lg text-foreground mb-6 relative">
               Connect
-              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-primary to-peach rounded-full"></div>
+              <div className="absolute -bottom-2 left-0 w-8 h-0.5 bg-gradient-to-r from-primary to-accent rounded-full"></div>
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Ready to transform your team? Let's start a conversation about your talent needs.

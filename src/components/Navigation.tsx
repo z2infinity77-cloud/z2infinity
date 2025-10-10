@@ -27,7 +27,7 @@ const Navigation = () => {
               <img src={logo} alt="Z2Infinity Logo" className="h-10 md:h-12 transition-transform group-hover:scale-105" />
               <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
             </div>
-            <span className="text-xl md:text-2xl font-bold gradient-text transition-all group-hover:scale-105">Z2Infinity</span>
+            <span className="text-xl md:text-2xl font-bold text-primary transition-all group-hover:scale-105">Z2Infinity</span>
           </Link>
 
           {/* Desktop Navigation */}

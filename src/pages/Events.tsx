@@ -54,7 +54,7 @@ const Events = () => {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-8 md:py-16 lg:py-20 overflow-hidden">
+        <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
@@ -65,8 +65,8 @@ const Events = () => {
           <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="max-w-5xl mx-auto text-center space-y-8 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-6">
+            <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
+              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-2">
                 <Calendar className="h-4 w-4 mr-2 text-primary" />
                 <span className="text-sm font-medium gradient-text">Join Our Events</span>
               </div>
@@ -196,8 +196,8 @@ const Events = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-peach mb-4">
-                <span className="text-sm font-medium">Stay Connected</span>
+              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                <span className="text-sm font-medium gradient-text">Stay Connected</span>
               </div>
 
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
