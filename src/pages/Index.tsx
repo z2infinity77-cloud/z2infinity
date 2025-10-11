@@ -141,15 +141,16 @@ const Index = () => {
 
                 <div className="relative">
                   <div className="aspect-square bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-8 animate-pulse-glow">
-                    <div className="w-full h-full bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center">
-                      <div className="text-center space-y-4">
-                        <div className="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-full mx-auto flex items-center justify-center animate-float">
-                          <Users className="h-10 w-10 text-white" />
-                        </div>
-                        <div className="space-y-2">
-                          <div className="text-2xl font-bold gradient-text">Expert Team</div>
-                          <div className="text-sm text-muted-foreground">15+ Years Experience</div>
-                        </div>
+                    <div className="w-full h-full bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center overflow-hidden">
+                      <img
+                        src="/src/assets/team meeting -1.png"
+                        alt="Expert Team - 15+ Years Experience"
+                        className="w-full h-full object-cover rounded-2xl"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent rounded-2xl"></div>
+                      <div className="absolute bottom-6 left-6 right-6 text-center space-y-2">
+                        <div className="text-2xl font-bold text-white drop-shadow-lg">Expert Team</div>
+                        <div className="text-sm text-white/90 drop-shadow">15+ Years Experience</div>
                       </div>
                     </div>
                   </div>
@@ -181,30 +182,32 @@ const Index = () => {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
               {services.map((service, index) => (
-                <Card key={index} className="group hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 hover:border-primary/30 animate-slide-up overflow-hidden" style={{animationDelay: `${index * 0.1}s`}}>
-                  <CardContent className="p-8 space-y-6 relative">
-                    <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full"></div>
+                <Card key={index} className="group hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 hover:border-primary/30 animate-slide-up overflow-hidden cursor-pointer" style={{animationDelay: `${index * 0.1}s`}}>
+                  <Link to={`/expertise#${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                    <CardContent className="p-8 space-y-6 relative">
+                      <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full"></div>
 
-                    <div className="relative z-10">
-                      <div className="h-16 w-16 rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-primary/25">
-                        <service.icon className="h-8 w-8 text-primary group-hover:text-accent transition-colors" />
+                      <div className="relative z-10">
+                        <div className="h-16 w-16 rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-primary/25">
+                          <service.icon className="h-8 w-8 text-primary group-hover:text-accent transition-colors" />
+                        </div>
+
+                        <h3 className="text-2xl font-bold text-foreground mt-6 mb-4 group-hover:gradient-text transition-all duration-300">
+                          {service.title}
+                        </h3>
+
+                        <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors">
+                          {service.description}
+                        </p>
                       </div>
 
-                      <h3 className="text-2xl font-bold text-foreground mt-6 mb-4 group-hover:gradient-text transition-all duration-300">
-                        {service.title}
-                      </h3>
-
-                      <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors">
-                        {service.description}
-                      </p>
-                    </div>
-
-                    <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
-                        <ArrowRight className="h-4 w-4 text-white" />
+                      <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
+                          <ArrowRight className="h-4 w-4 text-white" />
+                        </div>
                       </div>
-                    </div>
-                  </CardContent>
+                    </CardContent>
+                  </Link>
                 </Card>
               ))}
             </div>

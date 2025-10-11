@@ -120,7 +120,7 @@ const Expertise = () => {
 
             <div className="space-y-12 max-w-6xl mx-auto">
               {services.map((service, index) => (
-                <Card key={index} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up" style={{animationDelay: `${index * 0.2}s`}}>
+                <Card key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
                   <div className="grid md:grid-cols-3 gap-0">
                     <div className="md:col-span-1 p-8 md:p-12 flex flex-col justify-center bg-gradient-to-br from-primary/5 to-accent/5">
                       <div className="text-center space-y-6">
