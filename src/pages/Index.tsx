@@ -5,6 +5,7 @@ import { ArrowRight, Target, Users, TrendingUp, Award } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
+import teamImage from "@/assets/team meeting -1.png";
 
 const Index = () => {
   const services = [
@@ -143,7 +144,7 @@ const Index = () => {
                   <div className="aspect-square bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-8 animate-pulse-glow">
                     <div className="w-full h-full bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center overflow-hidden">
                       <img
-                        src="/src/assets/team meeting -1.png"
+                        src={teamImage}
                         alt="Expert Team - 15+ Years Experience"
                         className="w-full h-full object-cover rounded-2xl"
                       />
