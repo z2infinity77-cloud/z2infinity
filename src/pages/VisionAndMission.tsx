@@ -1,0 +1,237 @@
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Eye, Target, Heart, Users, Lightbulb, TrendingUp, Award, ArrowRight } from "lucide-react";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
+import SubscribeForm from "@/components/SubscribeForm";
+
+const VisionAndMission = () => {
+  const visionPoints = [
+    {
+      icon: Eye,
+      title: "Trusted Partnership",
+      description: "Build lasting relationships with clients and candidates based on trust, transparency, and mutual success."
+    },
+    {
+      icon: Heart,
+      title: "Talent Development",
+      description: "Foster an environment where talent can thrive and reach their full potential through continuous learning and growth opportunities."
+    },
+    {
+      icon: Lightbulb,
+      title: "Innovation",
+      description: "Embrace cutting-edge technology and innovative recruitment strategies to stay ahead in the evolving talent landscape."
+    },
+    {
+      icon: Users,
+      title: "Inclusive Growth",
+      description: "Create diverse, inclusive workplaces where every individual can contribute meaningfully to organizational success."
+    }
+  ];
+
+  const missionPoints = [
+    {
+      icon: Target,
+      title: "Excellence in Execution",
+      description: "Deliver exceptional recruitment solutions through meticulous attention to detail and unwavering commitment to quality."
+    },
+    {
+      icon: Users,
+      title: "Client-Centric Approach",
+      description: "Understand each client's unique culture and requirements to provide tailored recruitment strategies that drive business success."
+    },
+    {
+      icon: TrendingUp,
+      title: "Continuous Improvement",
+      description: "Constantly evolve our processes, methodologies, and technologies to deliver better outcomes for our clients and candidates."
+    },
+    {
+      icon: Award,
+      title: "Industry Leadership",
+      description: "Set the standard for recruitment excellence and be recognized as the preferred partner for talent acquisition needs."
+    }
+  ];
+
+  const values = [
+    "Integrity & Ethics",
+    "Innovation & Excellence",
+    "Client Satisfaction",
+    "Diversity & Inclusion",
+    "Continuous Learning",
+    "Collaborative Partnership"
+  ];
+
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Navigation />
+
+      <main className="flex-1">
+        {/* Hero Section */}
+        <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
+          {/* Background Elements */}
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
+
+          {/* Floating Elements */}
+          <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+
+          <div className="container mx-auto px-4 relative">
+            <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
+              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-2">
+                <Eye className="h-4 w-4 mr-2 text-primary" />
+                <span className="text-sm font-medium gradient-text">Our Foundation</span>
+              </div>
+
+              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
+                <span className="text-foreground">Vision &</span>
+                <br />
+                <span className="gradient-text">Mission</span>
+              </h1>
+
+              <p className="text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+                Discover our commitment to transforming the talent landscape and building
+                <span className="text-primary font-semibold"> stronger</span> organizations through
+                <span className="text-accent font-semibold"> exceptional talent solutions</span>.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Vision Section */}
+        <section className="py-12 md:py-16 relative overflow-hidden">
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
+
+          <div className="container mx-auto px-4 relative">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center space-y-6 mb-16 animate-fade-in">
+                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                  <Eye className="h-4 w-4 mr-2 text-primary" />
+                  <span className="text-sm font-medium gradient-text">Our Vision</span>
+                </div>
+
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                  Aim to be trusted partners in building a
+                  <span className="gradient-text"> dynamic workplace</span>
+                </h2>
+
+                <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                  where talent thrives and business succeeds.
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-8 mb-16">
+                {visionPoints.map((point, index) => (
+                  <Card key={index} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
+                    <CardContent className="p-8 space-y-6">
+                      <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center shadow-lg">
+                        <point.icon className="h-8 w-8 text-white" />
+                      </div>
+                      <div className="space-y-3">
+                        <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                        <p className="text-lg text-muted-foreground leading-relaxed">
+                          {point.description}
+                        </p>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Mission Section */}
+        <section className="py-12 md:py-16 relative overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
+
+          <div className="container mx-auto px-4 relative">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center space-y-6 mb-16 animate-fade-in">
+                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                  <Target className="h-4 w-4 mr-2 text-primary" />
+                  <span className="text-sm font-medium gradient-text">Our Mission</span>
+                </div>
+
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                  To cultivate a culture of
+                  <span className="gradient-text"> innovation, inclusivity</span> and
+                </h2>
+
+                <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                  collaboration that inspires employees to achieve their best and organizations to reach new heights.
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-8 mb-16">
+                {missionPoints.map((point, index) => (
+                  <Card key={index} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-secondary/20 border border-border/50 animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
+                    <CardContent className="p-8 space-y-6">
+                      <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center shadow-lg">
+                        <point.icon className="h-8 w-8 text-white" />
+                      </div>
+                      <div className="space-y-3">
+                        <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                        <p className="text-lg text-muted-foreground leading-relaxed">
+                          {point.description}
+                        </p>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Values Section */}
+        <section className="py-12 md:py-16 relative overflow-hidden">
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
+
+          <div className="container mx-auto px-4 relative">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center space-y-6 mb-16 animate-fade-in">
+                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                  <Award className="h-4 w-4 mr-2 text-primary" />
+                  <span className="text-sm font-medium gradient-text">Our Values</span>
+                </div>
+
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                  Core
+                  <span className="gradient-text"> Values</span>
+                </h2>
+
+                <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                  The principles that guide every decision and action we take
+                </p>
+              </div>
+
+              <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
+                <CardContent className="p-8 md:p-12">
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {values.map((value, index) => (
+                      <div key={index} className="flex items-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5 hover:from-primary/10 hover:to-accent/10 transition-all duration-300">
+                        <div className="w-3 h-3 bg-gradient-to-r from-primary to-accent rounded-full"></div>
+                        <span className="font-semibold text-foreground">{value}</span>
+                      </div>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
+        <div id="subscribe">
+          <SubscribeForm />
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default VisionAndMission;

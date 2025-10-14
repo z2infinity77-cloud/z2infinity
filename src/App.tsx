@@ -8,6 +8,7 @@ import Events from "./pages/Events";
 import Insights from "./pages/Insights";
 import Expertise from "./pages/Expertise";
 import Consultants from "./pages/Consultants";
+import VisionAndMission from "./pages/VisionAndMission";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ const App = () => (
           <Route path="/insights" element={<Insights />} />
           <Route path="/expertise" element={<Expertise />} />
           <Route path="/consultants" element={<Consultants />} />
+          <Route path="/vision-mission" element={<VisionAndMission />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
