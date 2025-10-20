@@ -228,7 +228,7 @@ const Index = () => {
 
               <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
                 We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.
-                To provide clients with specialized search solutions, ABC has developed expertise in the following industries
+                To provide clients with specialized search solutions, Z2Infinity has developed expertise in the following industries
               </p>
             </div>
 
