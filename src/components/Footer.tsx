@@ -17,7 +17,10 @@ const Footer = () => {
                 <img src={logo} alt="Z2Infinity" className="h-12 transition-transform group-hover:scale-105" />
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
               </div>
-              <span className="text-xl font-bold text-primary">Z2Infinity</span>
+              <div className="flex flex-col">
+                <span className="text-xl font-bold text-primary">Z2Infinity</span>
+                <span className="text-xs font-medium text-primary tracking-wider">MANAGEMENT CONSULTANTS</span>
+              </div>
             </div>
             <p className="text-muted-foreground leading-relaxed">
               Connecting talent with opportunities for growth and success. Building bridges between exceptional professionals and forward-thinking organizations.

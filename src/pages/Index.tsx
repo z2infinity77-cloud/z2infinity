@@ -1,13 +1,20 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Target, Users, TrendingUp, Award } from "lucide-react";
+import { ArrowRight, Target, Users, TrendingUp, Award, ShoppingCart, HardHat, Car, DollarSign, GraduationCap, ShoppingBag, Store, Pill } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/assets/team meeting -1.png";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
+import { useRef } from "react";
 
 const Index = () => {
+  const autoplayRef = useRef(
+    Autoplay({ delay: 3000, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
+
   const services = [
     {
       icon: Target,
@@ -28,6 +35,49 @@ const Index = () => {
       icon: Award,
       title: "Employment Branding",
       description: "Building strong talent brands through strategic PR, advertising, and social media."
+    }
+  ];
+
+  const industrySpecializations = [
+    {
+      icon: ShoppingCart,
+      title: "FMCG",
+      description: "Fast Moving Consumer Goods"
+    },
+    {
+      icon: HardHat,
+      title: "Construction",
+      description: "Construction & Infrastructure"
+    },
+    {
+      icon: Car,
+      title: "Automobile",
+      description: "Automotive & Manufacturing"
+    },
+    {
+      icon: DollarSign,
+      title: "Finance",
+      description: "Banking & Financial Services"
+    },
+    {
+      icon: GraduationCap,
+      title: "Education",
+      description: "Education & Training"
+    },
+    {
+      icon: ShoppingBag,
+      title: "Consumer",
+      description: "Consumer Products & Services"
+    },
+    {
+      icon: Store,
+      title: "Retail",
+      description: "Retail & E-commerce"
+    },
+    {
+      icon: Pill,
+      title: "Pharma",
+      description: "Pharmaceuticals & Healthcare"
     }
   ];
 
@@ -157,6 +207,65 @@ const Index = () => {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Industry Specialisations Section */}
+        <section className="py-12 md:py-16 relative overflow-hidden">
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
+
+          <div className="container mx-auto px-4 relative">
+            <div className="text-center space-y-6 mb-16 animate-fade-in">
+              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                <span className="text-sm font-medium gradient-text">Industry Expertise</span>
+              </div>
+
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                Industry
+                <span className="gradient-text"> Specialisations</span>
+              </h2>
+
+              <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
+                We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.
+                To provide clients with specialized search solutions, ABC has developed expertise in the following industries
+              </p>
+            </div>
+
+            <div className="max-w-6xl mx-auto">
+              <Carousel
+                opts={{
+                  align: "start",
+                  loop: true,
+                }}
+                plugins={[autoplayRef.current]}
+                className="w-full"
+              >
+                <CarouselContent className="-ml-4">
+                  {industrySpecializations.map((industry, index) => (
+                    <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3 xl:basis-1/4">
+                      <Card className="h-full hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up group cursor-pointer" style={{animationDelay: `${index * 0.1}s`}}>
+                        <CardContent className="p-8 text-center space-y-6 flex flex-col items-center justify-center min-h-[200px]">
+                          <div className="w-20 h-20 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
+                            <industry.icon className="h-10 w-10 text-primary group-hover:text-accent transition-colors" />
+                          </div>
+
+                          <div className="space-y-2">
+                            <h3 className="text-2xl font-bold text-foreground group-hover:gradient-text transition-all duration-300">
+                              {industry.title}
+                            </h3>
+                            <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm">
+                              {industry.description}
+                            </p>
+                          </div>
+                        </CardContent>
+                      </Card>
+                    </CarouselItem>
+                  ))}
+                </CarouselContent>
+                <CarouselPrevious className="-left-4" />
+                <CarouselNext className="-right-4" />
+              </Carousel>
             </div>
           </div>
         </section>
