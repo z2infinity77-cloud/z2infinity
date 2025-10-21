@@ -223,7 +223,7 @@ const Index = () => {
 
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
                 Industry
-                <span className="gradient-text"> Specialisations</span>
+                <span className="gradient-text"> Specialization</span>
               </h2>
 
               <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
