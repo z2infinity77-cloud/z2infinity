@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Target, Users, TrendingUp, Award, ShoppingCart, HardHat, Car, DollarSign, GraduationCap, ShoppingBag, Store, Pill } from "lucide-react";
+import { ArrowRight, Target, Users, TrendingUp, Award, Package, Building, Car, Banknote, BookOpen, ShoppingBag, ShoppingCart, Microscope } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import teamImage from "@/assets/team meeting -1.png";
+import teamImage from "@/images/home 7.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -40,44 +40,52 @@ const Index = () => {
 
   const industrySpecializations = [
     {
-      icon: ShoppingCart,
+      icon: Package,
       title: "FMCG",
-      description: "Fast Moving Consumer Goods"
+      description: "Fast Moving Consumer Goods",
+      route: "/industries/fmcg"
     },
     {
-      icon: HardHat,
-      title: "Construction",
-      description: "Construction & Infrastructure"
+      icon: Microscope,
+      title: "Pharma",
+      description: "Pharmaceuticals & Healthcare",
+      route: "/industries/pharma"
     },
     {
-      icon: Car,
-      title: "Automobile",
-      description: "Automotive & Manufacturing"
-    },
-    {
-      icon: DollarSign,
-      title: "Finance",
-      description: "Banking & Financial Services"
-    },
-    {
-      icon: GraduationCap,
+      icon: BookOpen,
       title: "Education",
-      description: "Education & Training"
+      description: "Education & Training",
+      route: "/industries/education"
     },
     {
       icon: ShoppingBag,
       title: "Consumer",
-      description: "Consumer Products & Services"
+      description: "Consumer Products & Services",
+      route: "/industries/consumer"
     },
     {
-      icon: Store,
+      icon: ShoppingCart,
       title: "Retail",
-      description: "Retail & E-commerce"
+      description: "Retail & E-commerce",
+      route: "/industries/retail"
     },
     {
-      icon: Pill,
-      title: "Pharma",
-      description: "Pharmaceuticals & Healthcare"
+      icon: Car,
+      title: "Automobile",
+      description: "Automotive & Manufacturing",
+      route: "/industries/automobile"
+    },
+    {
+      icon: Building,
+      title: "Construction",
+      description: "Construction & Infrastructure",
+      route: "/industries/construction"
+    },
+    {
+      icon: Banknote,
+      title: "Finance",
+      description: "Banking & Financial Services",
+      route: "/industries/finance"
     }
   ];
 
@@ -119,24 +127,17 @@ const Index = () => {
                 <span className="text-accent font-semibold"> success</span>.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">
+              <div className="flex justify-center pt-8">
                 <Button size="lg" asChild className="text-lg px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                   <Link to="/expertise">
                     Learn More
                     <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </Button>
-                <Button size="lg" variant="outline" asChild className="text-lg px-8 py-4 border-2 hover:bg-secondary/50 transition-all duration-300">
-                  <Link to="/consultants">Meet Our Team</Link>
-                </Button>
               </div>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-border/50">
-                <div className="space-y-2">
-                  <div className="text-3xl md:text-4xl font-bold gradient-text">500+</div>
-                  <div className="text-muted-foreground">Successful Placements</div>
-                </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 pt-16 border-t border-border/50">
                 <div className="space-y-2">
                   <div className="text-3xl md:text-4xl font-bold gradient-text">50+</div>
                   <div className="text-muted-foreground">Partner Companies</div>
@@ -198,10 +199,10 @@ const Index = () => {
                         alt="Expert Team - 15+ Years Experience"
                         className="w-full h-full object-cover rounded-2xl"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent rounded-2xl"></div>
-                      <div className="absolute bottom-6 left-6 right-6 text-center space-y-2">
-                        <div className="text-2xl font-bold text-white drop-shadow-lg">Expert Team</div>
-                        <div className="text-sm text-white/90 drop-shadow">15+ Years Experience</div>
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent rounded-2xl"></div>
+                      <div className="absolute bottom-8 left-8 right-8 text-center space-y-2">
+                        <div className="text-3xl font-bold text-white drop-shadow-lg">Expert Team</div>
+                        <div className="text-lg text-white/95 drop-shadow-lg">15+ Years Experience</div>
                       </div>
                     </div>
                   </div>
@@ -244,8 +245,12 @@ const Index = () => {
                 <CarouselContent className="-ml-4">
                   {industrySpecializations.map((industry, index) => (
                     <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3 xl:basis-1/4">
-                      <Card className="h-full hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up group cursor-pointer" style={{animationDelay: `${index * 0.1}s`}}>
-                        <CardContent className="p-8 text-center space-y-6 flex flex-col items-center justify-center min-h-[200px]">
+                      <Link to={industry.route}>
+                        <Card
+                          className="h-full hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up group cursor-pointer"
+                          style={{animationDelay: `${index * 0.1}s`}}
+                        >
+                        <CardContent className="p-8 text-center space-y-6 flex flex-col items-center justify-center min-h-[200px] relative">
                           <div className="w-20 h-20 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
                             <industry.icon className="h-10 w-10 text-primary group-hover:text-accent transition-colors" />
                           </div>
@@ -258,8 +263,16 @@ const Index = () => {
                               {industry.description}
                             </p>
                           </div>
+
+                          {/* Click indicator */}
+                          <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div className="w-6 h-6 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center shadow-lg">
+                              <ArrowRight className="h-3 w-3 text-white" />
+                            </div>
+                          </div>
                         </CardContent>
-                      </Card>
+                        </Card>
+                      </Link>
                     </CarouselItem>
                   ))}
                 </CarouselContent>
@@ -269,6 +282,7 @@ const Index = () => {
             </div>
           </div>
         </section>
+
 
         {/* Services Section */}
         <section className="py-12 md:py-16 relative overflow-hidden">
@@ -333,97 +347,6 @@ const Index = () => {
           </div>
         </section>
 
-        {/* Testimonial Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
-          <div className="absolute inset-0 pattern-dots opacity-5"></div>
-
-          {/* Decorative Elements */}
-          <div className="absolute top-6 left-8 w-20 h-20 bg-gradient-to-br from-accent/10 to-primary/10 rounded-full animate-float"></div>
-          <div className="absolute bottom-6 right-8 w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-full animate-float" style={{animationDelay: '3s'}}></div>
-
-          <div className="container mx-auto px-4 relative">
-            <div className="max-w-5xl mx-auto">
-              <div className="text-center mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <span className="text-sm font-medium gradient-text">Client Success</span>
-                </div>
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-                  What Our
-                  <span className="gradient-text"> Clients Say</span>
-                </h2>
-                <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                  Don't just take our word for it - hear from the organizations we've helped transform
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {/* Main Testimonial */}
-                <Card className="md:col-span-2 lg:col-span-2 hover-lift bg-gradient-to-br from-card via-card to-secondary/20 border border-border/50 shadow-xl animate-slide-up">
-                  <CardContent className="p-8 md:p-12 space-y-6">
-                    <div className="flex text-yellow-500 mb-6">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="h-8 w-8 fill-current" viewBox="0 0 20 20">
-                          <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
-                        </svg>
-                      ))}
-                    </div>
-
-                    <blockquote className="text-2xl md:text-3xl font-medium text-foreground leading-relaxed mb-6">
-                      "A fantastic experience! Their expertise in identifying top talent transformed our team.
-                      The hiring process was smooth and highly effective."
-                    </blockquote>
-
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
-                        <span className="text-white font-semibold text-lg">SC</span>
-                      </div>
-                      <div>
-                        <div className="font-semibold text-foreground">Sarah Chen</div>
-                        <div className="text-muted-foreground">CTO, TechCorp Inc.</div>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-
-                {/* Additional Testimonials */}
-                <div className="space-y-6">
-                  <Card className="hover-lift bg-gradient-to-br from-card to-muted/20 border border-border/50 animate-slide-up" style={{animationDelay: '0.2s'}}>
-                    <CardContent className="p-6 space-y-4">
-                      <div className="flex text-yellow-500 mb-3">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="h-5 w-5 fill-current" viewBox="0 0 20 20">
-                            <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <blockquote className="text-lg text-foreground">
-                        "Outstanding results and professional service. Highly recommend!"
-                      </blockquote>
-                      <div className="text-sm text-muted-foreground">— Michael Rodriguez, StartupXYZ</div>
-                    </CardContent>
-                  </Card>
-
-                  <Card className="hover-lift bg-gradient-to-br from-card to-muted/20 border border-border/50 animate-slide-up" style={{animationDelay: '0.4s'}}>
-                    <CardContent className="p-6 space-y-4">
-                      <div className="flex text-yellow-500 mb-3">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="h-5 w-5 fill-current" viewBox="0 0 20 20">
-                            <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <blockquote className="text-lg text-foreground">
-                        "Game-changing partnership. Found perfect candidates quickly."
-                      </blockquote>
-                      <div className="text-sm text-muted-foreground">— Emily Watson, GrowthCo</div>
-                    </CardContent>
-                  </Card>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
 
         <SubscribeForm />
       </main>

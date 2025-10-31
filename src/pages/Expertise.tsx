@@ -177,59 +177,7 @@ const Expertise = () => {
           </div>
         </section>
 
-        {/* Testimonial */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
-          <div className="absolute inset-0 pattern-dots opacity-5"></div>
-
-          {/* Decorative Elements */}
-          <div className="absolute top-8 left-8 w-24 h-24 bg-gradient-to-br from-accent/10 to-primary/10 rounded-full animate-float"></div>
-          <div className="absolute bottom-8 right-8 w-20 h-20 bg-gradient-to-br from-primary/10 to-accent/10 rounded-full animate-float" style={{animationDelay: '3s'}}></div>
-
-          <div className="container mx-auto px-4 relative">
-            <div className="max-w-5xl mx-auto">
-              <div className="text-center mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <span className="text-sm font-medium gradient-text">Client Success</span>
-                </div>
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-                  What Our
-                  <span className="gradient-text"> Clients Say</span>
-                </h2>
-                <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                  Don't just take our word for it - hear from the organizations we've helped transform
-                </p>
-              </div>
-
-              <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-secondary/20 border border-border/50 shadow-xl animate-slide-up">
-                <CardContent className="p-8 md:p-12 space-y-6">
-                  <div className="flex text-yellow-500 mb-6">
-                    {[...Array(5)].map((_, i) => (
-                      <svg key={i} className="h-8 w-8 fill-current" viewBox="0 0 20 20">
-                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
-                      </svg>
-                    ))}
-                  </div>
-
-                  <blockquote className="text-2xl md:text-3xl font-medium text-foreground leading-relaxed mb-6">
-                    "A fantastic experience! Their expertise in identifying top talent transformed our team.
-                    The hiring process was smooth and highly effective."
-                  </blockquote>
-
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
-                      <span className="text-white font-semibold text-lg">SC</span>
-                    </div>
-                    <div>
-                      <div className="font-semibold text-foreground">Sarah Chen</div>
-                      <div className="text-muted-foreground">CTO, TechCorp Inc.</div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-          </div>
-        </section>
+        
 
         <div id="subscribe">
           <SubscribeForm />

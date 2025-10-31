@@ -1,11 +1,11 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Calendar, Clock, MapPin, ArrowRight, Users, Award, TrendingUp } from "lucide-react";
+import { Calendar, Clock, MapPin, ArrowRight, Users, Award, TrendingUp, BookOpen } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 
-const Events = () => {
+const EventsAndInsights = () => {
   const upcomingEvents = [
     {
       title: "Modern Talent Acquisition Strategies",
@@ -28,30 +28,50 @@ const Events = () => {
       attendees: "150+",
       type: "Workshop",
       featured: false
+    }
+  ];
+
+  const articles = [
+    {
+      title: "Effective People Management Strategies",
+      description: "Explore key approaches to leading teams successfully, focusing on talent development, engagement, and retention in modern workplaces.",
+      image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=500&fit=crop",
+      readTime: "5 min read",
+      category: "Management",
+      views: "2.3k",
+      featured: true
+    },
+    {
+      title: "The Future of Talent Acquisition",
+      description: "Discover emerging trends in recruitment and how organizations are adapting to the changing talent landscape with AI and data-driven approaches.",
+      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=500&fit=crop",
+      readTime: "7 min read",
+      category: "Recruitment",
+      views: "1.8k",
+      featured: false
     },
     {
       title: "Building High-Performance Teams",
-      date: "April 12, 2025",
-      time: "1:00 PM - 2:30 PM EST",
-      location: "Online Webinar",
-      description: "Discover proven methods for creating and nurturing teams that consistently deliver exceptional results. Learn about team dynamics and motivation.",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=500&fit=crop",
-      attendees: "300+",
-      type: "Webinar",
+      description: "Learn strategies for creating and nurturing teams that consistently deliver exceptional results through collaboration and innovation.",
+      image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=500&fit=crop",
+      readTime: "6 min read",
+      category: "Team Building",
+      views: "3.1k",
       featured: false
     }
   ];
 
   const stats = [
+    { icon: Calendar, value: "50+", label: "Events Hosted" },
     { icon: Users, value: "500+", label: "Total Attendees" },
-    { icon: Award, value: "50+", label: "Expert Speakers" },
+    { icon: BookOpen, value: "50+", label: "Articles Published" },
     { icon: TrendingUp, value: "95%", label: "Satisfaction Rate" }
   ];
 
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
-      
+
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
@@ -68,23 +88,23 @@ const Events = () => {
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
               <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-2">
                 <Calendar className="h-4 w-4 mr-2 text-primary" />
-                <span className="text-sm font-medium gradient-text">Join Our Events</span>
+                <span className="text-sm font-medium gradient-text">Events & Insights</span>
               </div>
 
               <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Upcoming</span>
+                <span className="text-foreground">Events</span>
                 <br />
-                <span className="gradient-text">Events</span>
+                <span className="gradient-text">& Insights</span>
               </h1>
 
               <p className="text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
-                Join our webinars and workshops to explore effective
-                <span className="text-primary font-semibold"> people management strategies</span> and
-                improve <span className="text-accent font-semibold">team performance</span>.
+                Join our webinars and workshops while exploring the latest strategies in
+                <span className="text-primary font-semibold"> people management</span> and
+                <span className="text-accent font-semibold"> talent development</span>.
               </p>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-border/50">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 pt-16 border-t border-border/50">
                 {stats.map((stat, index) => (
                   <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
                     <div className="flex items-center justify-center mb-2">
@@ -185,6 +205,77 @@ const Events = () => {
           </div>
         </section>
 
+        {/* Insights Section */}
+        <section className="py-12 md:py-16 relative overflow-hidden">
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
+
+          <div className="container mx-auto px-4 relative">
+            <div className="text-center space-y-6 mb-16 animate-fade-in">
+              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                <span className="text-sm font-medium gradient-text">Latest Insights</span>
+              </div>
+
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                Stay
+                <span className="gradient-text"> Informed</span>
+              </h2>
+
+              <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                Discover actionable insights and expert perspectives on modern talent management
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+              {articles.map((article, index) => (
+                <Card key={index} className={`overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up ${article.featured ? 'ring-2 ring-primary/20 shadow-xl' : ''}`} style={{animationDelay: `${index * 0.1}s`}}>
+                  <div className="relative aspect-video overflow-hidden">
+                    <img
+                      src={article.image}
+                      alt={article.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    {article.featured && (
+                      <div className="absolute top-4 left-4">
+                        <div className="px-3 py-1 bg-gradient-to-r from-primary to-accent text-white text-xs font-medium rounded-full">
+                          Featured
+                        </div>
+                      </div>
+                    )}
+                    <div className="absolute top-4 right-4">
+                      <div className="px-3 py-1 bg-white/20 backdrop-blur-sm text-white text-xs font-medium rounded-full">
+                        {article.category}
+                      </div>
+                    </div>
+                    <div className="absolute bottom-4 right-4">
+                      <div className="px-3 py-1 bg-black/50 backdrop-blur-sm text-white text-xs font-medium rounded-full">
+                        {article.views} views
+                      </div>
+                    </div>
+                  </div>
+                  <CardHeader className="pb-4">
+                    <div className="flex items-center justify-between mb-3">
+                      <div className="text-sm text-muted-foreground font-medium">{article.readTime}</div>
+                      <div className="text-xs text-primary font-medium">{article.category}</div>
+                    </div>
+                    <CardTitle className="text-2xl font-bold leading-tight group-hover:gradient-text transition-all duration-300">
+                      {article.title}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground mb-6 leading-relaxed group-hover:text-foreground/80 transition-colors">
+                      {article.description}
+                    </p>
+                    <Button className="bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group/btn w-full">
+                      Read Article
+                      <ArrowRight className="ml-2 h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
+                    </Button>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* CTA Section */}
         <section className="py-12 md:py-16 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
@@ -201,12 +292,12 @@ const Events = () => {
               </div>
 
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-                Don't Miss Our
-                <span className="gradient-text"> Next Event</span>
+                Don't Miss Our Next
+                <span className="gradient-text"> Event or Insight</span>
               </h2>
 
               <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-                Subscribe to stay updated on all upcoming webinars and workshops.
+                Subscribe to stay updated on all upcoming webinars, workshops, and the latest insights in people management.
                 Be the first to know about new opportunities to grow your skills.
               </p>
 
@@ -230,4 +321,4 @@ const Events = () => {
   );
 };
 
-export default Events;
+export default EventsAndInsights;
