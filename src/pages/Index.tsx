@@ -5,7 +5,7 @@ import { ArrowRight, Target, Users, TrendingUp, Award, Package, Building, Car, B
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import teamImage from "@/images/home 7.jpg";
+import teamImage from "@/images/team 3.jpeg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -83,7 +83,7 @@ const Index = () => {
     },
     {
       icon: Banknote,
-      title: "Finance",
+      title: "Financial Services",
       description: "Banking & Financial Services",
       route: "/industries/finance"
     }

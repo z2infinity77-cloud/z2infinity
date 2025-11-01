@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
-import educationImage from "@/images/eduction 1.jpg";
+import educationImage from "@/images/education 3.jpeg";
 
 const Education = () => {
   const content = `The education industry is a vast and dynamic sector that includes organizations and businesses dedicated to providing products and services that support teaching and learning at all levels—from early childhood education to higher education and lifelong learning. It encompasses both public and private institutions such as schools, colleges, and universities, as well as companies that offer educational technology, training, and support services. Key components of the industry include educational institutions (public and private K–12 schools, charter schools, community colleges, universities, and vocational centers), supplemental education services (such as tutoring centers, test preparation providers, and after-school programs), and products ranging from traditional textbooks and school supplies to digital tools like educational software and online learning platforms. A particularly fast-growing segment is educational technology (EdTech), which provides software, hardware, and online platforms to facilitate learning, communication, and administration in educational environments. Additionally, the sector involves government bodies that regulate and oversee educational standards, as well as corporate and professional development programs that enhance workforce skills through training and executive education.

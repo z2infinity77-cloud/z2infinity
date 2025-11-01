@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
-import retailImage from "@/images/retail 1.jpg";
+import retailImage from "@/images/retail 3.jpeg";
 
 const Retail = () => {
   const content = `The retail industry consists of businesses that sell goods and services directly to consumers for personal use. It spans a variety of channels, including physical stores (ranging from small shops to large malls) and online platforms, and covers key activities such as marketing, inventory management, and customer service. Retailers may operate through brick-and-mortar locations, online stores, or a combination of both, catering to diverse consumer preferences and lifestyles.

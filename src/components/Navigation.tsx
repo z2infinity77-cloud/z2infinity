@@ -19,7 +19,7 @@ const Navigation = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-lg supports-[backdrop-filter]:bg-background/80 border-b border-border/50 shadow-sm">
+    <nav className="sticky top-0 z-50 bg-background backdrop-blur-lg supports-[backdrop-filter]:bg-background/90 border-b border-border/50 shadow-sm">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link to="/" className="flex items-center space-x-3 group">
@@ -67,7 +67,7 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden py-4 animate-fade-in bg-gradient-to-b from-background/95 to-muted/30 backdrop-blur-lg border-t border-border/50">
+          <div className="md:hidden py-4 animate-fade-in bg-gradient-to-b from-[hsl(var(--background)/0.95)] to-[hsl(var(--background)/0.75)] backdrop-blur-lg border-t border-border/50">
             <div className="flex flex-col space-y-2">
               {navItems.map((item) => (
                 <Link

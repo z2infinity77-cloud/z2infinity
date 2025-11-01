@@ -9,7 +9,7 @@ All colors MUST be HSL.
 @layer base {
   :root {
     /* Professional palette aligned to logo (deep royal blue) */
-    --background: 0 0% 100%;
+    --background: 220 5% 88%; /* #dedfe1 as dominant site background */
     --foreground: 232 25% 14%; /* neutral slate on white */
 
     --card: 0 0% 100%;
@@ -29,15 +29,14 @@ All colors MUST be HSL.
     --muted: 220 10% 94%;
     --muted-foreground: 230 10% 40%;
 
-    /* Accent shifted to your cool blue scale (#0799ba) */
-    --accent: 191 92.7% 37.8%;
+    /* Accent aligned to brand blue (brighter royal blue) */
+    --accent: 225 80% 50%; /* vivid royal blue */
     --accent-foreground: 0 0% 100%;
 
-    /* Extended brand scale (for badges, charts, subtle stripes) */
-    --brand-deep: 198 100% 29.2%; /* #006895 */
-    --brand-mid: 191 92.7% 37.8%; /* #0799ba (same as accent) */
-    --brand-teal: 185 70% 40.6%;  /* #1fa5b0 */
-    --brand-soft: 169 29.1% 65.7%; /* #8ec1b8 */
+    /* Extended brand scale (all blues around #1b1b7e) */
+    --brand-deep: 230 75% 28%;   /* deep navy */
+    --brand-mid: 225 80% 50%;    /* matches accent */
+    --brand-soft: 225 40% 70%;   /* soft blue for subtle fills */
     --neutral-soft: 45 15.8% 85.1%; /* #dfdcd3 */
     --peach: 28 100% 86%;         /* #FFDAB9 */
     --peach-soft: 28 100% 94%;   /* soft peach */
@@ -47,7 +46,7 @@ All colors MUST be HSL.
 
     --border: 220 12% 88%;
     --input: 220 12% 88%;
-    --ring: 235 66% 34%;
+    --ring: 230 70% 40%;
 
     --radius: 0.75rem;
 
@@ -55,7 +54,7 @@ All colors MUST be HSL.
     --gradient-hero: linear-gradient(135deg, hsl(var(--primary) / 0.10) 0%, hsl(var(--accent) / 0.10) 70%, transparent 100%);
     --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 12% 98%) 100%);
     --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(220 12% 99%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 60%, hsl(var(--brand-teal)) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 60%, hsl(var(--brand-mid)) 100%);
     --gradient-peach: linear-gradient(135deg, hsl(var(--peach-soft)) 0%, hsl(var(--peach)) 100%);
 
     /* Shadows tuned to navy */

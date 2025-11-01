@@ -14,12 +14,12 @@ const Consumer = () => {
     <div className="min-h-screen flex flex-col">
       <Navigation />
 
-      <main className="flex-1">
+      <main className="flex-1 bg-background">
         {/* Hero Section */}
         <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--background)/0.60)] via-[hsl(var(--background)/0.30)] to-[hsl(var(--background)/0.20)]"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
