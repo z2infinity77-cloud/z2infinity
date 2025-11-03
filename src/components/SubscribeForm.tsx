@@ -20,14 +20,14 @@ const SubscribeForm = () => {
   };
 
   return (
-    <section className="py-16 bg-primary text-primary-foreground">
+    <section className="py-12 bg-primary text-primary-foreground">
       <div className="container mx-auto px-4">
-        <div className="max-w-2xl mx-auto text-center space-y-6">
-          <Mail className="h-12 w-12 mx-auto opacity-90" />
-          <h2 className="text-3xl md:text-4xl font-bold">
+        <div className="max-w-2xl mx-auto text-center space-y-4">
+          <Mail className="h-10 w-10 mx-auto opacity-90" />
+          <h2 className="text-2xl md:text-3xl font-bold">
             Subscribe for Updates
           </h2>
-          <p className="text-lg opacity-90">
+          <p className="text-base opacity-90">
             Stay informed with the latest insights on talent management and industry trends
           </p>
           <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">

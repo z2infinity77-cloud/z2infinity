@@ -18,7 +18,7 @@ The education industry plays a crucial role in the economic development of both 
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
+        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
@@ -35,23 +35,23 @@ The education industry plays a crucial role in the economic development of both 
                 <span className="text-sm font-medium gradient-text">Education Industry</span>
               </div>
 
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-foreground">Education</span>
                 <br />
                 <span className="gradient-text">& Training</span>
               </h1>
 
-              <p className="text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
                 Discover opportunities in India's knowledge economy where
                 <span className="text-primary font-semibold"> learning meets innovation</span> and
                 <span className="text-accent font-semibold"> education transforms lives</span>.
               </p>
 
-              <div className="flex justify-center pt-8">
-                <Button size="lg" asChild className="text-lg px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
+              <div className="flex justify-center pt-6">
+                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                   <Link to="/expertise">
                     Explore Opportunities
-                    <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </Button>
               </div>
@@ -60,7 +60,7 @@ The education industry plays a crucial role in the economic development of both 
         </section>
 
         {/* Content Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
@@ -73,7 +73,7 @@ The education industry plays a crucial role in the economic development of both 
                       <span className="text-sm font-medium gradient-text">Education Industry</span>
                     </div>
 
-                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
+                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                       Education &
                       <span className="gradient-text"> Training</span>
                     </h2>

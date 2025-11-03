@@ -67,7 +67,7 @@ const VisionAndMission = () => {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
+        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
@@ -84,13 +84,13 @@ const VisionAndMission = () => {
                 <span className="text-sm font-medium gradient-text">Our Foundation</span>
               </div>
 
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-foreground">Vision &</span>
                 <br />
                 <span className="gradient-text">Mission</span>
               </h1>
 
-              <p className="text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
                 Discover our commitment to transforming the talent landscape and building
                 <span className="text-primary font-semibold"> stronger</span> organizations through
                 <span className="text-accent font-semibold"> exceptional talent solutions</span>.
@@ -100,7 +100,7 @@ const VisionAndMission = () => {
         </section>
 
         {/* Vision Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
@@ -111,7 +111,7 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Vision</span>
                 </div>
 
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                   Aim to be trusted partners in building a
                   <span className="gradient-text"> dynamic workplace</span>
                 </h2>
@@ -143,7 +143,7 @@ const VisionAndMission = () => {
         </section>
 
         {/* Mission Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
@@ -155,7 +155,7 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Mission</span>
                 </div>
 
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                   To cultivate a culture of
                   <span className="gradient-text"> innovation, inclusivity</span> and
                 </h2>
@@ -187,7 +187,7 @@ const VisionAndMission = () => {
         </section>
 
         {/* Values Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
@@ -198,7 +198,7 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Values</span>
                 </div>
 
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                   Core
                   <span className="gradient-text"> Values</span>
                 </h2>

@@ -95,7 +95,7 @@ const Index = () => {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
+        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
@@ -111,40 +111,40 @@ const Index = () => {
                 <span className="text-sm font-medium gradient-text">✨ Connecting Talent With Opportunities</span>
               </div>
 
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-foreground">Connecting</span>
                 <br />
                 <span className="gradient-text">Talent</span>
                 <br />
-                <span className="text-foreground text-4xl md:text-6xl lg:text-7xl">With</span>
+                <span className="text-foreground text-2xl md:text-3xl lg:text-4xl">With</span>
                 <br />
                 <span className="gradient-text">Opportunities</span>
               </h1>
 
-              <p className="text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
                 We help in seamlessly connecting professionals with the right career opportunities for
                 <span className="text-primary font-semibold"> growth</span> and
                 <span className="text-accent font-semibold"> success</span>.
               </p>
 
-              <div className="flex justify-center pt-8">
-                <Button size="lg" asChild className="text-lg px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
+              <div className="flex justify-center pt-6">
+                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                   <Link to="/expertise">
                     Learn More
-                    <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </Button>
               </div>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 pt-16 border-t border-border/50">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 pt-10 border-t border-border/50">
                 <div className="space-y-2">
-                  <div className="text-3xl md:text-4xl font-bold gradient-text">50+</div>
-                  <div className="text-muted-foreground">Partner Companies</div>
+                  <div className="text-2xl md:text-3xl font-bold gradient-text">50+</div>
+                  <div className="text-sm text-muted-foreground">Partner Companies</div>
                 </div>
                 <div className="space-y-2">
-                  <div className="text-3xl md:text-4xl font-bold gradient-text">98%</div>
-                  <div className="text-muted-foreground">Client Satisfaction</div>
+                  <div className="text-2xl md:text-3xl font-bold gradient-text">98%</div>
+                  <div className="text-sm text-muted-foreground">Client Satisfaction</div>
                 </div>
               </div>
             </div>
@@ -152,7 +152,7 @@ const Index = () => {
         </section>
 
         {/* About Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-grid opacity-20"></div>
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-muted/20 to-transparent"></div>
 
@@ -161,15 +161,15 @@ const Index = () => {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div className="space-y-8">
                   <div className="space-y-4">
-                    <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                       About Our
                       <span className="gradient-text"> Team</span> and
                       <span className="gradient-text"> Approach</span>
                     </h2>
-                    <div className="w-24 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
+                    <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
                   </div>
 
-                  <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
+                  <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
                     At Z2Infinity, we blend deep industry insight, data-driven methodologies, and a keen understanding of cultural fit.
                     We're distinctively designed to meet the evolving demands of both corporates and startups, delivering candidates who
                     not only meet technical requirements but also accelerate business transformation.
@@ -200,9 +200,9 @@ const Index = () => {
                         className="w-full h-full object-cover rounded-2xl"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent rounded-2xl"></div>
-                      <div className="absolute bottom-8 left-8 right-8 text-center space-y-2">
-                        <div className="text-3xl font-bold text-white drop-shadow-lg">Expert Team</div>
-                        <div className="text-lg text-white/95 drop-shadow-lg">15+ Years Experience</div>
+                      <div className="absolute bottom-6 left-6 right-6 text-center space-y-2">
+                        <div className="text-xl font-bold text-white drop-shadow-lg">Expert Team</div>
+                        <div className="text-sm text-white/95 drop-shadow-lg">15+ Years Experience</div>
                       </div>
                     </div>
                   </div>
@@ -213,21 +213,21 @@ const Index = () => {
         </section>
 
         {/* Industry Specialisations Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-6 mb-16 animate-fade-in">
+            <div className="text-center space-y-4 mb-12 animate-fade-in">
               <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
                 <span className="text-sm font-medium gradient-text">Industry Expertise</span>
               </div>
 
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                 Industry
                 <span className="gradient-text"> Specialization</span>
               </h2>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
+              <p className="text-base md:text-lg text-muted-foreground max-w-4xl mx-auto leading-relaxed">
                 We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.
                 To provide clients with specialized search solutions, Z2Infinity has developed expertise in the following industries
               </p>
@@ -250,16 +250,16 @@ const Index = () => {
                           className="h-full hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up group cursor-pointer"
                           style={{animationDelay: `${index * 0.1}s`}}
                         >
-                        <CardContent className="p-8 text-center space-y-6 flex flex-col items-center justify-center min-h-[200px] relative">
-                          <div className="w-20 h-20 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
-                            <industry.icon className="h-10 w-10 text-primary group-hover:text-accent transition-colors" />
+                        <CardContent className="p-6 text-center space-y-4 flex flex-col items-center justify-center min-h-[180px] relative">
+                          <div className="w-16 h-16 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
+                            <industry.icon className="h-8 w-8 text-primary group-hover:text-accent transition-colors" />
                           </div>
 
                           <div className="space-y-2">
-                            <h3 className="text-2xl font-bold text-foreground group-hover:gradient-text transition-all duration-300">
+                            <h3 className="text-lg font-bold text-foreground group-hover:gradient-text transition-all duration-300">
                               {industry.title}
                             </h3>
-                            <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm">
+                            <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-xs">
                               {industry.description}
                             </p>
                           </div>
@@ -285,42 +285,42 @@ const Index = () => {
 
 
         {/* Services Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-6 mb-16 animate-fade-in">
+            <div className="text-center space-y-4 mb-12 animate-fade-in">
               <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-accent/10 to-primary/10 border border-accent/20 mb-4">
                 <span className="text-sm font-medium text-accent">Our Services</span>
               </div>
 
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                 Expertise In
                 <span className="gradient-text"> Talent Management</span>
               </h2>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                 Comprehensive solutions to help organizations build stronger and more adaptable teams
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
               {services.map((service, index) => (
                 <Card key={index} className="group hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 hover:border-primary/30 animate-slide-up overflow-hidden cursor-pointer" style={{animationDelay: `${index * 0.1}s`}}>
                   <Link to={`/expertise#${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                    <CardContent className="p-8 space-y-6 relative">
-                      <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full"></div>
+                    <CardContent className="p-6 space-y-4 relative">
+                      <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full"></div>
 
                       <div className="relative z-10">
-                        <div className="h-16 w-16 rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-primary/25">
-                          <service.icon className="h-8 w-8 text-primary group-hover:text-accent transition-colors" />
+                        <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-primary/25">
+                          <service.icon className="h-6 w-6 text-primary group-hover:text-accent transition-colors" />
                         </div>
 
-                        <h3 className="text-2xl font-bold text-foreground mt-6 mb-4 group-hover:gradient-text transition-all duration-300">
+                        <h3 className="text-lg font-bold text-foreground mt-4 mb-3 group-hover:gradient-text transition-all duration-300">
                           {service.title}
                         </h3>
 
-                        <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors">
+                        <p className="text-sm text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors">
                           {service.description}
                         </p>
                       </div>
@@ -336,11 +336,11 @@ const Index = () => {
               ))}
             </div>
 
-            <div className="text-center mt-16 animate-fade-in" style={{animationDelay: '0.6s'}}>
-              <Button size="lg" asChild className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
+            <div className="text-center mt-12 animate-fade-in" style={{animationDelay: '0.6s'}}>
+              <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                 <Link to="/expertise">
                   View All Services
-                  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </Button>
             </div>

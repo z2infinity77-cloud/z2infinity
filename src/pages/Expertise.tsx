@@ -53,7 +53,7 @@ const Expertise = () => {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
+        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
@@ -70,27 +70,27 @@ const Expertise = () => {
                 <span className="text-sm font-medium gradient-text">Proven Expertise</span>
               </div>
 
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-foreground">Our</span>
                 <br />
                 <span className="gradient-text">Expertise</span>
               </h1>
 
-              <p className="text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
                 Stay informed with industry trends and best practices in managing talent effectively.
                 Our insights help companies build <span className="text-primary font-semibold">stronger</span> and more
                 <span className="text-accent font-semibold"> adaptable teams</span>.
               </p>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-border/50">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12 pt-12 border-t border-border/50">
                 {stats.map((stat, index) => (
                   <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
                     <div className="flex items-center justify-center mb-2">
-                      <stat.icon className="h-8 w-8 text-primary mr-3" />
+                      <stat.icon className="h-6 w-6 text-primary mr-3" />
                     </div>
-                    <div className="text-3xl md:text-4xl font-bold gradient-text">{stat.value}</div>
-                    <div className="text-muted-foreground">{stat.label}</div>
+                    <div className="text-2xl md:text-3xl font-bold gradient-text">{stat.value}</div>
+                    <div className="text-sm text-muted-foreground">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -99,21 +99,21 @@ const Expertise = () => {
         </section>
 
         {/* Services Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-6 mb-16 animate-fade-in">
+            <div className="text-center space-y-4 mb-12 animate-fade-in">
               <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
                 <span className="text-sm font-medium gradient-text">Our Services</span>
               </div>
 
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                 Comprehensive
                 <span className="gradient-text"> Solutions</span>
               </h2>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                 From talent acquisition to employment branding, we offer end-to-end solutions for your HR needs
               </p>
             </div>
@@ -122,23 +122,23 @@ const Expertise = () => {
               {services.map((service, index) => (
                 <Card key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
                   <div className="grid md:grid-cols-3 gap-0">
-                    <div className="md:col-span-1 p-8 md:p-12 flex flex-col justify-center bg-gradient-to-br from-primary/5 to-accent/5">
-                      <div className="text-center space-y-6">
-                        <div className="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center mx-auto shadow-lg">
-                          <service.icon className="h-10 w-10 text-white" />
+                    <div className="md:col-span-1 p-6 md:p-8 flex flex-col justify-center bg-gradient-to-br from-primary/5 to-accent/5">
+                      <div className="text-center space-y-4">
+                        <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center mx-auto shadow-lg">
+                          <service.icon className="h-8 w-8 text-white" />
                         </div>
                         <div className="space-y-2">
-                          <h3 className="text-2xl font-bold gradient-text">{service.title}</h3>
-                          <div className="space-y-1 text-sm text-muted-foreground">
+                          <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
+                          <div className="space-y-1 text-xs text-muted-foreground">
                             <div className="font-semibold text-primary">{service.results}</div>
                             <div>{service.clients}</div>
                           </div>
                         </div>
                       </div>
                     </div>
-                    <div className="md:col-span-2 p-8 md:p-12">
-                      <CardContent className="p-0 space-y-6">
-                        <p className="text-lg text-muted-foreground leading-relaxed">
+                    <div className="md:col-span-2 p-6 md:p-8">
+                      <CardContent className="p-0 space-y-4">
+                        <p className="text-base text-muted-foreground leading-relaxed">
                           {service.description}
                         </p>
 
@@ -168,10 +168,10 @@ const Expertise = () => {
               ))}
             </div>
 
-            <div className="text-center mt-16 animate-fade-in" style={{animationDelay: '0.8s'}}>
-              <Button size="lg" className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
+            <div className="text-center mt-12 animate-fade-in" style={{animationDelay: '0.8s'}}>
+              <Button size="default" className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                 Get Started Today
-                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Button>
             </div>
           </div>

@@ -74,7 +74,7 @@ const EventsAndInsights = () => {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-4 md:py-8 lg:py-10 overflow-hidden">
+        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
@@ -91,13 +91,13 @@ const EventsAndInsights = () => {
                 <span className="text-sm font-medium gradient-text">Events & Insights</span>
               </div>
 
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-foreground">Events</span>
                 <br />
                 <span className="gradient-text">& Insights</span>
               </h1>
 
-              <p className="text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
                 Join our webinars and workshops while exploring the latest strategies in
                 <span className="text-primary font-semibold"> people management</span> and
                 <span className="text-accent font-semibold"> talent development</span>.
@@ -120,7 +120,7 @@ const EventsAndInsights = () => {
         </section>
 
         {/* Events Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
@@ -129,7 +129,7 @@ const EventsAndInsights = () => {
                 <span className="text-sm font-medium text-accent">Featured Events</span>
               </div>
 
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                 Don't Miss These
                 <span className="gradient-text"> Opportunities</span>
               </h2>
@@ -206,7 +206,7 @@ const EventsAndInsights = () => {
         </section>
 
         {/* Insights Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
@@ -215,7 +215,7 @@ const EventsAndInsights = () => {
                 <span className="text-sm font-medium gradient-text">Latest Insights</span>
               </div>
 
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
                 Stay
                 <span className="gradient-text"> Informed</span>
               </h2>
@@ -277,7 +277,7 @@ const EventsAndInsights = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-12 md:py-16 relative overflow-hidden">
+        <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
@@ -291,7 +291,7 @@ const EventsAndInsights = () => {
                 <span className="text-sm font-medium gradient-text">Stay Connected</span>
               </div>
 
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6">
                 Don't Miss Our Next
                 <span className="gradient-text"> Event or Insight</span>
               </h2>

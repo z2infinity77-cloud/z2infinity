@@ -21,15 +21,15 @@ const Navigation = () => {
   return (
     <nav className="sticky top-0 z-50 bg-background backdrop-blur-lg supports-[backdrop-filter]:bg-background/90 border-b border-border/50 shadow-sm">
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-16 md:h-20">
-          <Link to="/" className="flex items-center space-x-3 group">
+        <div className="flex items-center justify-between h-14 md:h-16">
+          <Link to="/" className="flex items-center space-x-2 group">
             <div className="relative">
-              <img src={logo} alt="Z2Infinity Logo" className="h-10 md:h-12 transition-transform group-hover:scale-105" />
+              <img src={logo} alt="Z2Infinity Logo" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
               <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
             </div>
             <div className="flex flex-col">
-              <span className="text-xl md:text-2xl font-bold text-primary transition-all group-hover:scale-105">Z2Infinity</span>
-              <span className="text-xs md:text-sm font-medium text-primary tracking-wider">CONSULTANTS</span>
+              <span className="text-lg md:text-xl font-bold text-primary transition-all group-hover:scale-105">Z2Infinity</span>
+              <span className="text-xs font-medium text-primary tracking-wider">CONSULTANTS</span>
             </div>
           </Link>
 
