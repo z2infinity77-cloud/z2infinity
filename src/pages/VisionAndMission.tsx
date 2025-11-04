@@ -84,8 +84,10 @@ const VisionAndMission = () => {
                 <span className="text-sm font-medium gradient-text">Our Foundation</span>
               </div>
 
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Vision &</span>
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
+                <span className="text-foreground">Vision</span>
+                <br />
+                <span className="gradient-text">&</span>
                 <br />
                 <span className="gradient-text">Mission</span>
               </h1>

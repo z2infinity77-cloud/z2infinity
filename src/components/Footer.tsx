@@ -14,12 +14,12 @@ const Footer = () => {
           <div className="space-y-6 md:col-span-1">
             <div className="flex items-center space-x-3 group">
               <div className="relative">
-                <img src={logo} alt="Z2Infinity" className="h-12 transition-transform group-hover:scale-105" />
+                <img src={logo} alt="Z2Infinity" className="h-16 transition-transform group-hover:scale-105" />
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
               </div>
               <div className="flex flex-col">
-                <span className="text-xl font-bold text-primary">Z2Infinity</span>
-                <span className="text-xs font-medium text-primary tracking-wider">MANAGEMENT CONSULTANTS</span>
+                <span className="text-2xl font-bold text-primary">Z2Infinity</span>
+                <span className="text-sm font-medium text-primary tracking-wider">CONSULTANTS</span>
               </div>
             </div>
             <p className="text-muted-foreground leading-relaxed">

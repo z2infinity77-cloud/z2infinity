@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
-import retailImage from "@/images/retail 3.jpeg";
+import retailImage from "@/images/retail 5.jpeg";
 
 const Retail = () => {
   const content = `The retail industry consists of businesses that sell goods and services directly to consumers for personal use. It spans a variety of channels, including physical stores (ranging from small shops to large malls) and online platforms, and covers key activities such as marketing, inventory management, and customer service. Retailers may operate through brick-and-mortar locations, online stores, or a combination of both, catering to diverse consumer preferences and lifestyles.
@@ -51,7 +51,9 @@ Looking ahead, the future of retail and e-commerce will be define cohesive journ
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-foreground">Retail</span>
                 <br />
-                <span className="gradient-text">& E-commerce</span>
+                <span className="gradient-text">&</span>
+                <br />
+                <span className="gradient-text">E-commerce</span>
               </h1>
 
               <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
@@ -87,8 +89,7 @@ Looking ahead, the future of retail and e-commerce will be define cohesive journ
                     </div>
 
                     <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                      Retail &
-                      <span className="gradient-text"> E-commerce</span>
+                      <span className="text-foreground">Retail</span> <span className="gradient-text">& E-commerce</span>
                     </h2>
                   </div>
 

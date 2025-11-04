@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
-import fmcgImage from "@/images/fmcg 2.jpg";
+import fmcgImage from "@/images/fmcg5.jpeg";
 
 const FMCG = () => {
   const content = `FMCG stands for Fast-Moving Consumer Goods, which are products that sell quickly and at relatively low prices. These include packaged foods, beverages, toiletries, cosmetics, cleaning products, and other everyday household items. The FMCG industry is characterized by high sales volumes, rapid inventory turnover, and a wide variety of products designed to meet diverse consumer needs.

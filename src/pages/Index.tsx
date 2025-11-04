@@ -6,6 +6,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
+import backgroundImage from "@/images/background 2.png";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -96,35 +97,46 @@ const Index = () => {
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
+          {/* Background Image */}
+          <div 
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${backgroundImage})`
+            }}
+          ></div>
+          
+          {/* Dark overlay for professional look and text readability */}
+          <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-slate-900/40 to-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+          
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
           <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
           <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
 
-          <div className="container mx-auto px-4 relative">
+          <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-2">
-                <span className="text-sm font-medium gradient-text">✨ Connecting Talent With Opportunities</span>
+              <div className="inline-flex items-center px-4 py-2 rounded-full bg-black/40 backdrop-blur-md border border-white/30 mb-2 shadow-lg">
+                <span className="text-sm font-medium text-white drop-shadow-md">✨ Connecting Talent With Opportunities</span>
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Connecting</span>
+                <span className="text-white drop-shadow-lg">Connecting</span>
                 <br />
-                <span className="gradient-text">Talent</span>
+                <span className="gradient-text drop-shadow-md">Talent</span>
                 <br />
-                <span className="text-foreground text-2xl md:text-3xl lg:text-4xl">With</span>
+                <span className="text-white text-2xl md:text-3xl lg:text-4xl drop-shadow-lg">With</span>
                 <br />
-                <span className="gradient-text">Opportunities</span>
+                <span className="gradient-text drop-shadow-md">Opportunities</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed font-light drop-shadow-md">
                 We help in seamlessly connecting professionals with the right career opportunities for
-                <span className="text-primary font-semibold"> growth</span> and
-                <span className="text-accent font-semibold"> success</span>.
+                <span className="text-accent font-semibold drop-shadow-md"> growth</span> and
+                <span className="text-primary font-semibold drop-shadow-md"> success</span>.
               </p>
 
               <div className="flex justify-center pt-6">
@@ -137,14 +149,14 @@ const Index = () => {
               </div>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 pt-10 border-t border-border/50">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 pt-10 border-t border-white/30">
                 <div className="space-y-2">
-                  <div className="text-2xl md:text-3xl font-bold gradient-text">50+</div>
-                  <div className="text-sm text-muted-foreground">Partner Companies</div>
+                  <div className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white drop-shadow-lg" style={{ textShadow: '0 0 10px rgba(255, 255, 255, 0.5), 0 0 20px rgba(255, 255, 255, 0.3)' }}>50+</div>
+                  <div className="text-sm text-white font-medium drop-shadow-md">Partner Companies</div>
                 </div>
                 <div className="space-y-2">
-                  <div className="text-2xl md:text-3xl font-bold gradient-text">98%</div>
-                  <div className="text-sm text-muted-foreground">Client Satisfaction</div>
+                  <div className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white drop-shadow-lg" style={{ textShadow: '0 0 10px rgba(255, 255, 255, 0.5), 0 0 20px rgba(255, 255, 255, 0.3)' }}>98%</div>
+                  <div className="text-sm text-white font-medium drop-shadow-md">Client Satisfaction</div>
                 </div>
               </div>
             </div>

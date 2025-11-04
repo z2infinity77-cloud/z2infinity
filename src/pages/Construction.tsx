@@ -40,7 +40,9 @@ Looking ahead, the future of the construction industry is centered on technology
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-foreground">Construction</span>
                 <br />
-                <span className="gradient-text">& Infrastructure</span>
+                <span className="gradient-text">&</span>
+                <br />
+                <span className="gradient-text">Infrastructure</span>
               </h1>
 
               <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
