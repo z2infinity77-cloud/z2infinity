@@ -4,6 +4,7 @@ import { Eye, Target, Heart, Users, Lightbulb, TrendingUp, Award, ArrowRight } f
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
+import visionImage from "@/images/vision 2.png";
 
 const VisionAndMission = () => {
   const visionPoints = [
@@ -67,10 +68,25 @@ const VisionAndMission = () => {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
-          {/* Background Elements */}
+        <section className="relative py-12 md:py-16 lg:py-24 overflow-hidden">
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${visionImage})`,
+              backgroundPosition: "center 35%",
+              backgroundSize: "cover"
+            }}
+          ></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-slate-950/55 via-slate-900/30 to-slate-800/25"></div>
+          <div
+            className="absolute inset-0"
+            style={{
+              background: "radial-gradient(circle at 55% 35%, rgba(255,255,255,0.42) 0%, rgba(15,23,42,0.85) 70%)",
+              mixBlendMode: "screen"
+            }}
+          ></div>
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
@@ -79,23 +95,23 @@ const VisionAndMission = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-2">
-                <Eye className="h-4 w-4 mr-2 text-primary" />
-                <span className="text-sm font-medium gradient-text">Our Foundation</span>
+              <div className="inline-flex items-center px-4 py-2 rounded-full bg-black/30 backdrop-blur-md border border-white/20 mb-2 shadow-lg">
+                <Eye className="h-4 w-4 mr-2 text-white" />
+                <span className="text-sm font-medium text-white drop-shadow-md">Our Foundation</span>
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Vision</span>
+                <span className="text-white drop-shadow-lg">Vision</span>
                 <br />
-                <span className="gradient-text">&</span>
+                <span className="gradient-text drop-shadow-md">&</span>
                 <br />
-                <span className="gradient-text">Mission</span>
+                <span className="gradient-text drop-shadow-md">Mission</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed font-light drop-shadow-md">
                 Discover our commitment to transforming the talent landscape and building
-                <span className="text-primary font-semibold"> stronger</span> organizations through
-                <span className="text-accent font-semibold"> exceptional talent solutions</span>.
+                <span className="text-accent font-semibold"> stronger</span> organizations through
+                <span className="text-primary font-semibold"> exceptional talent solutions</span>.
               </p>
             </div>
           </div>

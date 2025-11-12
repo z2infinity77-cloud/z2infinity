@@ -4,6 +4,7 @@ import { Linkedin, Mail, Users, Award, TrendingUp, ArrowRight, Star } from "luci
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
+import consultantsImage from "@/images/expert 4.png";
 
 const Consultants = () => {
   const consultants = [
@@ -61,10 +62,27 @@ const Consultants = () => {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
-          {/* Background Elements */}
+        <section className="relative py-10 md:py-14 lg:py-20 overflow-hidden">
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{
+            backgroundImage: `url(${consultantsImage})`,
+              backgroundPosition: "center 45%",
+              backgroundSize: "cover"
+          }}
+        ></div>
+
+        {/* Background Elements */}
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/55 via-slate-900/30 to-slate-800/20"></div>
+          <div
+            className="absolute inset-0"
+            style={{
+              background: "radial-gradient(circle at center, rgba(255,255,255,0.45) 0%, rgba(15,23,42,0.75) 65%)",
+              mixBlendMode: "screen"
+            }}
+          ></div>
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
@@ -73,20 +91,20 @@ const Consultants = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-2">
-                <Users className="h-4 w-4 mr-2 text-primary" />
-                <span className="text-sm font-medium gradient-text">Expert Team</span>
+              <div className="inline-flex items-center px-4 py-2 rounded-full bg-white/10 border border-white/30 backdrop-blur-md mb-2 shadow-lg">
+                <Users className="h-4 w-4 mr-2 text-white" />
+                <span className="text-sm font-medium text-white">Expert Team</span>
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Meet Our</span>
+                <span className="text-white">Meet Our</span>
                 <br />
                 <span className="gradient-text">Consultants</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed font-light">
                 Our team of experienced professionals is dedicated to connecting talent with opportunities and
-                helping <span className="text-primary font-semibold">organizations thrive</span>.
+                helping <span className="text-primary font-semibold text-white">organizations thrive</span>.
               </p>
 
               {/* Stats Section */}
@@ -94,10 +112,10 @@ const Consultants = () => {
                 {stats.map((stat, index) => (
                   <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
                     <div className="flex items-center justify-center mb-2">
-                      <stat.icon className="h-8 w-8 text-primary mr-3" />
+                      <stat.icon className="h-8 w-8 text-white mr-3 drop-shadow" />
                     </div>
-                    <div className="text-3xl md:text-4xl font-bold gradient-text">{stat.value}</div>
-                    <div className="text-muted-foreground">{stat.label}</div>
+                    <div className="text-3xl md:text-4xl font-bold text-white drop-shadow-lg">{stat.value}</div>
+                    <div className="text-white/80">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -234,3 +252,5 @@ const Consultants = () => {
 };
 
 export default Consultants;
+
+

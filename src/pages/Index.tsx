@@ -6,7 +6,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
-import backgroundImage from "@/images/background 2.png";
+import backgroundImage from "@/images/background 3.png";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -101,7 +101,8 @@ const Index = () => {
           <div 
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
-              backgroundImage: `url(${backgroundImage})`
+              backgroundImage: `url(${backgroundImage})`,
+              backgroundPosition: "center 10%"
             }}
           ></div>
           
@@ -225,21 +226,21 @@ const Index = () => {
         </section>
 
         {/* Industry Specialisations Section */}
-        <section className="py-8 md:py-12 relative overflow-hidden">
+        <section className="py-6 md:py-8 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-4 mb-12 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                <span className="text-sm font-medium gradient-text">Industry Expertise</span>
+            <div className="text-center space-y-3 mb-8 animate-fade-in">
+              <div className="inline-flex items-center px-3 py-1.5 rounded-full badge-cool mb-3">
+                <span className="text-xs font-medium gradient-text">Industry Expertise</span>
               </div>
 
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                 Industry
                 <span className="gradient-text"> Specialization</span>
               </h2>
 
-              <p className="text-base md:text-lg text-muted-foreground max-w-4xl mx-auto leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground max-w-4xl mx-auto leading-relaxed">
                 We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.
                 To provide clients with specialized search solutions, Z2Infinity has developed expertise in the following industries
               </p>
@@ -254,32 +255,32 @@ const Index = () => {
                 plugins={[autoplayRef.current]}
                 className="w-full"
               >
-                <CarouselContent className="-ml-4">
+                <CarouselContent className="-ml-2 md:-ml-3">
                   {industrySpecializations.map((industry, index) => (
-                    <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3 xl:basis-1/4">
+                    <CarouselItem key={index} className="pl-2 md:pl-3 basis-1/2 md:basis-1/3 lg:basis-1/4">
                       <Link to={industry.route}>
                         <Card
                           className="h-full hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up group cursor-pointer"
                           style={{animationDelay: `${index * 0.1}s`}}
                         >
-                        <CardContent className="p-6 text-center space-y-4 flex flex-col items-center justify-center min-h-[180px] relative">
-                          <div className="w-16 h-16 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
-                            <industry.icon className="h-8 w-8 text-primary group-hover:text-accent transition-colors" />
+                        <CardContent className="p-4 md:p-5 text-center space-y-3 flex flex-col items-center justify-center min-h-[150px] md:min-h-[160px] relative">
+                          <div className="w-12 h-12 md:w-14 md:h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
+                            <industry.icon className="h-6 w-6 md:h-7 md:w-7 text-primary group-hover:text-accent transition-colors" />
                           </div>
 
-                          <div className="space-y-2">
-                            <h3 className="text-lg font-bold text-foreground group-hover:gradient-text transition-all duration-300">
+                          <div className="space-y-1">
+                            <h3 className="text-base md:text-lg font-bold text-foreground group-hover:gradient-text transition-all duration-300">
                               {industry.title}
                             </h3>
-                            <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-xs">
+                            <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-xs md:text-sm">
                               {industry.description}
                             </p>
                           </div>
 
                           {/* Click indicator */}
-                          <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <div className="w-6 h-6 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center shadow-lg">
-                              <ArrowRight className="h-3 w-3 text-white" />
+                          <div className="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div className="w-5 h-5 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center shadow-lg">
+                              <ArrowRight className="h-2.5 w-2.5 text-white" />
                             </div>
                           </div>
                         </CardContent>
@@ -288,8 +289,8 @@ const Index = () => {
                     </CarouselItem>
                   ))}
                 </CarouselContent>
-                <CarouselPrevious className="-left-4" />
-                <CarouselNext className="-right-4" />
+                <CarouselPrevious className="-left-3 md:-left-4" />
+                <CarouselNext className="-right-3 md:-right-4" />
               </Carousel>
             </div>
           </div>
