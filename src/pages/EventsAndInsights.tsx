@@ -4,7 +4,7 @@ import { Calendar, Clock, MapPin, ArrowRight, Users, Award, TrendingUp, BookOpen
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import eventImage from "@/images/event 1.png";
+import eventImage from "@/images/insight.png";
 
 const EventsAndInsights = () => {
   const upcomingEvents = [

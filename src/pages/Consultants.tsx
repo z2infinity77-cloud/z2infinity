@@ -4,7 +4,7 @@ import { Linkedin, Mail, Users, Award, TrendingUp, ArrowRight, Star } from "luci
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import consultantsImage from "@/images/expert 4.png";
+import consultantsImage from "@/images/consult 3.png";
 
 const Consultants = () => {
   const consultants = [
