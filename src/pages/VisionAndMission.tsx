@@ -4,7 +4,7 @@ import { Eye, Target, Heart, Users, Lightbulb, TrendingUp, Award, ArrowRight } f
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import visionImage from "@/images/vision 2.png";
+import visionImage from "@/images/vision 3.png";
 
 const VisionAndMission = () => {
   const visionPoints = [

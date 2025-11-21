@@ -4,7 +4,8 @@ import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle, TrendingUp
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import expertImage from "@/images/expert 2.png";
+import expertImage from "@/images/expert 5.png";
+import talentAcquisitionImage from "@/images/talent aqasization.png";
 
 const Expertise = () => {
   const services = [
@@ -64,14 +65,15 @@ const Expertise = () => {
               backgroundSize: "cover"
             }}
           ></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-slate-950/60 via-slate-900/35 to-slate-800/25"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-slate-950/85 via-slate-900/75 to-slate-800/70"></div>
           <div
             className="absolute inset-0"
             style={{
-              background: "radial-gradient(circle at 55% 40%, rgba(255,255,255,0.4) 0%, rgba(15,23,42,0.85) 70%)",
+              background: "radial-gradient(circle at 55% 40%, rgba(255,255,255,0.15) 0%, rgba(15,23,42,0.95) 70%)",
               mixBlendMode: "screen"
             }}
           ></div>
+          <div className="absolute inset-0 bg-black/30"></div>
 
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
@@ -140,18 +142,37 @@ const Expertise = () => {
                 <Card key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
                   <div className="grid md:grid-cols-3 gap-0">
                     <div className="md:col-span-1 p-6 md:p-8 flex flex-col justify-center bg-gradient-to-br from-primary/5 to-accent/5">
-                      <div className="text-center space-y-4">
-                        <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center mx-auto shadow-lg">
-                          <service.icon className="h-8 w-8 text-white" />
-                        </div>
-                        <div className="space-y-2">
-                          <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
-                          <div className="space-y-1 text-xs text-muted-foreground">
-                            <div className="font-semibold text-primary">{service.results}</div>
-                            <div>{service.clients}</div>
+                      {service.title === "Talent Acquisition" ? (
+                        <div className="space-y-4">
+                          <div className="w-full h-48 rounded-xl overflow-hidden bg-white flex items-center justify-center">
+                            <img
+                              src={talentAcquisitionImage}
+                              alt="Talent Acquisition"
+                              className="w-full h-full object-contain"
+                            />
+                          </div>
+                          <div className="text-center space-y-2">
+                            <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
+                            <div className="space-y-1 text-xs text-muted-foreground">
+                              <div className="font-semibold text-primary">{service.results}</div>
+                              <div>{service.clients}</div>
+                            </div>
                           </div>
                         </div>
-                      </div>
+                      ) : (
+                        <div className="text-center space-y-4">
+                          <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center mx-auto shadow-lg">
+                            <service.icon className="h-8 w-8 text-white" />
+                          </div>
+                          <div className="space-y-2">
+                            <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
+                            <div className="space-y-1 text-xs text-muted-foreground">
+                              <div className="font-semibold text-primary">{service.results}</div>
+                              <div>{service.clients}</div>
+                            </div>
+                          </div>
+                        </div>
+                      )}
                     </div>
                     <div className="md:col-span-2 p-6 md:p-8">
                       <CardContent className="p-0 space-y-4">
