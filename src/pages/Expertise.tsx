@@ -6,6 +6,8 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import expertImage from "@/images/expert 5.png";
 import talentAcquisitionImage from "@/images/talent aqasization.png";
+import executiveSearchImage from "@/images/executive.png";
+import recruitmentInsightsImage from "@/images/requireent.png";
 
 const Expertise = () => {
   const services = [
@@ -141,23 +143,30 @@ const Expertise = () => {
               {services.map((service, index) => (
                 <Card key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
                   <div className="grid md:grid-cols-3 gap-0">
-                    <div className="md:col-span-1 p-6 md:p-8 flex flex-col justify-center bg-gradient-to-br from-primary/5 to-accent/5">
+                    <div className={`md:col-span-1 flex flex-col justify-center ${["Talent Acquisition", "Executive Search", "Recruitment Insights"].includes(service.title) ? "" : "p-6 md:p-8 bg-gradient-to-br from-primary/5 to-accent/5"}`}>
                       {service.title === "Talent Acquisition" ? (
-                        <div className="space-y-4">
-                          <div className="w-full h-48 rounded-xl overflow-hidden bg-white flex items-center justify-center">
-                            <img
-                              src={talentAcquisitionImage}
-                              alt="Talent Acquisition"
-                              className="w-full h-full object-contain"
-                            />
-                          </div>
-                          <div className="text-center space-y-2">
-                            <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
-                            <div className="space-y-1 text-xs text-muted-foreground">
-                              <div className="font-semibold text-primary">{service.results}</div>
-                              <div>{service.clients}</div>
-                            </div>
-                          </div>
+                        <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
+                          <img
+                            src={talentAcquisitionImage}
+                            alt="Talent Acquisition"
+                            className="w-full h-full object-cover object-top"
+                          />
+                        </div>
+                      ) : service.title === "Executive Search" ? (
+                        <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
+                          <img
+                            src={executiveSearchImage}
+                            alt="Executive Search"
+                            className="w-full h-full object-cover object-top"
+                          />
+                        </div>
+                      ) : service.title === "Recruitment Insights" ? (
+                        <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
+                          <img
+                            src={recruitmentInsightsImage}
+                            alt="Recruitment Insights"
+                            className="w-full h-full object-cover object-top"
+                          />
                         </div>
                       ) : (
                         <div className="text-center space-y-4">
@@ -166,10 +175,6 @@ const Expertise = () => {
                           </div>
                           <div className="space-y-2">
                             <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
-                            <div className="space-y-1 text-xs text-muted-foreground">
-                              <div className="font-semibold text-primary">{service.results}</div>
-                              <div>{service.clients}</div>
-                            </div>
                           </div>
                         </div>
                       )}
