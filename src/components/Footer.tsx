@@ -114,9 +114,14 @@ const Footer = () => {
 
         <div className="mt-16 pt-8 border-t border-border/50 text-center">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-sm text-muted-foreground">
-              &copy; {new Date().getFullYear()} Z2Infinity. All rights reserved.
-            </p>
+            <div className="space-y-1">
+              <p className="text-sm text-muted-foreground">
+                &copy; {new Date().getFullYear()} Z2Infinity. All rights reserved.
+              </p>
+              <p className="text-xs text-muted-foreground">
+                GST: 07AAEFZ2254R1ZI
+              </p>
+            </div>
             <div className="flex items-center space-x-6 text-xs text-muted-foreground">
               <Link to="#" className="hover:text-primary transition-colors">Privacy Policy</Link>
               <Link to="#" className="hover:text-primary transition-colors">Terms of Service</Link>
