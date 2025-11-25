@@ -93,30 +93,30 @@ const Index = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
-      
+
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
+        <section className="relative min-h-[85vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Image */}
-          <div 
+          <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
               backgroundImage: `url(${backgroundImage})`,
-              backgroundPosition: "center 10%"
+              backgroundPosition: "center center"
             }}
           ></div>
-          
+
           {/* Dark overlay for professional look and text readability */}
           <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-slate-900/40 to-black/50"></div>
           <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
-          
+
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
-          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
 
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
@@ -261,29 +261,29 @@ const Index = () => {
                       <Link to={industry.route}>
                         <Card
                           className="h-full hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up group cursor-pointer"
-                          style={{animationDelay: `${index * 0.1}s`}}
+                          style={{ animationDelay: `${index * 0.1}s` }}
                         >
-                        <CardContent className="p-4 md:p-5 text-center space-y-3 flex flex-col items-center justify-center min-h-[150px] md:min-h-[160px] relative">
-                          <div className="w-12 h-12 md:w-14 md:h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
-                            <industry.icon className="h-6 w-6 md:h-7 md:w-7 text-primary group-hover:text-accent transition-colors" />
-                          </div>
-
-                          <div className="space-y-1">
-                            <h3 className="text-base md:text-lg font-bold text-foreground group-hover:gradient-text transition-all duration-300">
-                              {industry.title}
-                            </h3>
-                            <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-xs md:text-sm">
-                              {industry.description}
-                            </p>
-                          </div>
-
-                          {/* Click indicator */}
-                          <div className="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <div className="w-5 h-5 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center shadow-lg">
-                              <ArrowRight className="h-2.5 w-2.5 text-white" />
+                          <CardContent className="p-4 md:p-5 text-center space-y-3 flex flex-col items-center justify-center min-h-[150px] md:min-h-[160px] relative">
+                            <div className="w-12 h-12 md:w-14 md:h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/25 transition-all duration-300">
+                              <industry.icon className="h-6 w-6 md:h-7 md:w-7 text-primary group-hover:text-accent transition-colors" />
                             </div>
-                          </div>
-                        </CardContent>
+
+                            <div className="space-y-1">
+                              <h3 className="text-base md:text-lg font-bold text-foreground group-hover:gradient-text transition-all duration-300">
+                                {industry.title}
+                              </h3>
+                              <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-xs md:text-sm">
+                                {industry.description}
+                              </p>
+                            </div>
+
+                            {/* Click indicator */}
+                            <div className="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                              <div className="w-5 h-5 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center shadow-lg">
+                                <ArrowRight className="h-2.5 w-2.5 text-white" />
+                              </div>
+                            </div>
+                          </CardContent>
                         </Card>
                       </Link>
                     </CarouselItem>
@@ -319,7 +319,7 @@ const Index = () => {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
               {services.map((service, index) => (
-                <Card key={index} className="group hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 hover:border-primary/30 animate-slide-up overflow-hidden cursor-pointer" style={{animationDelay: `${index * 0.1}s`}}>
+                <Card key={index} className="group hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 hover:border-primary/30 animate-slide-up overflow-hidden cursor-pointer" style={{ animationDelay: `${index * 0.1}s` }}>
                   <Link to={`/expertise#${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                     <CardContent className="p-6 space-y-4 relative">
                       <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full"></div>
@@ -349,7 +349,7 @@ const Index = () => {
               ))}
             </div>
 
-            <div className="text-center mt-12 animate-fade-in" style={{animationDelay: '0.6s'}}>
+            <div className="text-center mt-12 animate-fade-in" style={{ animationDelay: '0.6s' }}>
               <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                 <Link to="/expertise">
                   View All Services

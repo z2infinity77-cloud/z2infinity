@@ -4,7 +4,7 @@ import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle, TrendingUp
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import expertImage from "@/images/expert 5.png";
+import expertImage from "@/images/expert 11.png";
 import talentAcquisitionImage from "@/images/talent aqasization.png";
 import executiveSearchImage from "@/images/executive.png";
 import recruitmentInsightsImage from "@/images/requireent.png";
