@@ -4,11 +4,11 @@ import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle, TrendingUp
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import expertImage from "@/images/expert 11.png";
-import talentAcquisitionImage from "@/images/talent aqasization.png";
-import executiveSearchImage from "@/images/executive.png";
-import recruitmentInsightsImage from "@/images/requireent.png";
-import employmentBrandingImage from "@/images/employment.png";
+import expertImage from "@/images/expert 12.png";
+import talentAcquisitionImage from "@/images/talent aq.png";
+import executiveSearchImage from "@/images/executive search.png";
+import recruitmentInsightsImage from "@/images/requ.png";
+import employmentBrandingImage from "@/images/emplyer brand.png";
 
 const Expertise = () => {
   const services = [
@@ -68,15 +68,8 @@ const Expertise = () => {
               backgroundSize: "cover"
             }}
           ></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-slate-950/85 via-slate-900/75 to-slate-800/70"></div>
-          <div
-            className="absolute inset-0"
-            style={{
-              background: "radial-gradient(circle at 55% 40%, rgba(255,255,255,0.15) 0%, rgba(15,23,42,0.95) 70%)",
-              mixBlendMode: "screen"
-            }}
-          ></div>
-          <div className="absolute inset-0 bg-black/30"></div>
+          {/* Subtle overlay for text readability */}
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-black/30"></div>
 
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
@@ -90,16 +83,16 @@ const Expertise = () => {
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
               <div className="inline-flex items-center px-4 py-2 rounded-full bg-black/30 backdrop-blur-md border border-white/20 mb-2 shadow-lg">
                 <Target className="h-4 w-4 mr-2 text-white" />
-                <span className="text-sm font-medium text-white drop-shadow-md">Proven Expertise</span>
+                <span className="text-sm font-medium text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">Proven Expertise</span>
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-white drop-shadow-lg">Our</span>
+                <span className="text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">Our</span>
                 <br />
-                <span className="gradient-text drop-shadow-md">Expertise</span>
+                <span className="gradient-text drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">Expertise</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed font-light drop-shadow-md">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed font-light drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)]">
                 Stay informed with industry trends and best practices in managing talent effectively. Our insights help companies build <span className="text-accent font-semibold">stronger</span> and more
                 <span className="text-primary font-semibold"> adaptable teams</span>.
               </p>
@@ -109,10 +102,10 @@ const Expertise = () => {
                 {stats.map((stat, index) => (
                   <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
                     <div className="flex items-center justify-center mb-2">
-                      <stat.icon className="h-6 w-6 text-white mr-3 drop-shadow" />
+                      <stat.icon className="h-6 w-6 text-white mr-3 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]" />
                     </div>
-                    <div className="text-2xl md:text-3xl font-extrabold text-white drop-shadow-lg">{stat.value}</div>
-                    <div className="text-sm text-white/80">{stat.label}</div>
+                    <div className="text-2xl md:text-3xl font-extrabold text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">{stat.value}</div>
+                    <div className="text-sm text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.7)]">{stat.label}</div>
                   </div>
                 ))}
               </div>
