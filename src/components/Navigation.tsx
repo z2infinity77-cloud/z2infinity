@@ -13,7 +13,6 @@ const Navigation = () => {
     { name: "Expertise", path: "/expertise" },
     { name: "Vision & Mission", path: "/vision-mission" },
     { name: "Consultants", path: "/consultants" },
-    { name: "Events & Insights", path: "/events-insights" },
   ];
 
   const isActive = (path: string) => location.pathname === path;
