@@ -69,7 +69,7 @@ const Expertise = () => {
             }}
           ></div>
           {/* Subtle overlay for text readability */}
-          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-black/30"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/40"></div>
 
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
@@ -87,14 +87,14 @@ const Expertise = () => {
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">Our</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Our</span>
                 <br />
-                <span className="gradient-text drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">Expertise</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold [text-shadow:_0_0_40px_rgb(255_255_255_/_80%),_0_4px_12px_rgb(0_0_0)]">Expertise</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed font-light drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)]">
-                Stay informed with industry trends and best practices in managing talent effectively. Our insights help companies build <span className="text-accent font-semibold">stronger</span> and more
-                <span className="text-primary font-semibold"> adaptable teams</span>.
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
+                Stay informed with industry trends and best practices in managing talent effectively. Our insights help companies build <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]">stronger</span> and more
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> adaptable teams</span>.
               </p>
 
               {/* Stats Section */}
