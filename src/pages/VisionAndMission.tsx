@@ -4,7 +4,7 @@ import { Eye, Target, Heart, Users, Lightbulb, TrendingUp, Award, ArrowRight } f
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import visionImage from "@/images/vision 3.png";
+import visionImage from "@/images/vision 12.jpg";
 
 const VisionAndMission = () => {
   const visionPoints = [
@@ -16,7 +16,7 @@ const VisionAndMission = () => {
     {
       icon: Heart,
       title: "Talent Development",
-      description: "Foster an environment where talent can thrive and reach their full potential through continuous learning and growth opportunities."
+      description: "Committed to shaping careers and strengthening organizations by embedding talent development into every search, ensuring that professionals reach their full potential while businesses achieve lasting success."
     },
     {
       icon: Lightbulb,
@@ -26,7 +26,7 @@ const VisionAndMission = () => {
     {
       icon: Users,
       title: "Inclusive Growth",
-      description: "Create diverse, inclusive workplaces where every individual can contribute meaningfully to organizational success."
+      description: "Partner in creating diverse, inclusive workplaces where every individual can contribute meaningfully to organizational success."
     }
   ];
 

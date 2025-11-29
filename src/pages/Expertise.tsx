@@ -135,81 +135,83 @@ const Expertise = () => {
 
             <div className="space-y-12 max-w-6xl mx-auto">
               {services.map((service, index) => (
-                <Card key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
-                  <div className="grid md:grid-cols-3 gap-0">
-                    <div className={`md:col-span-1 flex flex-col justify-center ${["Talent Acquisition", "Executive Search", "Recruitment Insights", "Employment Branding"].includes(service.title) ? "" : "p-6 md:p-8 bg-gradient-to-br from-primary/5 to-accent/5"}`}>
-                      {service.title === "Talent Acquisition" ? (
-                        <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
-                          <img
-                            src={talentAcquisitionImage}
-                            alt="Talent Acquisition"
-                            className="w-full h-full object-cover object-top"
-                          />
-                        </div>
-                      ) : service.title === "Executive Search" ? (
-                        <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
-                          <img
-                            src={executiveSearchImage}
-                            alt="Executive Search"
-                            className="w-full h-full object-cover object-center"
-                          />
-                        </div>
-                      ) : service.title === "Recruitment Insights" ? (
-                        <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
-                          <img
-                            src={recruitmentInsightsImage}
-                            alt="Recruitment Insights"
-                            className="w-full h-full object-cover object-top"
-                          />
-                        </div>
-                      ) : service.title === "Employment Branding" ? (
-                        <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
-                          <img
-                            src={employmentBrandingImage}
-                            alt="Employment Branding"
-                            className="w-full h-full object-cover object-top"
-                          />
-                        </div>
-                      ) : (
-                        <div className="text-center space-y-4">
-                          <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center mx-auto shadow-lg">
-                            <service.icon className="h-8 w-8 text-white" />
+                <div key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-4 md:p-5 animate-pulse-glow animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
+                  <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border-0 rounded-2xl shadow-xl">
+                    <div className="grid md:grid-cols-3 gap-0">
+                      <div className={`md:col-span-1 flex flex-col justify-center ${["Talent Acquisition", "Executive Search", "Recruitment Insights", "Employment Branding"].includes(service.title) ? "" : "p-6 md:p-8 bg-gradient-to-br from-primary/5 to-accent/5"}`}>
+                        {service.title === "Talent Acquisition" ? (
+                          <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
+                            <img
+                              src={talentAcquisitionImage}
+                              alt="Talent Acquisition"
+                              className="w-full h-full object-cover object-top"
+                            />
                           </div>
-                          <div className="space-y-2">
-                            <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
+                        ) : service.title === "Executive Search" ? (
+                          <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
+                            <img
+                              src={executiveSearchImage}
+                              alt="Executive Search"
+                              className="w-full h-full object-cover object-center"
+                            />
                           </div>
-                        </div>
-                      )}
-                    </div>
-                    <div className="md:col-span-2 p-6 md:p-8">
-                      <CardContent className="p-0 space-y-4">
-                        <p className="text-base text-muted-foreground leading-relaxed">
-                          {service.description}
-                        </p>
+                        ) : service.title === "Recruitment Insights" ? (
+                          <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
+                            <img
+                              src={recruitmentInsightsImage}
+                              alt="Recruitment Insights"
+                              className="w-full h-full object-cover object-top"
+                            />
+                          </div>
+                        ) : service.title === "Employment Branding" ? (
+                          <div className="w-full h-[400px] overflow-hidden bg-white flex items-center justify-center">
+                            <img
+                              src={employmentBrandingImage}
+                              alt="Employment Branding"
+                              className="w-full h-full object-cover object-top"
+                            />
+                          </div>
+                        ) : (
+                          <div className="text-center space-y-4">
+                            <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center mx-auto shadow-lg">
+                              <service.icon className="h-8 w-8 text-white" />
+                            </div>
+                            <div className="space-y-2">
+                              <h3 className="text-lg font-bold gradient-text">{service.title}</h3>
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                      <div className="md:col-span-2 p-6 md:p-8">
+                        <CardContent className="p-0 space-y-4">
+                          <p className="text-base text-muted-foreground leading-relaxed">
+                            {service.description}
+                          </p>
 
-                        <div className="space-y-4">
-                          <h4 className="font-semibold text-foreground flex items-center">
-                            <CheckCircle className="h-5 w-5 mr-2 text-primary" />
-                            Key Features:
-                          </h4>
-                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                            {service.features.map((feature, i) => (
-                              <div key={i} className="flex items-center text-muted-foreground">
-                                <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                                <span>{feature}</span>
-                              </div>
-                            ))}
+                          <div className="space-y-4">
+                            <h4 className="font-semibold text-foreground flex items-center">
+                              <CheckCircle className="h-5 w-5 mr-2 text-primary" />
+                              Key Features:
+                            </h4>
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                              {service.features.map((feature, i) => (
+                                <div key={i} className="flex items-center text-muted-foreground">
+                                  <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
+                                  <span>{feature}</span>
+                                </div>
+                              ))}
+                            </div>
                           </div>
-                        </div>
 
-                        <Button className="bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group mt-6">
-                          Learn More
-                          <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                        </Button>
-                      </CardContent>
+                          <Button className="bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group mt-6">
+                            Learn More
+                            <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                          </Button>
+                        </CardContent>
+                      </div>
                     </div>
-                  </div>
-                </Card>
+                  </Card>
+                </div>
               ))}
             </div>
 
