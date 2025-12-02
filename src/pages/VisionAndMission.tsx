@@ -61,15 +61,6 @@ const VisionAndMission = () => {
     }
   ];
 
-  const values = [
-    "Integrity & Ethics",
-    "Innovation & Excellence",
-    "Client Satisfaction",
-    "Diversity & Inclusion",
-    "Continuous Learning",
-    "Collaborative Partnership"
-  ];
-
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
@@ -336,44 +327,6 @@ const VisionAndMission = () => {
                   </div>
                 ))}
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Values Section */}
-        <section className="py-8 md:py-12 relative overflow-hidden">
-          <div className="absolute inset-0 pattern-dots opacity-5"></div>
-
-          <div className="container mx-auto px-4 relative">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center space-y-6 mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <Award className="h-4 w-4 mr-2 text-primary" />
-                  <span className="text-sm font-medium gradient-text">Our Values</span>
-                </div>
-
-                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                  Core
-                  <span className="gradient-text"> Values</span>
-                </h2>
-
-                <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                  The principles that guide every decision and action we take
-                </p>
-              </div>
-
-              <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
-                <CardContent className="p-8 md:p-12">
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {values.map((value, index) => (
-                      <div key={index} className="flex items-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5 hover:from-primary/10 hover:to-accent/10 transition-all duration-300">
-                        <div className="w-3 h-3 bg-gradient-to-r from-primary to-accent rounded-full"></div>
-                        <span className="font-semibold text-foreground">{value}</span>
-                      </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
             </div>
           </div>
         </section>
