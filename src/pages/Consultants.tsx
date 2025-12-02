@@ -1,65 +1,43 @@
-import { Card, CardContent, CardHeader } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Linkedin, Mail, Users, Award, TrendingUp, ArrowRight, Star } from "lucide-react";
+import { Mail, Phone, Users, Award, TrendingUp, ArrowRight, Briefcase, Target } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import consultantsImage from "@/images/consult 3.png";
 
 const Consultants = () => {
-  const consultants = [
-    {
-      name: "Sarah Johnson",
-      role: "Senior Talent Acquisition Specialist",
-      bio: "With over 15 years of experience in executive search and talent acquisition, Sarah has helped numerous Fortune 500 companies build exceptional teams.",
-      image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
-      expertise: ["Executive Search", "Tech Recruitment", "Leadership Hiring"],
-      experience: "15+ years",
-      clients: "200+ companies",
-      rating: 4.9
-    },
-    {
-      name: "Michael Chen",
-      role: "Employment Branding Strategist",
-      bio: "Michael specializes in creating compelling employer brands that attract top talent. His innovative approaches have transformed recruitment marketing strategies.",
-      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
-      expertise: ["Employer Branding", "Social Media Strategy", "Content Marketing"],
-      experience: "12+ years",
-      clients: "150+ brands",
-      rating: 4.8
-    },
-    {
-      name: "Emily Rodriguez",
-      role: "HR Consulting Lead",
-      bio: "Emily brings deep expertise in organizational development and HR strategy, helping companies optimize their talent management processes.",
-      image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop",
-      expertise: ["HR Consulting", "Process Optimization", "Change Management"],
-      experience: "18+ years",
-      clients: "300+ organizations",
-      rating: 4.9
-    },
-    {
-      name: "David Patel",
-      role: "Executive Search Director",
-      bio: "David has an extensive network of C-suite professionals and specializes in placing senior leadership across various industries.",
-      image: "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400&h=400&fit=crop",
-      expertise: ["C-Suite Placement", "Board Advisory", "Leadership Assessment"],
-      experience: "20+ years",
-      clients: "100+ executives",
-      rating: 4.9
-    }
-  ];
-
   const stats = [
-    { icon: Users, value: "50+", label: "Expert Consultants" },
+    { icon: Users, value: "20+", label: "Years of Experience" },
     { icon: Award, value: "500+", label: "Successful Projects" },
     { icon: TrendingUp, value: "98%", label: "Client Satisfaction" }
+  ];
+
+  const industries = [
+    "Pharmaceuticals",
+    "Education",
+    "Retail",
+    "Consumer Durables",
+    "Automobiles",
+    "Construction",
+    "Financial Services"
+  ];
+
+  const founderExpertise = [
+    "HR Strategy & Design",
+    "Talent Acquisition",
+    "Organizational Structure",
+    "Compensation Design",
+    "Workforce Planning",
+    "HR Automation",
+    "Leadership Development",
+    "Leadership Assessments"
   ];
 
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
-      
+
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative min-h-[85vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
@@ -97,25 +75,25 @@ const Consultants = () => {
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-white">Meet Our</span>
+                <span className="text-white drop-shadow-lg">Meet Our</span>
                 <br />
-                <span className="gradient-text">Consultants</span>
+                <span className="gradient-text drop-shadow-md">Consultants</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed font-medium drop-shadow-md">
                 Our team of experienced professionals is dedicated to connecting talent with opportunities and
-                helping <span className="text-primary font-semibold text-white">organizations thrive</span>.
+                helping <span className="text-white font-bold">organizations thrive</span>.
               </p>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-border/50">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-white/30">
                 {stats.map((stat, index) => (
                   <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
                     <div className="flex items-center justify-center mb-2">
-                      <stat.icon className="h-8 w-8 text-white mr-3 drop-shadow" />
+                      <stat.icon className="h-8 w-8 text-white mr-3 drop-shadow-lg" />
                     </div>
-                    <div className="text-3xl md:text-4xl font-bold text-white drop-shadow-lg">{stat.value}</div>
-                    <div className="text-white/80">{stat.label}</div>
+                    <div className="text-3xl md:text-4xl font-extrabold text-white drop-shadow-lg">{stat.value}</div>
+                    <div className="text-white/90 drop-shadow-md">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -123,122 +101,186 @@ const Consultants = () => {
           </div>
         </section>
 
-        {/* Consultants Section */}
+        {/* Our Consultant Section */}
         <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-6 mb-16 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-accent/10 to-primary/10 border border-accent/20 mb-4">
-                <span className="text-sm font-medium text-accent">Our Team</span>
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center space-y-6 mb-16 animate-fade-in">
+                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                  <Briefcase className="h-4 w-4 mr-2 text-primary" />
+                  <span className="text-sm font-medium gradient-text">Our Founder</span>
+                </div>
+
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                  Our
+                  <span className="gradient-text"> Consultant</span>
+                </h2>
               </div>
 
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                Industry
-                <span className="gradient-text"> Experts</span>
-              </h2>
-
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                Meet the professionals who bring decades of experience and proven results to every project
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
-              {consultants.map((consultant, index) => (
-                <Card key={index} className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up group" style={{animationDelay: `${index * 0.1}s`}}>
-                  <div className="relative aspect-square overflow-hidden">
-                    <img
-                      src={consultant.image}
-                      alt={consultant.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
-                    <div className="absolute bottom-4 right-4">
-                      <div className="flex items-center bg-white/20 backdrop-blur-sm rounded-full px-3 py-1">
-                        <Star className="h-4 w-4 text-yellow-400 mr-1" />
-                        <span className="text-white text-sm font-medium">{consultant.rating}</span>
-                      </div>
-                    </div>
-                  </div>
-                  <CardHeader className="pb-4">
-                    <div className="space-y-2">
-                      <h3 className="text-2xl font-bold text-foreground group-hover:gradient-text transition-all duration-300">
-                        {consultant.name}
-                      </h3>
-                      <p className="text-primary font-semibold">{consultant.role}</p>
-                      <div className="flex items-center text-sm text-muted-foreground">
-                        <span className="font-medium">{consultant.experience}</span>
-                        <span className="mx-2">•</span>
-                        <span>{consultant.clients}</span>
-                      </div>
-                    </div>
-                  </CardHeader>
-                  <CardContent className="space-y-6">
-                    <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors">
-                      {consultant.bio}
+              <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
+                <CardContent className="p-8 md:p-12 space-y-8">
+                  <div className="space-y-6">
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      With over more than <span className="text-foreground font-bold">two decades of rich organizational experience</span>,
+                      has played a pivotal role in shaping HR and talent strategies across diverse industries.
                     </p>
 
-                    <div className="space-y-3">
-                      <p className="text-sm font-semibold text-foreground">Expertise:</p>
-                      <div className="flex flex-wrap gap-2">
-                        {consultant.expertise.map((skill, i) => (
-                          <span key={i} className="px-3 py-1 bg-gradient-to-r from-primary/10 to-accent/10 text-primary text-sm rounded-full">
-                            {skill}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      He was instrumental in laying the foundation of the company, serving on the <span className="text-foreground font-semibold">core leadership team</span> to
+                      design HR strategies, Talent Acquisition strategies, Organizational structures, and employee policies. He spearheaded initiatives
+                      in compensation design, workforce planning, HR automation, and leadership development.
+                    </p>
 
-                    <div className="flex gap-3 pt-2">
-                      <Button size="sm" className="flex-1 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300">
-                        <Linkedin className="h-4 w-4 mr-2" />
-                        Connect
-                      </Button>
-                      <Button size="sm" variant="outline" className="hover:bg-secondary/50 transition-colors">
-                        <Mail className="h-4 w-4" />
-                      </Button>
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      His previous experience involves <span className="text-foreground font-semibold">end-to-end HR operations nationwide</span>, leading the talent acquisition,
+                      campus hiring, leadership assessments, induction programs, and compensation structuring for mid and senior roles.
+                    </p>
+
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      His early career in Executive Search firms further enriched his consulting expertise, giving him a unique blend of
+                      <span className="text-foreground font-semibold"> Industry depth and Advisory Experience</span>. This combination of strategic HR leadership and
+                      Consulting acumen positions him strongly to deliver exceptional value through his own executive search firm{" "}
+                      <span className="gradient-text font-bold" style={{ fontFamily: 'Candara, sans-serif' }}>Z2INFINITY CONSULTANTS</span>.
+                    </p>
+                  </div>
+
+                  <div className="space-y-4 pt-6 border-t border-border/50">
+                    <h3 className="text-xl font-bold gradient-text">Areas of Expertise:</h3>
+                    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+                      {founderExpertise.map((skill, index) => (
+                        <div key={index} className="flex items-center space-x-2 p-3 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5 hover:from-primary/10 hover:to-accent/10 transition-all duration-300">
+                          <div className="w-2 h-2 bg-gradient-to-r from-primary to-accent rounded-full"></div>
+                          <span className="text-sm font-medium text-foreground">{skill}</span>
+                        </div>
+                      ))}
                     </div>
-                  </CardContent>
-                </Card>
-              ))}
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </section>
 
-        {/* CTA Section */}
+        {/* About Team Section */}
         <section className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-muted/20 to-primary/5"></div>
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
-          {/* Decorative Elements */}
-          <div className="absolute top-8 left-8 w-24 h-24 bg-gradient-to-br from-accent/10 to-primary/10 rounded-full animate-float"></div>
-          <div className="absolute bottom-8 right-8 w-20 h-20 bg-gradient-to-br from-primary/10 to-accent/10 rounded-full animate-float" style={{animationDelay: '3s'}}></div>
+          <div className="container mx-auto px-4 relative">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center space-y-6 mb-16 animate-fade-in">
+                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                  <Users className="h-4 w-4 mr-2 text-primary" />
+                  <span className="text-sm font-medium gradient-text">Our Team</span>
+                </div>
+
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                  About
+                  <span className="gradient-text"> Our Team</span>
+                </h2>
+              </div>
+
+              <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
+                <CardContent className="p-8 md:p-12 space-y-8">
+                  <div className="space-y-6">
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      The team at <span className="gradient-text font-bold" style={{ fontFamily: 'Candara, sans-serif' }}>Z2INFINITY CONSULTANTS</span> brings
+                      together over <span className="text-foreground font-bold">two decades of exclusive experience</span> working with some of India's most
+                      respected executive search firms. This collective background has enhanced their ability to manage complex mandates for mid and
+                      senior-level roles across a wide spectrum of industries.
+                    </p>
+
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      Their extensive exposure across industries and sectors have equipped them with a{" "}
+                      <span className="text-foreground font-semibold">deep and refined understanding of industry specific talent needs</span>, organization
+                      dynamics and leadership competencies. The team brings immediate value to every assignment they take on. Their expertise allows them
+                      to quickly grasp client requirements and deliver results with minimal turnaround time.
+                    </p>
+
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      The ability to combine <span className="text-foreground font-semibold">speed with precision</span> has earned them a reputation for
+                      professionalism and strategic insight, making them trusted partners for organizations seeking impactful leadership talent.
+                    </p>
+                  </div>
+
+                  <div className="space-y-4 pt-6 border-t border-border/50">
+                    <h3 className="text-xl font-bold gradient-text">Industries We Serve:</h3>
+                    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                      {industries.map((industry, index) => (
+                        <div key={index} className="flex items-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5 hover:from-primary/10 hover:to-accent/10 transition-all duration-300">
+                          <Target className="h-5 w-5 text-primary" />
+                          <span className="font-semibold text-foreground">{industry}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
+        {/* Contact Information Section */}
+        <section className="py-8 md:py-12 relative overflow-hidden">
+          <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                <span className="text-sm font-medium gradient-text">Get Started</span>
+            <div className="max-w-4xl mx-auto">
+              <div className="text-center space-y-6 mb-12 animate-fade-in">
+                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
+                  <span className="text-sm font-medium gradient-text">Get In Touch</span>
+                </div>
+
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                  Ready to Work
+                  <span className="gradient-text"> With Us?</span>
+                </h2>
+
+                <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+                  Connect with our expert team to discover how we can help you achieve your
+                  <span className="text-primary font-semibold"> talent management goals</span>.
+                </p>
               </div>
 
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6">
-                Ready to Work
-                <span className="gradient-text"> With Us?</span>
-              </h2>
+              <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
+                <CardContent className="p-8 md:p-10">
+                  <div className="text-center space-y-6">
+                    <h3 className="text-3xl font-bold gradient-text" style={{ fontFamily: 'Candara, sans-serif' }}>
+                      Z2INFINITY CONSULTANTS
+                    </h3>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-                Connect with our expert team to discover how we can help you achieve your
-                <span className="text-primary font-semibold"> talent management goals</span>.
-              </p>
+                    <div className="space-y-4 pt-4">
+                      <div className="flex items-center justify-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5">
+                        <Mail className="h-5 w-5 text-primary" />
+                        <a href="mailto:z2infinity1@gmail.com" className="text-lg font-medium text-foreground hover:gradient-text transition-all">
+                          z2infinity1@gmail.com
+                        </a>
+                      </div>
 
-              <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">
-                <Button size="lg" className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  Schedule Consultation
-                  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                </Button>
-                <Button size="lg" variant="outline" className="px-8 py-4 border-2 hover:bg-secondary/50 transition-all duration-300">
-                  View Our Process
-                </Button>
-              </div>
+                      <div className="flex items-center justify-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5">
+                        <Phone className="h-5 w-5 text-primary" />
+                        <a href="tel:+919871418877" className="text-lg font-medium text-foreground hover:gradient-text transition-all">
+                          +91-9871418877
+                        </a>
+                      </div>
+
+                      <div className="flex items-center justify-center space-x-2 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5">
+                        <span className="text-sm text-muted-foreground">GST:</span>
+                        <span className="text-lg font-medium text-foreground">07AAEFZ2254R1Z</span>
+                      </div>
+                    </div>
+
+                    <div className="pt-6">
+                      <Button size="lg" className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
+                        Schedule Consultation
+                        <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                      </Button>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </section>
@@ -252,5 +294,3 @@ const Consultants = () => {
 };
 
 export default Consultants;
-
-
