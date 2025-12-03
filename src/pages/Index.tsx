@@ -105,7 +105,7 @@ const Index = () => {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative min-h-[40vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
+        <section className="relative py-6 md:py-8 lg:py-10 overflow-hidden">
           {/* Background Image */}
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -129,7 +129,7 @@ const Index = () => {
           <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
 
           <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
+            <div className="max-w-5xl mx-auto text-center space-y-3 animate-fade-in">
               <div className="inline-flex items-center px-4 py-2 rounded-full bg-black/40 backdrop-blur-md border border-white/30 mb-2 shadow-lg">
                 <span className="text-sm font-medium text-white drop-shadow-md">✨ Connecting Talent With Opportunities</span>
               </div>
@@ -150,7 +150,7 @@ const Index = () => {
                 <span className="text-primary font-semibold drop-shadow-md"> success</span>.
               </p>
 
-              <div className="flex justify-center pt-6">
+              <div className="flex justify-center pt-4">
                 <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                   <Link to="/expertise">
                     Learn More
@@ -160,9 +160,9 @@ const Index = () => {
               </div>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 pt-10 border-t border-white/30">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4 pt-6 border-t border-white/20">
                 <div className="space-y-2">
-                  <div className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white drop-shadow-lg" style={{ textShadow: '0 0 10px rgba(255, 255, 255, 0.5), 0 0 20px rgba(255, 255, 255, 0.3)' }}>50+</div>
+                  <div className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white drop-shadow-lg" style={{ textShadow: '0 0 10px rgba(255, 255, 255, 0.5), 0 0 10px rgba(255, 255, 255, 0.3)' }}>50+</div>
                   <div className="text-sm text-white font-medium drop-shadow-md">Partner Companies</div>
                 </div>
                 <div className="space-y-2">
