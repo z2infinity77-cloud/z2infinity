@@ -6,7 +6,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
-import backgroundImage from "@/images/home 15.png";
+import backgroundImage from "@/images/home 18.png";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -135,19 +135,19 @@ const Index = () => {
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-white drop-shadow-lg">Connecting</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Connecting</span>
                 <br />
-                <span className="gradient-text drop-shadow-md">Talent</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold [text-shadow:_0_0_40px_rgb(255_255_255_/_80%),_0_4px_12px_rgb(0_0_0)]">Talent</span>
                 <br />
-                <span className="text-white text-2xl md:text-3xl lg:text-4xl drop-shadow-lg">With</span>
+                <span className="text-white text-2xl md:text-3xl lg:text-4xl drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">With</span>
                 <br />
-                <span className="gradient-text drop-shadow-md">Opportunities</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold [text-shadow:_0_0_40px_rgb(255_255_255_/_80%),_0_4px_12px_rgb(0_0_0)]">Opportunities</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed font-light drop-shadow-md">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
                 We help in seamlessly connecting professionals with the right career opportunities for
-                <span className="text-accent font-semibold drop-shadow-md"> growth</span> and
-                <span className="text-primary font-semibold drop-shadow-md"> success</span>.
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> growth</span> and
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> success</span>.
               </p>
 
               <div className="flex justify-center pt-4">

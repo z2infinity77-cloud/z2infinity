@@ -75,14 +75,14 @@ const Consultants = () => {
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-white drop-shadow-lg">Meet Our</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Meet Our</span>
                 <br />
-                <span className="gradient-text drop-shadow-md">Consultants</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold [text-shadow:_0_0_40px_rgb(255_255_255_/_80%),_0_4px_12px_rgb(0_0_0)]">Consultants</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed font-medium drop-shadow-md">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
                 Our team of experienced professionals is dedicated to connecting talent with opportunities and
-                helping <span className="text-white font-bold">organizations thrive</span>.
+                helping <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]">organizations thrive</span>.
               </p>
 
               {/* Stats Section */}
