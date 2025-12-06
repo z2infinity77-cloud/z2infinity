@@ -4,7 +4,7 @@ import { Eye, Target, Heart, Users, Lightbulb, TrendingUp, Award, ArrowRight } f
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import visionImage from "@/images/mission.png";
+import visionImage from "@/images/mission 12.png";
 import talentDevelopmentImage from "@/images/tDevelopment2.png";
 import innovationImage from "@/images/innovation.png";
 import trustImage from "@/images/trust.png";
