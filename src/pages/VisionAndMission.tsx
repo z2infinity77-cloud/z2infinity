@@ -128,13 +128,12 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Vision</span>
                 </div>
 
-                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                  Aim to be trusted partners in building a
-                  <span className="gradient-text"> dynamic workplace</span>
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight text-black">
+                  Aim to be trusted partners in building a <span className="text-blue-600">dynamic workplace</span>
                 </h2>
 
-                <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                  where talent thrives and business succeeds.
+                <p className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight text-black max-w-3xl mx-auto">
+                  where talent thrives and <span className="text-blue-600">business succeeds</span>.
                 </p>
               </div>
 
@@ -230,13 +229,12 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Mission</span>
                 </div>
 
-                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                  To cultivate a culture of
-                  <span className="gradient-text"> innovation, inclusivity</span> and
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight text-black">
+                  Empowering our partners with <span className="text-blue-600">innovative and inclusive recruitment</span>
                 </h2>
 
-                <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                  collaboration that inspires employees to achieve their best and organizations to reach new heights.
+                <p className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight text-black max-w-3xl mx-auto">
+                  that fuels <span className="text-blue-600">lasting growth</span>
                 </p>
               </div>
 
