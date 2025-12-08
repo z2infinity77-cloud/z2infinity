@@ -4,11 +4,11 @@ import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle, TrendingUp
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import expertImage from "@/images/expert 18.png";
-import talentAcquisitionImage from "@/images/talent aq.png";
-import executiveSearchImage from "@/images/executive search.png";
-import recruitmentInsightsImage from "@/images/requ.png";
-import employmentBrandingImage from "@/images/emplyer brand.png";
+import expertImage from "@/images/expert 16.png";
+import talentAcquisitionImage from "@/images/talent 12.png";
+import executiveSearchImage from "@/images/seacrch 12.png";
+import recruitmentInsightsImage from "@/images/rec.png";
+import employmentBrandingImage from "@/images/employee branding.png";
 
 const Expertise = () => {
   const services = [
@@ -64,7 +64,7 @@ const Expertise = () => {
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
               backgroundImage: `url(${expertImage})`,
-              backgroundPosition: "center 90%",
+              backgroundPosition: "center center",
               backgroundSize: "cover"
             }}
           ></div>
