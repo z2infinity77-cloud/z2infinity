@@ -4,7 +4,7 @@ import { Mail, Phone, Users, Award, TrendingUp, ArrowRight, Briefcase, Target } 
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import consultantsImage from "@/images/consult 3.png";
+import consultantsImage from "@/images/cons.png";
 
 const Consultants = () => {
   const stats = [

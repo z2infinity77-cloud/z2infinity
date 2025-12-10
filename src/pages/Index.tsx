@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
 import backgroundImage from "@/images/homw18.png";
+import coreValuesImage from "@/images/core values.png";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -91,12 +92,22 @@ const Index = () => {
   ];
 
   const values = [
-    "Integrity & Ethics",
-    "Innovation & Excellence",
-    "Client Satisfaction",
-    "Diversity & Inclusion",
-    "Continuous Learning",
-    "Collaborative Partnership"
+    {
+      title: "Integrity & Ethics",
+      tagline: "Guided by honesty, driven by principles."
+    },
+    {
+      title: "Innovation & Excellence",
+      tagline: "Innovating with AI, excelling with purpose."
+    },
+    {
+      title: "Diversity & Inclusion",
+      tagline: "Strength in diversity, success through inclusion."
+    },
+    {
+      title: "Client Satisfaction & Collaborative Approach",
+      tagline: "Partnering with clients, delivering satisfaction through teamwork."
+    }
   ];
 
   return (
@@ -371,12 +382,13 @@ const Index = () => {
         </section>
 
         {/* Values Section */}
-        <section className="py-8 md:py-12 relative overflow-hidden">
+        <section className="py-12 md:py-16 relative overflow-hidden bg-gradient-to-b from-background to-muted/20">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center space-y-6 mb-16 animate-fade-in">
+            <div className="max-w-7xl mx-auto">
+              {/* Header */}
+              <div className="text-center space-y-4 mb-12 animate-fade-in">
                 <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
                   <Award className="h-4 w-4 mr-2 text-primary" />
                   <span className="text-sm font-medium gradient-text">Our Values</span>
@@ -387,23 +399,66 @@ const Index = () => {
                   <span className="gradient-text"> Values</span>
                 </h2>
 
-                <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                   The principles that guide every decision and action we take
                 </p>
               </div>
 
-              <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
-                <CardContent className="p-8 md:p-12">
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {values.map((value, index) => (
-                      <div key={index} className="flex items-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5 hover:from-primary/10 hover:to-accent/10 transition-all duration-300">
-                        <div className="w-3 h-3 bg-gradient-to-r from-primary to-accent rounded-full"></div>
-                        <span className="font-semibold text-foreground">{value}</span>
-                      </div>
-                    ))}
+              {/* Main Content */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                {/* Core Values Image */}
+                <div className="relative animate-slide-up order-2 lg:order-1">
+                  <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-primary/10 via-accent/5 to-primary/10 p-8 md:p-12">
+                    <img
+                      src={coreValuesImage}
+                      alt="Core Values - Integrity, Innovation, Diversity, Client Satisfaction"
+                      className="w-full h-auto object-contain drop-shadow-2xl"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-background/20 to-transparent pointer-events-none"></div>
                   </div>
-                </CardContent>
-              </Card>
+
+                  {/* Decorative elements */}
+                  <div className="absolute -top-4 -left-4 w-20 h-20 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full blur-2xl"></div>
+                  <div className="absolute -bottom-4 -right-4 w-20 h-20 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full blur-2xl"></div>
+                </div>
+
+                {/* Values List */}
+                <div className="space-y-6 animate-slide-up order-1 lg:order-2" style={{ animationDelay: '0.2s' }}>
+                  {values.map((value, index) => (
+                    <Card
+                      key={index}
+                      className="group hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 hover:border-primary/30 transition-all duration-300 overflow-hidden"
+                      style={{ animationDelay: `${index * 0.1}s` }}
+                    >
+                      <CardContent className="p-6 relative">
+                        {/* Background decoration */}
+                        <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+
+                        <div className="relative space-y-2">
+                          <div className="flex items-start gap-3">
+                            <div className="w-2 h-2 bg-gradient-to-r from-primary to-accent rounded-full mt-2 flex-shrink-0"></div>
+                            <div className="flex-1 space-y-2">
+                              <h3 className="text-lg md:text-xl font-bold text-foreground group-hover:gradient-text transition-all duration-300">
+                                {value.title}
+                              </h3>
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors italic">
+                                "{value.tagline}"
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Hover indicator */}
+                        <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                          <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center shadow-lg">
+                            <Award className="h-4 w-4 text-white" />
+                          </div>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </section>
