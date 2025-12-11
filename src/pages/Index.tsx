@@ -6,8 +6,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
-import backgroundImage from "@/images/homw18.png";
-import coreValuesImage from "@/images/core values.png";
+import backgroundImage from "@/images/home2.png";
+import coreValuesImage from "@/images/core2.png";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -116,13 +116,13 @@ const Index = () => {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative py-6 md:py-8 lg:py-10 overflow-hidden">
+        <section className="relative min-h-[65vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Image */}
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
               backgroundImage: `url(${backgroundImage})`,
-              backgroundPosition: "center top",
+              backgroundPosition: "center 30%",
               backgroundSize: "cover"
             }}
           ></div>

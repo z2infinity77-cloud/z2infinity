@@ -40,7 +40,7 @@ const Consultants = () => {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative min-h-[55vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
+        <section className="relative min-h-[65vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
         {/* Background Image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"

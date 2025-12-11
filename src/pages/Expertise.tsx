@@ -1,10 +1,10 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle, TrendingUp, Award } from "lucide-react";
+import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import expertImage from "@/images/expert 16.png";
+import expertImage from "@/images/expert2.png";
 import talentAcquisitionImage from "@/images/talent 12.png";
 import executiveSearchImage from "@/images/seacrch 12.png";
 import recruitmentInsightsImage from "@/images/rec.png";
@@ -46,25 +46,19 @@ const Expertise = () => {
     }
   ];
 
-  const stats = [
-    { icon: Target, value: "500+", label: "Successful Projects" },
-    { icon: Award, value: "98%", label: "Client Satisfaction" },
-    { icon: TrendingUp, value: "15+", label: "Years Experience" }
-  ];
-
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative min-h-[55vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
+        <section className="relative min-h-[65vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
           {/* Background Image */}
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
               backgroundImage: `url(${expertImage})`,
-              backgroundPosition: "center center",
+              backgroundPosition: "center 70%",
               backgroundSize: "cover"
             }}
           ></div>
@@ -97,17 +91,10 @@ const Expertise = () => {
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> adaptable teams</span>.
               </p>
 
-              {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12 pt-12 border-t border-border/50">
-                {stats.map((stat, index) => (
-                  <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
-                    <div className="flex items-center justify-center mb-2">
-                      <stat.icon className="h-6 w-6 text-white mr-3 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]" />
-                    </div>
-                    <div className="text-2xl md:text-3xl font-extrabold text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">{stat.value}</div>
-                    <div className="text-sm text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.7)]">{stat.label}</div>
-                  </div>
-                ))}
+              {/* Client Satisfaction Stat */}
+              <div className="mt-8">
+                <div className="text-3xl md:text-4xl font-extrabold text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">98%</div>
+                <div className="text-sm text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.7)]">Client Satisfaction</div>
               </div>
             </div>
           </div>
