@@ -122,10 +122,6 @@ const Index = () => {
 
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-5xl mx-auto text-center space-y-3 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full bg-black/40 backdrop-blur-md border border-white/30 mb-2 shadow-lg">
-                <span className="text-sm font-medium text-white drop-shadow-md">✨ Connecting Talent With Opportunities</span>
-              </div>
-
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold [text-shadow:_0_0_40px_rgb(255_255_255_/_80%),_0_4px_12px_rgb(0_0_0)]">Connecting Talent</span>
                 <br />
@@ -138,17 +134,8 @@ const Index = () => {
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> success</span>.
               </p>
 
-              <div className="flex justify-center pt-4">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Learn More
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
-
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4 pt-6 border-t border-white/20">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4 pt-6">
                 <div className="space-y-2">
                   <div className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white drop-shadow-lg" style={{ textShadow: '0 0 10px rgba(255, 255, 255, 0.5), 0 0 10px rgba(255, 255, 255, 0.3)' }}>50+</div>
                   <div className="text-sm text-white font-medium drop-shadow-md">Partner Companies</div>
