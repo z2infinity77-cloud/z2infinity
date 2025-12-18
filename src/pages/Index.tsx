@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Target, Users, TrendingUp, Award, Package, Building, Car, Banknote, BookOpen, ShoppingBag, ShoppingCart, Microscope } from "lucide-react";
+import { ArrowRight, Award, Package, Building, Car, Banknote, BookOpen, ShoppingBag, ShoppingCart, Microscope } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
 import backgroundImage from "@/images/home4.png";
-import coreValuesImage from "@/images/better image2.png";
+import coreValuesImage from "@/images/codevalues4.png";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -17,28 +17,7 @@ const Index = () => {
     Autoplay({ delay: 3000, stopOnInteraction: true, stopOnMouseEnter: true })
   );
 
-  const services = [
-    {
-      icon: Target,
-      title: "Talent Acquisition",
-      description: "Connecting organizations with exceptional talent that drives business transformation."
-    },
-    {
-      icon: Users,
-      title: "Executive Search",
-      description: "Placing high-level leaders to strengthen your management team and accelerate growth."
-    },
-    {
-      icon: TrendingUp,
-      title: "Recruitment Insights",
-      description: "Expert HR consulting for staffing and recruitment strategy optimization."
-    },
-    {
-      icon: Award,
-      title: "Employment Branding",
-      description: "Building strong talent brands through strategic PR, advertising, and social media."
-    }
-  ];
+
 
   const industrySpecializations = [
     {
@@ -282,68 +261,7 @@ const Index = () => {
         </section>
 
 
-        {/* Services Section */}
-        <section className="py-8 md:py-12 relative overflow-hidden">
-          <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
-          <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-4 mb-12 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-accent/10 to-primary/10 border border-accent/20 mb-4">
-                <span className="text-sm font-medium text-accent">Our Services</span>
-              </div>
-
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                Expertise In
-                <span className="gradient-text"> Talent Management</span>
-              </h2>
-
-              <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                Comprehensive solutions to help organizations build stronger and more adaptable teams
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
-              {services.map((service, index) => (
-                <Card key={index} className="group hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 hover:border-primary/30 animate-slide-up overflow-hidden cursor-pointer" style={{ animationDelay: `${index * 0.1}s` }}>
-                  <Link to={`/expertise#${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                    <CardContent className="p-6 space-y-4 relative">
-                      <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full"></div>
-
-                      <div className="relative z-10">
-                        <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-primary/25">
-                          <service.icon className="h-6 w-6 text-primary group-hover:text-accent transition-colors" />
-                        </div>
-
-                        <h3 className="text-lg font-bold text-foreground mt-4 mb-3 group-hover:gradient-text transition-all duration-300">
-                          {service.title}
-                        </h3>
-
-                        <p className="text-sm text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors">
-                          {service.description}
-                        </p>
-                      </div>
-
-                      <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
-                          <ArrowRight className="h-4 w-4 text-white" />
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Link>
-                </Card>
-              ))}
-            </div>
-
-            <div className="text-center mt-12 animate-fade-in" style={{ animationDelay: '0.6s' }}>
-              <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                <Link to="/expertise">
-                  View All Services
-                  <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </Button>
-            </div>
-          </div>
-        </section>
 
         {/* Values Section */}
         <section className="py-12 md:py-16 relative overflow-hidden bg-gradient-to-b from-background to-muted/20">
@@ -358,10 +276,7 @@ const Index = () => {
                   <span className="text-sm font-medium gradient-text">Our Values</span>
                 </div>
 
-                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                  Core
-                  <span className="gradient-text"> Values</span>
-                </h2>
+
               </div>
 
               {/* Main Content */}
