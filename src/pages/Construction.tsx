@@ -77,7 +77,7 @@ Looking ahead, the future of the construction industry is centered on technology
                       <span className="text-sm font-medium gradient-text">Construction Industry</span>
                     </div>
 
-                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                       Construction &
                       <span className="gradient-text"> Infrastructure</span>
                     </h2>

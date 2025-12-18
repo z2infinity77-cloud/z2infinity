@@ -4,7 +4,7 @@ import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle } from "luc
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import expertImage from "@/images/experties 4.png";
+import expertImage from "@/images/expertes13.png";
 import talentAcquisitionImage from "@/images/talent 12.png";
 import executiveSearchImage from "@/images/seacrch 12.png";
 import recruitmentInsightsImage from "@/images/rec.png";
@@ -49,7 +49,7 @@ const Expertise = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
-      
+
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative min-h-[65vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
@@ -70,8 +70,8 @@ const Expertise = () => {
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
-          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
@@ -110,19 +110,19 @@ const Expertise = () => {
                 <span className="text-sm font-medium gradient-text">Our Services</span>
               </div>
 
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                 Comprehensive
                 <span className="gradient-text"> Solutions</span>
               </h2>
 
-              <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                 From talent acquisition to employment branding, we offer end-to-end solutions for your HR needs
               </p>
             </div>
 
             <div className="space-y-12 max-w-6xl mx-auto">
               {services.map((service, index) => (
-                <div key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-4 md:p-5 animate-pulse-glow animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
+                <div key={index} id={service.title.toLowerCase().replace(/\s+/g, '-')} className="bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-4 md:p-5 animate-pulse-glow animate-slide-up scroll-mt-24" style={{ animationDelay: `${index * 0.2}s` }}>
                   <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border-0 rounded-2xl shadow-xl">
                     <div className="grid md:grid-cols-3 gap-0">
                       <div className={`md:col-span-1 flex flex-col justify-center ${["Talent Acquisition", "Executive Search", "Recruitment Insights", "Employment Branding"].includes(service.title) ? "" : "p-6 md:p-8 bg-gradient-to-br from-primary/5 to-accent/5"}`}>
@@ -202,7 +202,7 @@ const Expertise = () => {
               ))}
             </div>
 
-            <div className="text-center mt-12 animate-fade-in" style={{animationDelay: '0.8s'}}>
+            <div className="text-center mt-12 animate-fade-in" style={{ animationDelay: '0.8s' }}>
               <Button size="default" className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
                 Get Started Today
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
@@ -211,7 +211,7 @@ const Expertise = () => {
           </div>
         </section>
 
-        
+
 
         <div id="subscribe">
           <SubscribeForm />

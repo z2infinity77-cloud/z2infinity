@@ -6,7 +6,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
-import backgroundImage from "@/images/home4.png";
+import backgroundImage from "@/images/home 12.png";
 import coreValuesImage from "@/images/codevalues4.png";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
@@ -138,7 +138,7 @@ const Index = () => {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div className="space-y-8">
                   <div className="space-y-4">
-                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                       About Our
                       <span className="gradient-text"> Team</span> and
                       <span className="gradient-text"> Approach</span>
@@ -146,7 +146,7 @@ const Index = () => {
                     <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
                   </div>
 
-                  <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+                  <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                     At Z2Infinity, we blend deep industry insight, data-driven methodologies, and a keen understanding of cultural fit.
                     We're distinctively designed to meet the evolving demands of both corporates and startups, delivering candidates who
                     not only meet technical requirements but also accelerate business transformation.

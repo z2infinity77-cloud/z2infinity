@@ -89,8 +89,8 @@ const VisionAndMission = () => {
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
-          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
@@ -128,87 +128,83 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Vision</span>
                 </div>
 
-                <h2 className="text-[28px] md:text-[28px] lg:text-[28px] font-bold leading-tight text-black">
-                  Aim to be trusted partners in building a <span className="text-[#1b1b7e]">dynamic workplace</span>
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
+                  Aim to be trusted partners in building a <span className="gradient-text">dynamic workplace</span> where talent thrives and <span className="gradient-text">business succeeds</span>.
                 </h2>
-
-                <p className="text-[28px] md:text-[28px] lg:text-[28px] font-bold leading-tight text-black max-w-3xl mx-auto">
-                  where talent thrives and <span className="text-[#1b1b7e]">business succeeds</span>.
-                </p>
               </div>
 
               <div className="grid md:grid-cols-2 gap-8 mb-16">
                 {visionPoints.map((point, index) => (
-                  <div key={index} className="bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-4 md:p-5 animate-pulse-glow animate-slide-up scroll-mt-24 h-full" style={{animationDelay: `${index * 0.2}s`}}>
+                  <div key={index} className="bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-4 md:p-5 animate-pulse-glow animate-slide-up scroll-mt-24 h-full" style={{ animationDelay: `${index * 0.2}s` }}>
                     <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border-0 rounded-2xl shadow-xl h-full">
-                    <CardContent className="p-0 space-y-0 h-full flex flex-col">
-                      {point.title === "Trusted Partnership" ? (
-                        <>
-                          <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
-                            <img
-                              src={trustImage}
-                              alt="Trusted Partnership"
-                              className="w-full h-full object-cover"
-                            />
-                          </div>
-                          <div className="p-8 space-y-3">
-                            <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                            <p className="text-lg text-muted-foreground leading-relaxed">
-                              {point.description}
-                            </p>
-                          </div>
-                        </>
-                      ) : point.title === "Talent Development" ? (
-                        <>
-                          <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
-                            <img
-                              src={talentDevelopmentImage}
-                              alt="Talent Development"
-                              className="w-full h-full object-cover"
-                            />
-                          </div>
-                          <div className="p-8 space-y-3">
-                            <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                            <p className="text-lg text-muted-foreground leading-relaxed">
-                              {point.description}
-                            </p>
-                          </div>
-                        </>
-                      ) : point.title === "Innovation" ? (
-                        <>
-                          <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
-                            <img
-                              src={innovationImage}
-                              alt="Innovation"
-                              className="w-full h-full object-cover"
-                            />
-                          </div>
-                          <div className="p-8 space-y-3">
-                            <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                            <p className="text-lg text-muted-foreground leading-relaxed">
-                              {point.description}
-                            </p>
-                          </div>
-                        </>
-                      ) : (
-                        <>
-                          <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
-                            <img
-                              src={inclusiveGrowthImage}
-                              alt="Inclusive Growth"
-                              className="w-full h-full object-cover"
-                            />
-                          </div>
-                          <div className="p-8 space-y-3">
-                            <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                            <p className="text-lg text-muted-foreground leading-relaxed">
-                              {point.description}
-                            </p>
-                          </div>
-                        </>
-                      )}
-                    </CardContent>
-                  </Card>
+                      <CardContent className="p-0 space-y-0 h-full flex flex-col">
+                        {point.title === "Trusted Partnership" ? (
+                          <>
+                            <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
+                              <img
+                                src={trustImage}
+                                alt="Trusted Partnership"
+                                className="w-full h-full object-cover"
+                              />
+                            </div>
+                            <div className="p-8 space-y-3">
+                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <p className="text-lg text-muted-foreground leading-relaxed">
+                                {point.description}
+                              </p>
+                            </div>
+                          </>
+                        ) : point.title === "Talent Development" ? (
+                          <>
+                            <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
+                              <img
+                                src={talentDevelopmentImage}
+                                alt="Talent Development"
+                                className="w-full h-full object-cover"
+                              />
+                            </div>
+                            <div className="p-8 space-y-3">
+                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <p className="text-lg text-muted-foreground leading-relaxed">
+                                {point.description}
+                              </p>
+                            </div>
+                          </>
+                        ) : point.title === "Innovation" ? (
+                          <>
+                            <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
+                              <img
+                                src={innovationImage}
+                                alt="Innovation"
+                                className="w-full h-full object-cover"
+                              />
+                            </div>
+                            <div className="p-8 space-y-3">
+                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <p className="text-lg text-muted-foreground leading-relaxed">
+                                {point.description}
+                              </p>
+                            </div>
+                          </>
+                        ) : (
+                          <>
+                            <div className="w-full h-80 overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5 flex items-center justify-center">
+                              <img
+                                src={inclusiveGrowthImage}
+                                alt="Inclusive Growth"
+                                className="w-full h-full object-cover"
+                              />
+                            </div>
+                            <div className="p-8 space-y-3">
+                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <p className="text-lg text-muted-foreground leading-relaxed">
+                                {point.description}
+                              </p>
+                            </div>
+                          </>
+                        )}
+                      </CardContent>
+                    </Card>
                   </div>
                 ))}
               </div>
@@ -229,18 +225,14 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Mission</span>
                 </div>
 
-                <h2 className="text-[28px] md:text-[28px] lg:text-[28px] font-bold leading-tight text-black">
-                  Empowering our partners with <span className="text-[#1b1b7e]">innovative and inclusive recruitment</span>
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
+                  Empowering our partners with <span className="gradient-text">innovative and inclusive recruitment</span> that fuels <span className="gradient-text">lasting growth</span>
                 </h2>
-
-                <p className="text-[28px] md:text-[28px] lg:text-[28px] font-bold leading-tight text-black max-w-3xl mx-auto">
-                  that fuels <span className="text-[#1b1b7e]">lasting growth</span>
-                </p>
               </div>
 
               <div className="grid md:grid-cols-2 gap-8 mb-16">
                 {missionPoints.map((point, index) => (
-                  <div key={index} className="bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-4 md:p-5 animate-pulse-glow animate-slide-up scroll-mt-24" style={{animationDelay: `${index * 0.2}s`}}>
+                  <div key={index} className="bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl p-4 md:p-5 animate-pulse-glow animate-slide-up scroll-mt-24" style={{ animationDelay: `${index * 0.2}s` }}>
                     <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-secondary/20 border-0 rounded-2xl shadow-xl">
                       <CardContent className="p-0 space-y-0">
                         {point.title === "Excellence in Execution" ? (

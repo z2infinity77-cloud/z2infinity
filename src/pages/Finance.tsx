@@ -73,7 +73,7 @@ const Finance = () => {
                       <span className="text-sm font-medium gradient-text">Financial Services Industry</span>
                     </div>
 
-                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                       Banking &
                       <span className="gradient-text"> Financial Services</span>
                     </h2>

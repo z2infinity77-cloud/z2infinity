@@ -93,7 +93,7 @@ OEMs must focus on localization, digital transformation, and sustainability.`;
                       <span className="text-sm font-medium gradient-text">Automobile Industry</span>
                     </div>
 
-                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                       Automotive &
                       <span className="gradient-text"> Manufacturing</span>
                     </h2>

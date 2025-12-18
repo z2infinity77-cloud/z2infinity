@@ -97,8 +97,8 @@ const EventsAndInsights = () => {
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
-          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
@@ -122,7 +122,7 @@ const EventsAndInsights = () => {
               {/* Stats Section */}
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 pt-16 border-t border-border/50">
                 {stats.map((stat, index) => (
-                  <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
+                  <div key={index} className="space-y-2 animate-fade-in" style={{ animationDelay: `${index * 0.2}s` }}>
                     <div className="flex items-center justify-center mb-2">
                       <stat.icon className="h-8 w-8 text-white mr-3 drop-shadow" />
                     </div>
@@ -145,19 +145,19 @@ const EventsAndInsights = () => {
                 <span className="text-sm font-medium text-accent">Featured Events</span>
               </div>
 
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                 Don't Miss These
                 <span className="gradient-text"> Opportunities</span>
               </h2>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                 Join industry experts and fellow professionals in these transformative learning experiences
               </p>
             </div>
 
             <div className="space-y-12 max-w-6xl mx-auto">
               {upcomingEvents.map((event, index) => (
-                <Card key={index} className={`overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up ${event.featured ? 'ring-2 ring-primary/20 shadow-xl' : ''}`} style={{animationDelay: `${index * 0.2}s`}}>
+                <Card key={index} className={`overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up ${event.featured ? 'ring-2 ring-primary/20 shadow-xl' : ''}`} style={{ animationDelay: `${index * 0.2}s` }}>
                   <div className="grid md:grid-cols-5 gap-0">
                     <div className="md:col-span-2 relative aspect-video md:aspect-auto">
                       <img
@@ -231,19 +231,19 @@ const EventsAndInsights = () => {
                 <span className="text-sm font-medium gradient-text">Latest Insights</span>
               </div>
 
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                 Stay
                 <span className="gradient-text"> Informed</span>
               </h2>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                 Discover actionable insights and expert perspectives on modern talent management
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
               {articles.map((article, index) => (
-                <Card key={index} className={`overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up ${article.featured ? 'ring-2 ring-primary/20 shadow-xl' : ''}`} style={{animationDelay: `${index * 0.1}s`}}>
+                <Card key={index} className={`overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 animate-slide-up ${article.featured ? 'ring-2 ring-primary/20 shadow-xl' : ''}`} style={{ animationDelay: `${index * 0.1}s` }}>
                   <div className="relative aspect-video overflow-hidden">
                     <img
                       src={article.image}
@@ -299,7 +299,7 @@ const EventsAndInsights = () => {
 
           {/* Decorative Elements */}
           <div className="absolute top-8 left-8 w-24 h-24 bg-gradient-to-br from-accent/10 to-primary/10 rounded-full animate-float"></div>
-          <div className="absolute bottom-8 right-8 w-20 h-20 bg-gradient-to-br from-primary/10 to-accent/10 rounded-full animate-float" style={{animationDelay: '3s'}}></div>
+          <div className="absolute bottom-8 right-8 w-20 h-20 bg-gradient-to-br from-primary/10 to-accent/10 rounded-full animate-float" style={{ animationDelay: '3s' }}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
@@ -307,12 +307,12 @@ const EventsAndInsights = () => {
                 <span className="text-sm font-medium gradient-text">Stay Connected</span>
               </div>
 
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold mb-6">
                 Don't Miss Our Next
                 <span className="gradient-text"> Event or Insight</span>
               </h2>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
                 Subscribe to stay updated on all upcoming webinars, workshops, and the latest insights in people management.
                 Be the first to know about new opportunities to grow your skills.
               </p>

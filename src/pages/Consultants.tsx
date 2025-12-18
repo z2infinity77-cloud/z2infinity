@@ -4,7 +4,7 @@ import { Mail, Phone, Users, Award, TrendingUp, ArrowRight, Briefcase, Target } 
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import consultantsImage from "@/images/consulting3.png";
+import consultantsImage from "@/images/consulting 13.png";
 
 const Consultants = () => {
   const stats = [
@@ -41,17 +41,17 @@ const Consultants = () => {
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative min-h-[65vh] flex items-center justify-center py-3 md:py-6 lg:py-8 overflow-hidden">
-        {/* Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{
-            backgroundImage: `url(${consultantsImage})`,
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${consultantsImage})`,
               backgroundPosition: "center 45%",
               backgroundSize: "cover"
-          }}
-        ></div>
+            }}
+          ></div>
 
-        {/* Background Elements */}
+          {/* Background Elements */}
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/55 via-slate-900/30 to-slate-800/20"></div>
           <div
             className="absolute inset-0"
@@ -64,8 +64,8 @@ const Consultants = () => {
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
-          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
@@ -88,7 +88,7 @@ const Consultants = () => {
               {/* Stats Section */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-white/30">
                 {stats.map((stat, index) => (
-                  <div key={index} className="space-y-2 animate-fade-in" style={{animationDelay: `${index * 0.2}s`}}>
+                  <div key={index} className="space-y-2 animate-fade-in" style={{ animationDelay: `${index * 0.2}s` }}>
                     <div className="flex items-center justify-center mb-2">
                       <stat.icon className="h-8 w-8 text-white mr-3 drop-shadow-lg" />
                     </div>
@@ -113,7 +113,7 @@ const Consultants = () => {
                   <span className="text-sm font-medium gradient-text">Our Founder</span>
                 </div>
 
-                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                   Our
                   <span className="gradient-text"> Consultant</span>
                 </h2>
@@ -176,7 +176,7 @@ const Consultants = () => {
                   <span className="text-sm font-medium gradient-text">Our Team</span>
                 </div>
 
-                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                   About
                   <span className="gradient-text"> Our Team</span>
                 </h2>
@@ -233,12 +233,12 @@ const Consultants = () => {
                   <span className="text-sm font-medium gradient-text">Get In Touch</span>
                 </div>
 
-                <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                   Ready to Work
                   <span className="gradient-text"> With Us?</span>
                 </h2>
 
-                <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+                <p className="text-sm md:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
                   Connect with our expert team to discover how we can help you achieve your
                   <span className="text-primary font-semibold"> talent management goals</span>.
                 </p>

@@ -88,7 +88,7 @@ Looking ahead, the future of retail and e-commerce will be define cohesive journ
                       <span className="text-sm font-medium gradient-text">Retail Industry</span>
                     </div>
 
-                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                       <span className="text-foreground">Retail</span> <span className="gradient-text">& E-commerce</span>
                     </h2>
                   </div>

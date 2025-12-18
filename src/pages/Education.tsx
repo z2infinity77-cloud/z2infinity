@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
-import educationImage from "@/images/education 5.jpg";
+import educationImage from "@/images/education 13.png";
 
 const Education = () => {
   const content = `The education industry is a vast and dynamic sector that includes organizations and businesses dedicated to providing products and services that support teaching and learning at all levels—from early childhood education to higher education and lifelong learning. It encompasses both public and private institutions such as schools, colleges, and universities, as well as companies that offer educational technology, training, and support services. Key components of the industry include educational institutions (public and private K–12 schools, charter schools, community colleges, universities, and vocational centers), supplemental education services (such as tutoring centers, test preparation providers, and after-school programs), and products ranging from traditional textbooks and school supplies to digital tools like educational software and online learning platforms. A particularly fast-growing segment is educational technology (EdTech), which provides software, hardware, and online platforms to facilitate learning, communication, and administration in educational environments. Additionally, the sector involves government bodies that regulate and oversee educational standards, as well as corporate and professional development programs that enhance workforce skills through training and executive education.
@@ -25,8 +25,8 @@ The education industry plays a crucial role in the economic development of both 
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
-          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 right-12 w-10 h-10 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-12 left-1/4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
@@ -73,7 +73,7 @@ The education industry plays a crucial role in the economic development of both 
                       <span className="text-sm font-medium gradient-text">Education Industry</span>
                     </div>
 
-                    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
+                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                       Education &
                       <span className="gradient-text"> Training</span>
                     </h2>
