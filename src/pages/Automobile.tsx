@@ -99,7 +99,7 @@ OEMs must focus on localization, digital transformation, and sustainability.`;
                     </h2>
                   </div>
 
-                  <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
+                  <div className="prose max-w-none text-muted-foreground leading-relaxed">
                     {content.split('\n\n').map((paragraph, index) => (
                       <p key={index} className="mb-4">
                         {paragraph.trim()}

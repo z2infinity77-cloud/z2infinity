@@ -171,7 +171,7 @@ const Expertise = () => {
                       </div>
                       <div className="md:col-span-2 p-6 md:p-8">
                         <CardContent className="p-0 space-y-4">
-                          <p className="text-base text-muted-foreground leading-relaxed">
+                          <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                             {service.description}
                           </p>
 

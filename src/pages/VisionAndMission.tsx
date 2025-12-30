@@ -149,7 +149,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>
@@ -165,7 +165,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>
@@ -181,7 +181,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>
@@ -197,7 +197,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>
@@ -246,7 +246,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>
@@ -262,7 +262,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>
@@ -278,7 +278,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>
@@ -294,7 +294,7 @@ const VisionAndMission = () => {
                             </div>
                             <div className="p-8 space-y-3">
                               <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
-                              <p className="text-lg text-muted-foreground leading-relaxed">
+                              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
                             </div>

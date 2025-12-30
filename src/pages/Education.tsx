@@ -79,7 +79,7 @@ The education industry plays a crucial role in the economic development of both 
                     </h2>
                   </div>
 
-                  <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
+                  <div className="prose max-w-none text-muted-foreground leading-relaxed">
                     {content.split('\n\n').map((paragraph, index) => (
                       <p key={index} className="mb-4">
                         {paragraph.trim()}

@@ -122,23 +122,23 @@ const Consultants = () => {
               <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
                 <CardContent className="p-8 md:p-12 space-y-8">
                   <div className="space-y-6">
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       With over more than <span className="text-foreground font-bold">two decades of rich organizational experience</span>,
                       has played a pivotal role in shaping HR and talent strategies across diverse industries.
                     </p>
 
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       He was instrumental in laying the foundation of the company, serving on the <span className="text-foreground font-semibold">core leadership team</span> to
                       design HR strategies, Talent Acquisition strategies, Organizational structures, and employee policies. He spearheaded initiatives
                       in compensation design, workforce planning, HR automation, and leadership development.
                     </p>
 
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       His previous experience involves <span className="text-foreground font-semibold">end-to-end HR operations nationwide</span>, leading the talent acquisition,
                       campus hiring, leadership assessments, induction programs, and compensation structuring for mid and senior roles.
                     </p>
 
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       His early career in Executive Search firms further enriched his consulting expertise, giving him a unique blend of
                       <span className="text-foreground font-semibold"> Industry depth and Advisory Experience</span>. This combination of strategic HR leadership and
                       Consulting acumen positions him strongly to deliver exceptional value through his own executive search firm{" "}
@@ -185,21 +185,21 @@ const Consultants = () => {
               <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
                 <CardContent className="p-8 md:p-12 space-y-8">
                   <div className="space-y-6">
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       The team at <span className="gradient-text font-bold" style={{ fontFamily: 'Candara, sans-serif' }}>Z2INFINITY CONSULTANTS</span> brings
                       together over <span className="text-foreground font-bold">two decades of exclusive experience</span> working with some of India's most
                       respected executive search firms. This collective background has enhanced their ability to manage complex mandates for mid and
                       senior-level roles across a wide spectrum of industries.
                     </p>
 
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       Their extensive exposure across industries and sectors have equipped them with a{" "}
                       <span className="text-foreground font-semibold">deep and refined understanding of industry specific talent needs</span>, organization
                       dynamics and leadership competencies. The team brings immediate value to every assignment they take on. Their expertise allows them
                       to quickly grasp client requirements and deliver results with minimal turnaround time.
                     </p>
 
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       The ability to combine <span className="text-foreground font-semibold">speed with precision</span> has earned them a reputation for
                       professionalism and strategic insight, making them trusted partners for organizations seeking impactful leadership talent.
                     </p>
