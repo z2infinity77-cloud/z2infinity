@@ -172,7 +172,14 @@ const Expertise = () => {
                       <div className="md:col-span-2 p-6 md:p-8">
                         <CardContent className="p-0 space-y-4">
                           <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                            {service.description}
+                            {service.description.split('Z2Infinity').map((part, index, array) => (
+                              index < array.length - 1 ? (
+                                <span key={index}>
+                                  {part}
+                                  <span style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span>
+                                </span>
+                              ) : part
+                            ))}
                           </p>
 
                           <div className="space-y-4">

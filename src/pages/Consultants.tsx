@@ -254,8 +254,8 @@ const Consultants = () => {
                     <div className="space-y-4 pt-4">
                       <div className="flex items-center justify-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5">
                         <Mail className="h-5 w-5 text-primary" />
-                        <a href="mailto:z2infinity1@gmail.com" className="text-lg font-medium text-foreground hover:gradient-text transition-all">
-                          z2infinity1@gmail.com
+                        <a href="mailto:connect@z2infinityconsultants.net" className="text-lg font-medium text-foreground hover:gradient-text transition-all">
+                          connect@z2infinityconsultants.net
                         </a>
                       </div>
 

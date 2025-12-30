@@ -18,8 +18,8 @@ const Footer = () => {
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
               </div>
               <div className="flex flex-col">
-                <span className="text-2xl font-bold text-primary">Z2Infinity</span>
-                <span className="text-sm font-medium text-primary tracking-wider">CONSULTANTS</span>
+                <span className="text-2xl font-bold text-primary" style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span>
+                <span className="text-sm font-medium text-primary tracking-wider" style={{ fontFamily: 'Candara, sans-serif' }}>CONSULTANTS</span>
               </div>
             </div>
             <p className="text-muted-foreground leading-relaxed">
@@ -116,7 +116,7 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="space-y-1">
               <p className="text-sm text-muted-foreground">
-                &copy; {new Date().getFullYear()} Z2Infinity. All rights reserved.
+                &copy; {new Date().getFullYear()} <span style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span>. All rights reserved.
               </p>
               <p className="text-xs text-muted-foreground">
                 GST: 07AAEFZ2254R1ZI

@@ -27,8 +27,8 @@ const Navigation = () => {
               <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
             </div>
             <div className="flex flex-col">
-              <span className="text-lg md:text-xl font-bold text-primary transition-all group-hover:scale-105">Z2Infinity</span>
-              <span className="text-xs font-medium text-primary tracking-wider">CONSULTANTS</span>
+              <span className="text-lg md:text-xl font-bold text-primary transition-all group-hover:scale-105" style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span>
+              <span className="text-xs font-medium text-primary tracking-wider" style={{ fontFamily: 'Candara, sans-serif' }}>CONSULTANTS</span>
             </div>
           </Link>
 

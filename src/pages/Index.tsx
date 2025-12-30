@@ -147,7 +147,7 @@ const Index = () => {
                   </div>
 
                   <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                    At Z2Infinity, we blend deep industry insight, data-driven methodologies, and a keen understanding of cultural fit.
+                    At <span style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span>, we blend deep industry insight, data-driven methodologies, and a keen understanding of cultural fit.
                     We're distinctively designed to meet the evolving demands of both corporates and startups, delivering candidates who
                     not only meet technical requirements but also accelerate business transformation.
                   </p>
@@ -206,7 +206,7 @@ const Index = () => {
 
               <p className="text-sm md:text-base text-muted-foreground max-w-4xl mx-auto leading-relaxed">
                 We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.
-                To provide clients with specialized search solutions, Z2Infinity has developed expertise in the following industries
+                To provide clients with specialized search solutions, <span style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span> has developed expertise in the following industries
               </p>
             </div>
 
