@@ -138,7 +138,7 @@ const Index = () => {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div className="space-y-8">
                   <div className="space-y-4">
-                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+                    <h2 className="text-2xl font-bold leading-tight">
                       About Our
                       <span className="gradient-text"> Team</span> and
                       <span className="gradient-text"> Approach</span>
@@ -199,7 +199,7 @@ const Index = () => {
                 <span className="text-xs font-medium gradient-text">Industry Expertise</span>
               </div>
 
-              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+              <h2 className="text-2xl font-bold leading-tight">
                 Industry
                 <span className="gradient-text"> Specialization</span>
               </h2>
@@ -233,7 +233,7 @@ const Index = () => {
                             </div>
 
                             <div className="space-y-1">
-                              <h3 className="text-base md:text-lg font-bold text-foreground group-hover:gradient-text transition-all duration-300">
+                              <h3 className="text-2xl font-bold leading-tight text-foreground group-hover:gradient-text transition-all duration-300">
                                 {industry.title}
                               </h3>
                               <p className="text-muted-foreground group-hover:text-foreground/80 transition-colors text-xs md:text-sm">

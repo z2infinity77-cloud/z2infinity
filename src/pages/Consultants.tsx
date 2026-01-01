@@ -70,11 +70,6 @@ const Consultants = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full bg-white/10 border border-white/30 backdrop-blur-md mb-2 shadow-lg">
-                <Users className="h-4 w-4 mr-2 text-white" />
-                <span className="text-sm font-medium text-white">Expert Team</span>
-              </div>
-
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
                 <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Meet Our</span>
                 <br />
@@ -114,7 +109,7 @@ const Consultants = () => {
                   <span className="text-sm font-medium gradient-text">Our Founder</span>
                 </div>
 
-                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+                <h2 className="text-2xl font-bold leading-tight">
                   Our
                   <span className="gradient-text"> Consultant</span>
                 </h2>
@@ -148,7 +143,7 @@ const Consultants = () => {
                   </div>
 
                   <div className="space-y-4 pt-6 border-t border-border/50">
-                    <h3 className="text-xl font-bold gradient-text">Areas of Expertise:</h3>
+                    <h3 className="text-2xl font-bold leading-tight gradient-text">Areas of Expertise:</h3>
                     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
                       {founderExpertise.map((skill, index) => (
                         <div key={index} className="flex items-center space-x-2 p-3 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5 hover:from-primary/10 hover:to-accent/10 transition-all duration-300">
@@ -177,7 +172,7 @@ const Consultants = () => {
                   <span className="text-sm font-medium gradient-text">Our Team</span>
                 </div>
 
-                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+                <h2 className="text-2xl font-bold leading-tight">
                   About
                   <span className="gradient-text"> Our Team</span>
                 </h2>
@@ -207,7 +202,7 @@ const Consultants = () => {
                   </div>
 
                   <div className="space-y-4 pt-6 border-t border-border/50">
-                    <h3 className="text-xl font-bold gradient-text">Industries We Serve:</h3>
+                    <h3 className="text-2xl font-bold leading-tight gradient-text">Industries We Serve:</h3>
                     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                       {industries.map((industry, index) => (
                         <div key={index} className="flex items-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5 hover:from-primary/10 hover:to-accent/10 transition-all duration-300">
@@ -234,7 +229,7 @@ const Consultants = () => {
                   <span className="text-sm font-medium gradient-text">Get In Touch</span>
                 </div>
 
-                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+                <h2 className="text-2xl font-bold leading-tight">
                   Ready to Work
                   <span className="gradient-text"> With Us?</span>
                 </h2>

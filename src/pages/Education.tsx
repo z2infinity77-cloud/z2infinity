@@ -73,7 +73,7 @@ The education industry plays a crucial role in the economic development of both 
                       <span className="text-sm font-medium gradient-text">Education Industry</span>
                     </div>
 
-                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+                    <h2 className="text-2xl font-bold leading-tight">
                       Education &
                       <span className="gradient-text"> Training</span>
                     </h2>

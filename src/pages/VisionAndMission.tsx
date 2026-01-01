@@ -94,11 +94,6 @@ const VisionAndMission = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-5xl mx-auto text-center space-y-4 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full bg-black/30 backdrop-blur-md border border-white/20 mb-2 shadow-lg">
-                <Eye className="h-4 w-4 mr-2 text-white" />
-                <span className="text-sm font-medium text-white drop-shadow-md">Our Foundation</span>
-              </div>
-
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
                 <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Vision</span>
                 <br />
@@ -128,7 +123,7 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Vision</span>
                 </div>
 
-                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
+                <h2 className="text-2xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
                   Aim to be trusted partners in building a <span className="gradient-text">dynamic workplace</span> where talent thrives and <span className="gradient-text">business succeeds</span>.
                 </h2>
               </div>
@@ -148,7 +143,7 @@ const VisionAndMission = () => {
                               />
                             </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -164,7 +159,7 @@ const VisionAndMission = () => {
                               />
                             </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -180,7 +175,7 @@ const VisionAndMission = () => {
                               />
                             </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -194,9 +189,9 @@ const VisionAndMission = () => {
                                 alt="Inclusive Growth"
                                 className="w-full h-full object-cover"
                               />
-                            </div>
+            </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -225,7 +220,7 @@ const VisionAndMission = () => {
                   <span className="text-sm font-medium gradient-text">Our Mission</span>
                 </div>
 
-                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
+                <h2 className="text-2xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
                   Empowering our partners with <span className="gradient-text">innovative and inclusive recruitment</span> that fuels <span className="gradient-text">lasting growth</span>
                 </h2>
               </div>
@@ -245,7 +240,7 @@ const VisionAndMission = () => {
                               />
                             </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -261,7 +256,7 @@ const VisionAndMission = () => {
                               />
                             </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -277,7 +272,7 @@ const VisionAndMission = () => {
                               />
                             </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -293,7 +288,7 @@ const VisionAndMission = () => {
                               />
                             </div>
                             <div className="p-8 space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
@@ -305,7 +300,7 @@ const VisionAndMission = () => {
                               <point.icon className="h-8 w-8 text-white" />
                             </div>
                             <div className="space-y-3">
-                              <h3 className="text-2xl font-bold gradient-text">{point.title}</h3>
+                              <h3 className="text-2xl font-bold leading-tight gradient-text">{point.title}</h3>
                               <p className="text-lg text-muted-foreground leading-relaxed">
                                 {point.description}
                               </p>
