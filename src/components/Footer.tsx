@@ -12,14 +12,25 @@ const Footer = () => {
       <div className="container mx-auto px-4 py-16 relative">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-6 md:col-span-1">
-            <div className="flex items-center space-x-3 group">
+            <div className="flex items-center space-x-0.01 group">
               <div className="relative">
-                <img src={logo} alt="Z2Infinity" className="h-16 transition-transform group-hover:scale-105" />
+                <img src={logo} alt="Z2Infinity" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
               </div>
-              <div className="flex flex-col">
-                <span className="text-2xl font-bold text-primary" style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span>
-                <span className="text-sm font-medium text-primary tracking-wider" style={{ fontFamily: 'Candara, sans-serif' }}>CONSULTANTS</span>
+              <div className="flex flex-col relative" style={{ lineHeight: '0.00' }}>
+                <span className="text-xl md:text-2xl font-bold text-primary transition-all group-hover:scale-105" style={{ fontFamily: 'Candara, sans-serif' }}>
+                  Z<span className="font-bold" style={{ position: 'relative', top: '0.00em' }}>2</span> Infinity
+                </span>
+                <span
+                  className="text-[0.8rem] md:text-[0.9rem] font-bold text-primary"
+                  style={{
+                    fontFamily: 'Candara',
+                    marginLeft: '0.95em',
+                    letterSpacing: '0.04em'
+                  }}
+                >
+                  Consultants
+                </span>
               </div>
             </div>
             <p className="text-muted-foreground leading-relaxed">

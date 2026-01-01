@@ -19,16 +19,27 @@ const Navigation = () => {
 
   return (
     <nav className="sticky top-0 z-50 bg-background backdrop-blur-lg supports-[backdrop-filter]:bg-background/90 border-b border-border/50 shadow-sm">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-8">
         <div className="flex items-center justify-between h-14 md:h-16">
-          <Link to="/" className="flex items-center space-x-2 group">
+          <Link to="/" className="flex items-center space-x-0.01 group">
             <div className="relative">
               <img src={logo} alt="Z2Infinity Logo" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
               <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
             </div>
-            <div className="flex flex-col">
-              <span className="text-lg md:text-xl font-bold text-primary transition-all group-hover:scale-105" style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span>
-              <span className="text-xs font-medium text-primary tracking-wider" style={{ fontFamily: 'Candara, sans-serif' }}>CONSULTANTS</span>
+            <div className="flex flex-col relative" style={{ lineHeight: '0.00' }}>
+              <span className="text-xl md:text-2xl font-bold text-primary transition-all group-hover:scale-105" style={{ fontFamily: 'Candara, sans-serif' }}>
+                Z<span className="font-bold" style={{ position: 'relative', top: '0.00em' }}>2</span> Infinity
+              </span>
+              <span
+                className="text-[0.8rem] md:text-[0.9rem] font-bold text-primary"
+                style={{
+                  fontFamily: 'Candara',
+                  marginLeft: '0.95em',
+                  letterSpacing: '0.04em'
+                }}
+              >
+                Consultants
+              </span>
             </div>
           </Link>
 
@@ -38,7 +49,7 @@ const Navigation = () => {
               <Link
                 key={item.name}
                 to={item.path}
-                className={`relative px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
+                className={`relative px-4 py-2 rounded-lg text-base font-medium transition-all duration-300 ${
                   isActive(item.path)
                     ? "text-primary bg-gradient-to-r from-primary/10 to-accent/10 shadow-sm"
                     : "text-foreground hover:text-primary hover:bg-secondary/50 hover:scale-105"
@@ -72,7 +83,7 @@ const Navigation = () => {
                 <Link
                   key={item.name}
                   to={item.path}
-                  className={`px-4 py-3 mx-2 rounded-lg text-sm font-medium transition-all duration-300 ${
+                  className={`px-4 py-3 mx-2 rounded-lg text-base font-medium transition-all duration-300 ${
                     isActive(item.path)
                       ? "text-primary bg-gradient-to-r from-primary/10 to-accent/10 shadow-sm"
                       : "text-foreground hover:text-primary hover:bg-secondary/50 hover:scale-105"

@@ -5,6 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import consultantsImage from "@/images/consulting 13.png";
+import logo from "@/assets/z2infinity-logo.png";
 
 const Consultants = () => {
   const stats = [
@@ -247,9 +248,27 @@ const Consultants = () => {
               <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
                 <CardContent className="p-8 md:p-10">
                   <div className="text-center space-y-6">
-                    <h3 className="text-3xl font-bold gradient-text" style={{ fontFamily: 'Candara, sans-serif' }}>
-                      Z2INFINITY CONSULTANTS
-                    </h3>
+                    <div className="flex items-center justify-center space-x-0.01 group">
+                      <div className="relative">
+                        <img src={logo} alt="Z2Infinity Logo" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
+                        <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
+                      </div>
+                      <div className="flex flex-col relative" style={{ lineHeight: '0.00' }}>
+                        <span className="text-xl md:text-2xl font-bold text-primary transition-all group-hover:scale-105" style={{ fontFamily: 'Candara, sans-serif' }}>
+                          Z<span className="font-bold" style={{ position: 'relative', top: '0.00em' }}>2</span> Infinity
+                        </span>
+                        <span
+                          className="text-[0.8rem] md:text-[0.9rem] font-bold text-primary"
+                          style={{
+                            fontFamily: 'Candara',
+                            marginLeft: '0.95em',
+                            letterSpacing: '0.04em'
+                          }}
+                        >
+                          Consultants
+                        </span>
+                      </div>
+                    </div>
 
                     <div className="space-y-4 pt-4">
                       <div className="flex items-center justify-center space-x-3 p-4 rounded-lg bg-gradient-to-r from-primary/5 to-accent/5">
