@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-import { Facebook, Twitter, Linkedin } from "lucide-react";
+import { Facebook, Twitter, Linkedin, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/z2infinity-logo.png";
+import logo3 from "@/images/logo3.png";
 
 const Footer = () => {
   return (
@@ -17,21 +18,7 @@ const Footer = () => {
                 <img src={logo} alt="Z2Infinity" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
               </div>
-              <div className="flex flex-col relative" style={{ lineHeight: '0.00' }}>
-                <span className="text-xl md:text-2xl font-bold text-primary transition-all group-hover:scale-105" style={{ fontFamily: 'Candara, sans-serif' }}>
-                  Z<span className="font-bold" style={{ position: 'relative', top: '0.00em' }}>2</span> Infinity
-                </span>
-                <span
-                  className="text-[0.8rem] md:text-[0.9rem] font-bold text-primary"
-                  style={{
-                    fontFamily: 'Candara',
-                    marginLeft: '0.95em',
-                    letterSpacing: '0.04em'
-                  }}
-                >
-                  Consultants
-                </span>
-              </div>
+              <img src={logo3} alt="Z2 Infinity Consultants" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
             </div>
             <p className="text-muted-foreground leading-relaxed">
               Connecting talent with opportunities for growth and success. Building bridges between exceptional professionals and forward-thinking organizations.
@@ -80,15 +67,15 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/insights" className="text-muted-foreground hover:text-primary hover:translate-x-1 transition-all duration-300 flex items-center group">
+                <Link to="/vision-mission" className="text-muted-foreground hover:text-primary hover:translate-x-1 transition-all duration-300 flex items-center group">
                   <span className="w-1.5 h-1.5 bg-primary/50 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
-                  Insights
+                  Vision & Mission
                 </Link>
               </li>
               <li>
-                <Link to="/events" className="text-muted-foreground hover:text-primary hover:translate-x-1 transition-all duration-300 flex items-center group">
+                <Link to="/consultants" className="text-muted-foreground hover:text-primary hover:translate-x-1 transition-all duration-300 flex items-center group">
                   <span className="w-1.5 h-1.5 bg-primary/50 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
-                  Events
+                  Consultants
                 </Link>
               </li>
             </ul>
@@ -115,10 +102,15 @@ const Footer = () => {
             <p className="text-muted-foreground text-sm leading-relaxed">
               Ready to transform your team? Let's start a conversation about your talent needs.
             </p>
-            <div className="pt-2">
-              <Button size="sm" className="bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90">
-                Get In Touch
-              </Button>
+            <div className="space-y-3 pt-2">
+              <a href="mailto:connect@z2infinityconsultants.net" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors">
+                <Mail className="h-4 w-4" />
+                <span className="text-sm">connect@z2infinityconsultants.net</span>
+              </a>
+              <a href="tel:+919871418877" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors">
+                <Phone className="h-4 w-4" />
+                <span className="text-sm">+91-9871418877</span>
+              </a>
             </div>
           </div>
         </div>

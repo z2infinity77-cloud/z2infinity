@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import consultantsImage from "@/images/consulting 13.png";
 import logo from "@/assets/z2infinity-logo.png";
+import logo3 from "@/images/logo3.png";
 
 const Consultants = () => {
   const stats = [
@@ -248,21 +249,7 @@ const Consultants = () => {
                         <img src={logo} alt="Z2Infinity Logo" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
                         <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity blur-sm"></div>
                       </div>
-                      <div className="flex flex-col relative" style={{ lineHeight: '0.00' }}>
-                        <span className="text-xl md:text-2xl font-bold text-primary transition-all group-hover:scale-105" style={{ fontFamily: 'Candara, sans-serif' }}>
-                          Z<span className="font-bold" style={{ position: 'relative', top: '0.00em' }}>2</span> Infinity
-                        </span>
-                        <span
-                          className="text-[0.8rem] md:text-[0.9rem] font-bold text-primary"
-                          style={{
-                            fontFamily: 'Candara',
-                            marginLeft: '0.95em',
-                            letterSpacing: '0.04em'
-                          }}
-                        >
-                          Consultants
-                        </span>
-                      </div>
+                      <img src={logo3} alt="Z2 Infinity Consultants" className="h-8 md:h-10 transition-transform group-hover:scale-105" />
                     </div>
 
                     <div className="space-y-4 pt-4">
