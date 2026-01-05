@@ -4,7 +4,7 @@ import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle } from "luc
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
-import expertImage from "@/images/expertes13.png";
+import expertImage from "@/images/experteis 19.png";
 import talentAcquisitionImage from "@/images/talent 12.png";
 import executiveSearchImage from "@/images/seacrch 12.png";
 import recruitmentInsightsImage from "@/images/rec.png";
