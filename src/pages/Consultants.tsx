@@ -1,14 +1,17 @@
+import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, Users, Award, TrendingUp, ArrowRight, Briefcase, Target } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
+import QueryForm from "@/components/QueryForm";
 import consultantsImage from "@/images/consulting 13.png";
 import logo from "@/assets/z2infinity-logo.png";
 import logo3 from "@/images/logo3.png";
 
 const Consultants = () => {
+  const [isQueryFormOpen, setIsQueryFormOpen] = useState(false);
   const stats = [
     { icon: Users, value: "20+", label: "Years of Experience" },
     { icon: Award, value: "500+", label: "Successful Projects" },
@@ -274,7 +277,11 @@ const Consultants = () => {
                     </div>
 
                     <div className="pt-6">
-                      <Button size="lg" className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
+                      <Button
+                        size="lg"
+                        onClick={() => setIsQueryFormOpen(true)}
+                        className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group"
+                      >
                         Schedule Consultation
                         <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                       </Button>
@@ -290,6 +297,7 @@ const Consultants = () => {
       </main>
 
       <Footer />
+      <QueryForm open={isQueryFormOpen} onOpenChange={setIsQueryFormOpen} />
     </div>
   );
 };

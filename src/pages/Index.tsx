@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import teamImage from "@/images/team 3.jpeg";
 import backgroundImage from "@/images/home 12.png";
-import coreValuesImage from "@/images/corevalues4.png";
+import coreValuesImage from "@/images/piller.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
