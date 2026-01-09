@@ -86,7 +86,7 @@ const Consultants = () => {
               </p>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-white/30">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16">
                 {stats.map((stat, index) => (
                   <div key={index} className="space-y-2 animate-fade-in" style={{ animationDelay: `${index * 0.2}s` }}>
                     <div className="flex items-center justify-center mb-2">
