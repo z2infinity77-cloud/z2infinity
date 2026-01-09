@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import expertImage from "@/images/experteis 19.png";
-import experties101Image from "@/images/experties101.png";
+import experties187Image from "@/images/experties187.png";
 import talentAcquisitionImage from "@/images/talent 12.png";
 import executiveSearchImage from "@/images/seacrch 12.png";
 import recruitmentInsightsImage from "@/images/rec.png";
@@ -58,7 +58,7 @@ const Expertise = () => {
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
-              backgroundImage: `url(${experties101Image})`,
+              backgroundImage: `url(${experties187Image})`,
               backgroundPosition: "center 70%",
               backgroundSize: "cover"
             }}
