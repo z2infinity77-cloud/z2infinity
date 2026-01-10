@@ -167,8 +167,8 @@ const Consultants = () => {
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
                 <h2 className="text-2xl font-bold leading-tight">
-                  About
-                  <span className="gradient-text"> Our Team</span>
+                  
+                  <span className="gradient-text"> Partner and Founder</span>
                 </h2>
               </div>
 
@@ -268,7 +268,7 @@ const Consultants = () => {
                         onClick={() => setIsQueryFormOpen(true)}
                         className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group"
                       >
-                        Schedule Consultation
+                        Send Us a Query
                         <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                       </Button>
                     </div>
