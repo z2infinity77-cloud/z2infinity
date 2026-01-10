@@ -4,6 +4,7 @@ import { Target, Users, LineChart, Sparkles, ArrowRight, CheckCircle } from "luc
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
+import { Link } from "react-router-dom";
 import expertImage from "@/images/experteis 19.png";
 import experties195Image from "@/images/experties195.png";
 import talentAcquisitionImage from "@/images/talent 12.png";
@@ -102,10 +103,6 @@ const Expertise = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="text-center space-y-4 mb-12 animate-fade-in">
-              <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                <span className="text-sm font-medium gradient-text">Our Services</span>
-              </div>
-
               <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
                 Comprehensive
                 <span className="gradient-text"> Solutions</span>
@@ -192,11 +189,6 @@ const Expertise = () => {
                               ))}
                             </div>
                           </div>
-
-                          <Button className="bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group mt-6">
-                            Learn More
-                            <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                          </Button>
                         </CardContent>
                       </div>
                     </div>
@@ -206,9 +198,11 @@ const Expertise = () => {
             </div>
 
             <div className="text-center mt-12 animate-fade-in" style={{ animationDelay: '0.8s' }}>
-              <Button size="default" className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                Get Started Today
-                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+              <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
+                <Link to="/consultants#contact">
+                  Get Started Today
+                  <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                </Link>
               </Button>
             </div>
           </div>

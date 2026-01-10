@@ -108,11 +108,6 @@ const Consultants = () => {
           <div className="container mx-auto px-4 relative">
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <Briefcase className="h-4 w-4 mr-2 text-primary" />
-                  <span className="text-sm font-medium gradient-text">Our Founder</span>
-                </div>
-
                 <h2 className="text-2xl font-bold leading-tight">
                   Our
                   <span className="gradient-text"> Consultant</span>
@@ -171,11 +166,6 @@ const Consultants = () => {
           <div className="container mx-auto px-4 relative">
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <Users className="h-4 w-4 mr-2 text-primary" />
-                  <span className="text-sm font-medium gradient-text">Our Team</span>
-                </div>
-
                 <h2 className="text-2xl font-bold leading-tight">
                   About
                   <span className="gradient-text"> Our Team</span>
@@ -187,7 +177,7 @@ const Consultants = () => {
                   <div className="space-y-6">
                     <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       The team at <span className="gradient-text font-bold" style={{ fontFamily: 'Candara, sans-serif' }}>Z2INFINITY CONSULTANTS</span> brings
-                      together over <span className="text-foreground font-bold">two decades of exclusive experience</span> working with some of India's most
+                      together <span className="text-foreground font-bold">exclusive experience</span> working with some of India's most
                       respected executive search firms. This collective background has enhanced their ability to manage complex mandates for mid and
                       senior-level roles across a wide spectrum of industries.
                     </p>
@@ -223,16 +213,12 @@ const Consultants = () => {
         </section>
 
         {/* Contact Information Section */}
-        <section className="py-8 md:py-12 relative overflow-hidden">
+        <section id="contact" className="py-8 md:py-12 relative overflow-hidden">
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-4xl mx-auto">
               <div className="text-center space-y-6 mb-12 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <span className="text-sm font-medium gradient-text">Get In Touch</span>
-                </div>
-
                 <h2 className="text-2xl font-bold leading-tight">
                   Ready to Work
                   <span className="gradient-text"> With Us?</span>

@@ -118,13 +118,9 @@ const VisionAndMission = () => {
           <div className="container mx-auto px-4 relative">
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <Eye className="h-4 w-4 mr-2 text-primary" />
-                  <span className="text-sm font-medium gradient-text">Our Vision</span>
-                </div>
-
+                <h3 className="text-xl md:text-2xl font-bold text-foreground">Vision Statement</h3>
                 <h2 className="text-2xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
-                  Aim to be trusted partners in building a <span className="gradient-text">dynamic workplace</span> where talent thrives and <span className="gradient-text">business succeeds</span>.
+                  "Aim to be trusted partners in building a <span className="gradient-text">dynamic workplace</span> where talent thrives and <span className="gradient-text">business succeeds</span>."
                 </h2>
               </div>
 
@@ -215,13 +211,9 @@ const VisionAndMission = () => {
           <div className="container mx-auto px-4 relative">
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <Target className="h-4 w-4 mr-2 text-primary" />
-                  <span className="text-sm font-medium gradient-text">Our Mission</span>
-                </div>
-
+                <h3 className="text-xl md:text-2xl font-bold text-foreground">Mission Statement</h3>
                 <h2 className="text-2xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
-                  Empowering our partners with <span className="gradient-text">innovative and inclusive recruitment</span> that fuels <span className="gradient-text">lasting growth</span>
+                  "Empowering our partners with <span className="gradient-text">innovative and inclusive recruitment</span> that fuels <span className="gradient-text">lasting growth</span>"
                 </h2>
               </div>
 

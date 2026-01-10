@@ -195,10 +195,6 @@ const Index = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="text-center space-y-3 mb-8 animate-fade-in">
-              <div className="inline-flex items-center px-3 py-1.5 rounded-full badge-cool mb-3">
-                <span className="text-xs font-medium gradient-text">Industry Expertise</span>
-              </div>
-
               <h2 className="text-2xl font-bold leading-tight">
                 Industry
                 <span className="gradient-text"> Specialization</span>
@@ -271,12 +267,6 @@ const Index = () => {
             <div className="max-w-7xl mx-auto">
               {/* Header */}
               <div className="text-center space-y-4 mb-12 animate-fade-in">
-                <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool mb-4">
-                  <Award className="h-4 w-4 mr-2 text-primary" />
-                  <span className="text-sm font-medium gradient-text">Our Values</span>
-                </div>
-
-
               </div>
 
               {/* Main Content */}
