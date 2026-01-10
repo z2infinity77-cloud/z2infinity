@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import consumerImage from "@/images/consumenr 1.jpg";
+import bgImage from "@/images/bg1.png";
 
 const Consumer = () => {
   const content = `The Consumer Durables industry encompasses a wide range of long-lasting goods and home appliances used for domestic purposes, including televisions, refrigerators, air conditioners, and washing machines. It also covers instruments like mobile phones and kitchen appliances such as microwave ovens. The industry can be broadly classified into several categories: White goods (refrigerators, washing machines, air conditioners, and dishwashers), Consumer electronics (televisions, mobile phones, and personal electronic devices), and Kitchen appliances (microwaves, ovens, and other cooking or food preparation tools). Additionally, it includes other household products such as furniture and home furnishings. The demand for consumer durables continues to rise due to factors like increasing disposable income, product premiumization, and shorter replacement cycles, reflecting consumers' growing preference for advanced technology and convenience. In emerging markets such as India, this growth is further driven by a young population, greater rural market penetration, and supportive government initiatives. Looking ahead, the industry's focus is shifting toward developing smart, sustainable, and personalized products to align with evolving consumer needs and lifestyle trends.`;
@@ -17,9 +18,22 @@ const Consumer = () => {
       <main className="flex-1 bg-background">
         {/* Hero Section */}
         <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${bgImage})`,
+              backgroundPosition: "center 30%",
+              backgroundSize: "cover"
+            }}
+          ></div>
+
+          {/* Dark overlay for professional look and text readability */}
+          <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-slate-900/40 to-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--background)/0.60)] via-[hsl(var(--background)/0.30)] to-[hsl(var(--background)/0.20)]"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
@@ -34,15 +48,15 @@ const Consumer = () => {
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Consumer</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Consumer</span>
                 <br />
-                <span className="gradient-text">Durables</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Durables</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
                 Explore opportunities in India's consumer goods sector where
-                <span className="text-primary font-semibold"> technology meets lifestyle</span> and
-                <span className="text-accent font-semibold"> innovation drives convenience</span>.
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> technology meets lifestyle</span> and
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> innovation drives convenience</span>.
               </p>
 
               <div className="flex justify-center pt-6">

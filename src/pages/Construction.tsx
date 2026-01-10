@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import constructionImage from "@/images/Construction 1.jpeg";
+import bgImage from "@/images/bg1.png";
 
 const Construction = () => {
   const content = `The construction industry encompasses the planning and development of a wide range of structures, including residential homes, commercial buildings, mine sites, bridges, tunnels, airports, and roads. In India, it serves as a key driver of economic growth, contributing significantly to the nation's GDP and providing employment to millions. The sector's expansion is largely fueled by government investments in infrastructure such as roads and metro systems, as well as the growing demand for residential and commercial projects driven by rapid urbanization.
@@ -21,9 +22,22 @@ Looking ahead, the future of the construction industry is centered on technology
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${bgImage})`,
+              backgroundPosition: "center 30%",
+              backgroundSize: "cover"
+            }}
+          ></div>
+
+          {/* Dark overlay for professional look and text readability */}
+          <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-slate-900/40 to-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
@@ -38,17 +52,17 @@ Looking ahead, the future of the construction industry is centered on technology
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Construction</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Construction</span>
                 <br />
-                <span className="gradient-text">&</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">&</span>
                 <br />
-                <span className="gradient-text">Infrastructure</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Infrastructure</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
                 Discover opportunities in India's infrastructure boom where
-                <span className="text-primary font-semibold"> development meets innovation</span> and
-                <span className="text-accent font-semibold"> progress builds the future</span>.
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> development meets innovation</span> and
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> progress builds the future</span>.
               </p>
 
               <div className="flex justify-center pt-6">

@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import fmcgImage from "@/images/fmcg5.jpeg";
+import bgImage from "@/images/bg1.png";
 
 const FMCG = () => {
   const content = `FMCG stands for Fast-Moving Consumer Goods, which are products that sell quickly and at relatively low prices. These include packaged foods, beverages, toiletries, cosmetics, cleaning products, and other everyday household items. The FMCG industry is characterized by high sales volumes, rapid inventory turnover, and a wide variety of products designed to meet diverse consumer needs.
@@ -21,9 +22,22 @@ Moreover, the growing preference for sustainable and eco-friendly products is re
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${bgImage})`,
+              backgroundPosition: "center 30%",
+              backgroundSize: "cover"
+            }}
+          ></div>
+
+          {/* Dark overlay for professional look and text readability */}
+          <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-slate-900/40 to-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
@@ -38,15 +52,15 @@ Moreover, the growing preference for sustainable and eco-friendly products is re
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Fast Moving</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Fast Moving</span>
                 <br />
-                <span className="gradient-text">Consumer Goods</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Consumer Goods</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
                 Discover opportunities in India's dynamic FMCG sector where
-                <span className="text-primary font-semibold"> innovation meets consumer demand</span> and
-                <span className="text-accent font-semibold"> growth potential is limitless</span>.
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> innovation meets consumer demand</span> and
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> growth potential is limitless</span>.
               </p>
 
               <div className="flex justify-center pt-6">

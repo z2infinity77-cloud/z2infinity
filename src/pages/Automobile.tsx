@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import automobileImage from "@/images/automobile 1.jpeg";
+import bgImage from "@/images/bg1.png";
 
 const Automobile = () => {
   const content = `The automobile industry encompasses the design, development, manufacturing, and sale of motor vehicles—including passenger cars, commercial vehicles, and two wheelers and three wheelers. It is a vital contributor to both global and national economies, providing employment to millions and supporting related sectors such as steel, electronics, and logistics.
@@ -37,9 +38,22 @@ OEMs must focus on localization, digital transformation, and sustainability.`;
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${bgImage})`,
+              backgroundPosition: "center 30%",
+              backgroundSize: "cover"
+            }}
+          ></div>
+
+          {/* Dark overlay for professional look and text readability */}
+          <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-slate-900/40 to-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
@@ -54,17 +68,17 @@ OEMs must focus on localization, digital transformation, and sustainability.`;
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Automotive</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Automotive</span>
                 <br />
-                <span className="gradient-text">&</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">&</span>
                 <br />
-                <span className="gradient-text">Manufacturing</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Manufacturing</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
                 Explore opportunities in India's automotive revolution where
-                <span className="text-primary font-semibold"> mobility meets innovation</span> and
-                <span className="text-accent font-semibold"> technology drives the future</span>.
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> mobility meets innovation</span> and
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> technology drives the future</span>.
               </p>
 
               <div className="flex justify-center pt-6">

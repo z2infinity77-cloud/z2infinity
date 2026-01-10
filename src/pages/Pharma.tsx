@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import pharmaImage from "@/images/pharma 1.jpg";
+import bgImage from "@/images/bg1.png";
 
 const Pharma = () => {
   const content = `The pharmaceutical industry encompasses the sector devoted to developing, producing, and marketing drugs and medicines aimed at curing, preventing, or managing diseases. It includes companies that engage in research, conduct extensive testing, manufacture products such as tablets and vaccines, and distribute them to consumers. This industry is a cornerstone of healthcare, ensuring the availability of life-saving and life-sustaining treatments.
@@ -23,9 +24,22 @@ On a global scale, the pharmaceutical industry has a profound economic impact, w
       <main className="flex-1">
         {/* Hero Section */}
         <section className="relative py-3 md:py-6 lg:py-8 overflow-hidden">
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${bgImage})`,
+              backgroundPosition: "center 30%",
+              backgroundSize: "cover"
+            }}
+          ></div>
+
+          {/* Dark overlay for professional look and text readability */}
+          <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-slate-900/40 to-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+
           {/* Background Elements */}
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/8 to-primary/5"></div>
 
           {/* Floating Elements */}
           <div className="absolute top-12 left-8 w-14 h-14 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-float"></div>
@@ -40,17 +54,17 @@ On a global scale, the pharmaceutical industry has a profound economic impact, w
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                <span className="text-foreground">Pharmaceuticals</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Pharmaceuticals</span>
                 <br />
-                <span className="gradient-text">&</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">&</span>
                 <br />
-                <span className="gradient-text">Healthcare</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">Healthcare</span>
               </h1>
 
-              <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+              <p className="text-base md:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
                 Explore opportunities in India's life sciences sector where
-                <span className="text-primary font-semibold"> innovation saves lives</span> and
-                <span className="text-accent font-semibold"> research drives progress</span>.
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> innovation saves lives</span> and
+                <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> research drives progress</span>.
               </p>
 
               <div className="flex justify-center pt-6">
