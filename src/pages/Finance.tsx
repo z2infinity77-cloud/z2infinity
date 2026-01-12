@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import financeImage from "@/images/financial 2.jpeg";
-import bgImage from "@/images/bg1.png";
+import bgImage from "@/images/theme2.png";
 
 const Finance = () => {
   const content = `The financial services industry in India is undergoing rapid expansion, fueled by strong economic growth, increasing digital adoption, and supportive government policies. This sector is highly diversified, encompassing commercial banks, Non-Banking Financial Companies (NBFCs), mutual funds, insurance providers, and a thriving fintech ecosystem. The Indian banking system includes public, private, foreign, and cooperative banks, with commercial banks holding the majority of assets, though private banks are steadily increasing their market share in both lending and deposits. The sector's strong fundamentals—such as high capital adequacy and improved asset quality—have strengthened its resilience. Among the fastest-growing segments are NBFCs, which are expected to outpace banks in growth by 2030 and play a vital role in expanding credit access for retail, rural, and MSME sectors. The insurance industry is also witnessing rapid growth, positioning India as the fifth-largest insurance market in Asia by premium value; reforms such as the increase of the Foreign Direct Investment (FDI) limit to 100% have further enhanced its attractiveness. India's capital markets continue to expand, driven by rising numbers of listed companies and increased participation from both domestic and foreign investors, while the mutual fund industry sees significant growth in assets under management. Meanwhile, India's fintech sector, the third-largest in the world, is powered by a robust digital public infrastructure—including Aadhaar and the Unified Payments Interface (UPI)—and is revolutionizing financial services through innovations in digital lending, wealth management, and seamless payments. Looking ahead, emerging technologies such as 5G, machine learning, artificial intelligence, blockchain, and smart algorithms are expected to further transform how financial institutions operate and engage with clients over the next decade.`;
@@ -55,15 +55,6 @@ const Finance = () => {
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> technology meets finance</span> and
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> innovation drives inclusion</span>.
               </p>
-
-              <div className="flex justify-center pt-6">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Discover Opportunities
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
             </div>
           </div>
         </section>

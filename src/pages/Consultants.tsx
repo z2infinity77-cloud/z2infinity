@@ -14,7 +14,6 @@ const Consultants = () => {
   const [isQueryFormOpen, setIsQueryFormOpen] = useState(false);
   const stats = [
     { icon: Users, value: "20+", label: "Years of Experience" },
-    { icon: Award, value: "500+", label: "Successful Projects" },
     { icon: TrendingUp, value: "98%", label: "Client Satisfaction" }
   ];
 
@@ -86,7 +85,7 @@ const Consultants = () => {
               </p>
 
               {/* Stats Section */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 pt-16">
                 {stats.map((stat, index) => (
                   <div key={index} className="space-y-2 animate-fade-in" style={{ animationDelay: `${index * 0.2}s` }}>
                     <div className="flex items-center justify-center mb-2">
@@ -112,6 +111,7 @@ const Consultants = () => {
                   Our
                   <span className="gradient-text"> Consultant</span>
                 </h2>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
               </div>
 
               <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
@@ -119,7 +119,7 @@ const Consultants = () => {
                   <div className="space-y-6">
                     <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       With over more than <span className="text-foreground font-bold">two decades of rich organizational experience</span>,
-                      has played a pivotal role in shaping HR and talent strategies across diverse industries.
+                      He has played a pivotal role in shaping HR and talent strategies across diverse industries.
                     </p>
 
                     <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
@@ -167,9 +167,10 @@ const Consultants = () => {
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
                 <h2 className="text-2xl font-bold leading-tight">
-                  
+
                   <span className="gradient-text"> Partner and Founder</span>
                 </h2>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
               </div>
 
               <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">

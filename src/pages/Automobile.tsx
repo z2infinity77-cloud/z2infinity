@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import automobileImage from "@/images/automobile 1.jpeg";
-import bgImage from "@/images/bg1.png";
+import bgImage from "@/images/theme2.png";
 
 const Automobile = () => {
   const content = `The automobile industry encompasses the design, development, manufacturing, and sale of motor vehicles—including passenger cars, commercial vehicles, and two wheelers and three wheelers. It is a vital contributor to both global and national economies, providing employment to millions and supporting related sectors such as steel, electronics, and logistics.
@@ -75,15 +75,6 @@ OEMs must focus on localization, digital transformation, and sustainability.`;
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> mobility meets innovation</span> and
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> technology drives the future</span>.
               </p>
-
-              <div className="flex justify-center pt-6">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Discover Opportunities
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
             </div>
           </div>
         </section>

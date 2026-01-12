@@ -107,6 +107,7 @@ const Expertise = () => {
                 Comprehensive
                 <span className="gradient-text"> Solutions</span>
               </h2>
+              <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
 
               <p className="text-sm md:text-base text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                 From talent acquisition to employment branding, we offer end-to-end solutions for your HR needs

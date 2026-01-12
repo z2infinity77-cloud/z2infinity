@@ -199,6 +199,7 @@ const Index = () => {
                 Industry
                 <span className="gradient-text"> Specialization</span>
               </h2>
+              <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
 
               <p className="text-sm md:text-base text-muted-foreground max-w-4xl mx-auto leading-relaxed">
                 We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.

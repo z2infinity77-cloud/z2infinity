@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import educationImage from "@/images/education 13.png";
-import bgImage from "@/images/bg1.png";
+import bgImage from "@/images/theme2.png";
 
 const Education = () => {
   const content = `The education industry is a vast and dynamic sector that includes organizations and businesses dedicated to providing products and services that support teaching and learning at all levels—from early childhood education to higher education and lifelong learning. It encompasses both public and private institutions such as schools, colleges, and universities, as well as companies that offer educational technology, training, and support services. Key components of the industry include educational institutions (public and private K–12 schools, charter schools, community colleges, universities, and vocational centers), supplemental education services (such as tutoring centers, test preparation providers, and after-school programs), and products ranging from traditional textbooks and school supplies to digital tools like educational software and online learning platforms. A particularly fast-growing segment is educational technology (EdTech), which provides software, hardware, and online platforms to facilitate learning, communication, and administration in educational environments. Additionally, the sector involves government bodies that regulate and oversee educational standards, as well as corporate and professional development programs that enhance workforce skills through training and executive education.
@@ -55,15 +55,6 @@ The education industry plays a crucial role in the economic development of both 
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> learning meets innovation</span> and
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> education transforms lives</span>.
               </p>
-
-              <div className="flex justify-center pt-6">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Explore Opportunities
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
             </div>
           </div>
         </section>

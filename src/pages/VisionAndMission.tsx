@@ -119,6 +119,7 @@ const VisionAndMission = () => {
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
                 <h3 className="text-xl md:text-2xl font-bold text-foreground">Vision Statement</h3>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
                 <h2 className="text-2xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
                   "Aim to be trusted partners in building a <span className="gradient-text">dynamic workplace</span> where talent thrives and <span className="gradient-text">business succeeds</span>."
                 </h2>
@@ -212,6 +213,7 @@ const VisionAndMission = () => {
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
                 <h3 className="text-xl md:text-2xl font-bold text-foreground">Mission Statement</h3>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
                 <h2 className="text-2xl font-bold leading-tight text-foreground max-w-4xl mx-auto">
                   "Empowering our partners with <span className="gradient-text">innovative and inclusive recruitment</span> that fuels <span className="gradient-text">lasting growth</span>"
                 </h2>

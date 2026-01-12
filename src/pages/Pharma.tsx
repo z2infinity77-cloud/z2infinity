@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import pharmaImage from "@/images/pharma 1.jpg";
-import bgImage from "@/images/bg1.png";
+import bgImage from "@/images/theme2.png";
 
 const Pharma = () => {
   const content = `The pharmaceutical industry encompasses the sector devoted to developing, producing, and marketing drugs and medicines aimed at curing, preventing, or managing diseases. It includes companies that engage in research, conduct extensive testing, manufacture products such as tablets and vaccines, and distribute them to consumers. This industry is a cornerstone of healthcare, ensuring the availability of life-saving and life-sustaining treatments.
@@ -61,15 +61,6 @@ On a global scale, the pharmaceutical industry has a profound economic impact, w
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> innovation saves lives</span> and
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> research drives progress</span>.
               </p>
-
-              <div className="flex justify-center pt-6">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Discover Opportunities
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
             </div>
           </div>
         </section>

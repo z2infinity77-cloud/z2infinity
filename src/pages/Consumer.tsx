@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import consumerImage from "@/images/consumenr 1.jpg";
-import bgImage from "@/images/bg1.png";
+import bgImage from "@/images/theme2.png";
 
 const Consumer = () => {
   const content = `The Consumer Durables industry encompasses a wide range of long-lasting goods and home appliances used for domestic purposes, including televisions, refrigerators, air conditioners, and washing machines. It also covers instruments like mobile phones and kitchen appliances such as microwave ovens. The industry can be broadly classified into several categories: White goods (refrigerators, washing machines, air conditioners, and dishwashers), Consumer electronics (televisions, mobile phones, and personal electronic devices), and Kitchen appliances (microwaves, ovens, and other cooking or food preparation tools). Additionally, it includes other household products such as furniture and home furnishings. The demand for consumer durables continues to rise due to factors like increasing disposable income, product premiumization, and shorter replacement cycles, reflecting consumers' growing preference for advanced technology and convenience. In emerging markets such as India, this growth is further driven by a young population, greater rural market penetration, and supportive government initiatives. Looking ahead, the industry's focus is shifting toward developing smart, sustainable, and personalized products to align with evolving consumer needs and lifestyle trends.`;
@@ -53,15 +53,6 @@ const Consumer = () => {
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> technology meets lifestyle</span> and
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> innovation drives convenience</span>.
               </p>
-
-              <div className="flex justify-center pt-6">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Discover Opportunities
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
             </div>
           </div>
         </section>

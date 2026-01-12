@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import constructionImage from "@/images/Construction 1.jpeg";
-import bgImage from "@/images/bg1.png";
+import bgImage from "@/images/theme2.png";
 
 const Construction = () => {
   const content = `The construction industry encompasses the planning and development of a wide range of structures, including residential homes, commercial buildings, mine sites, bridges, tunnels, airports, and roads. In India, it serves as a key driver of economic growth, contributing significantly to the nation's GDP and providing employment to millions. The sector's expansion is largely fueled by government investments in infrastructure such as roads and metro systems, as well as the growing demand for residential and commercial projects driven by rapid urbanization.
@@ -59,15 +59,6 @@ Looking ahead, the future of the construction industry is centered on technology
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> development meets innovation</span> and
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> progress builds the future</span>.
               </p>
-
-              <div className="flex justify-center pt-6">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Explore Opportunities
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
             </div>
           </div>
         </section>

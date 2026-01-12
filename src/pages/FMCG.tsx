@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { Link } from "react-router-dom";
 import fmcgImage from "@/images/fmcg5.jpeg";
-import bgImage from "@/images/bg1.png";
+import bgImage from "@/images/theme2.png";
 
 const FMCG = () => {
   const content = `FMCG stands for Fast-Moving Consumer Goods, which are products that sell quickly and at relatively low prices. These include packaged foods, beverages, toiletries, cosmetics, cleaning products, and other everyday household items. The FMCG industry is characterized by high sales volumes, rapid inventory turnover, and a wide variety of products designed to meet diverse consumer needs.
@@ -57,15 +57,6 @@ Moreover, the growing preference for sustainable and eco-friendly products is re
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> innovation meets consumer demand</span> and
                 <span className="text-white font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,1)]"> growth potential is limitless</span>.
               </p>
-
-              <div className="flex justify-center pt-6">
-                <Button size="default" asChild className="px-6 py-2 bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                  <Link to="/expertise">
-                    Explore Opportunities
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </Button>
-              </div>
             </div>
           </div>
         </section>
