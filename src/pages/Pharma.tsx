@@ -74,11 +74,6 @@ On a global scale, the pharmaceutical industry has a profound economic impact, w
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div className="space-y-6">
                   <div className="text-center space-y-6 mb-8 lg:text-left">
-                    <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool">
-                      <Microscope className="h-4 w-4 mr-2 text-primary" />
-                      <span className="text-sm font-medium gradient-text">Pharmaceutical Industry</span>
-                    </div>
-
                     <h2 className="text-2xl font-bold leading-tight">
                       Pharmaceuticals &
                       <span className="gradient-text"> Healthcare</span>

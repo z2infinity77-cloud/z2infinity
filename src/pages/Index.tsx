@@ -194,17 +194,19 @@ const Index = () => {
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-3 mb-8 animate-fade-in">
-              <h2 className="text-2xl font-bold leading-tight">
-                Industry
-                <span className="gradient-text"> Specialization</span>
-              </h2>
-              <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
+            <div className="max-w-5xl mx-auto">
+              <div className="space-y-3 mb-8 animate-fade-in">
+                <h2 className="text-2xl font-bold leading-tight">
+                  Industry
+                  <span className="gradient-text"> Specialization</span>
+                </h2>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
 
-              <p className="text-sm md:text-base text-muted-foreground max-w-4xl mx-auto leading-relaxed">
-                We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.
-                To provide clients with specialized search solutions, <span style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span> has developed expertise in the following industries
-              </p>
+                <p className="text-sm md:text-base text-muted-foreground max-w-4xl leading-relaxed">
+                  We recognize that each industry has its own nuances in terms of management style, hiring practices and compensation norms.
+                  To provide clients with specialized search solutions, <span style={{ fontFamily: 'Candara, sans-serif' }}>Z2Infinity</span> has developed expertise in the following industries
+                </p>
+              </div>
             </div>
 
             <div className="max-w-6xl mx-auto">

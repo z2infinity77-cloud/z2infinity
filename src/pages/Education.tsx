@@ -68,11 +68,6 @@ The education industry plays a crucial role in the economic development of both 
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div className="space-y-6">
                   <div className="text-center space-y-6 mb-8 lg:text-left">
-                    <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool">
-                      <BookOpen className="h-4 w-4 mr-2 text-primary" />
-                      <span className="text-sm font-medium gradient-text">Education Industry</span>
-                    </div>
-
                     <h2 className="text-2xl font-bold leading-tight">
                       Education &
                       <span className="gradient-text"> Training</span>

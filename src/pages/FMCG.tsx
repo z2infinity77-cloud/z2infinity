@@ -70,11 +70,6 @@ Moreover, the growing preference for sustainable and eco-friendly products is re
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div className="space-y-6">
                   <div className="text-center space-y-6 mb-8 lg:text-left">
-                    <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool">
-                      <Package className="h-4 w-4 mr-2 text-primary" />
-                      <span className="text-sm font-medium gradient-text">FMCG Industry</span>
-                    </div>
-
                     <h2 className="text-2xl font-bold leading-tight">
                       Fast-Moving Consumer
                       <span className="gradient-text"> Goods</span>

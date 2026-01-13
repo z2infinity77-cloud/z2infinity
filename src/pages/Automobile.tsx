@@ -88,11 +88,6 @@ OEMs must focus on localization, digital transformation, and sustainability.`;
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div className="space-y-6">
                   <div className="text-center space-y-6 mb-8 lg:text-left">
-                    <div className="inline-flex items-center px-4 py-2 rounded-full badge-cool">
-                      <Car className="h-4 w-4 mr-2 text-primary" />
-                      <span className="text-sm font-medium gradient-text">Automobile Industry</span>
-                    </div>
-
                     <h2 className="text-2xl font-bold leading-tight">
                       Automotive &
                       <span className="gradient-text"> Manufacturing</span>

@@ -108,8 +108,8 @@ const Consultants = () => {
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
                 <h2 className="text-2xl font-bold leading-tight">
-                  Our
-                  <span className="gradient-text"> Consultant</span>
+
+                  <span className="gradient-text"> Partner and Founder</span>
                 </h2>
                 <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
               </div>
@@ -119,7 +119,7 @@ const Consultants = () => {
                   <div className="space-y-6">
                     <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                       With over more than <span className="text-foreground font-bold">two decades of rich organizational experience</span>,
-                      He has played a pivotal role in shaping HR and talent strategies across diverse industries.
+                      he has played a pivotal role in shaping HR and talent strategies across diverse industries.
                     </p>
 
                     <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
@@ -167,8 +167,8 @@ const Consultants = () => {
             <div className="max-w-6xl mx-auto">
               <div className="text-center space-y-6 mb-16 animate-fade-in">
                 <h2 className="text-2xl font-bold leading-tight">
-
-                  <span className="gradient-text"> Partner and Founder</span>
+                  Our
+                  <span className="gradient-text"> Consultant</span>
                 </h2>
                 <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
               </div>
