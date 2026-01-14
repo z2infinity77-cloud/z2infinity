@@ -102,16 +102,18 @@ const Expertise = () => {
           <div className="absolute inset-0 pattern-dots opacity-5"></div>
 
           <div className="container mx-auto px-4 relative">
-            <div className="text-center space-y-4 mb-12 animate-fade-in">
-              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
-                Comprehensive
-                <span className="gradient-text"> Solutions</span>
-              </h2>
-              <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
+            <div className="max-w-5xl mx-auto">
+              <div className="space-y-4 mb-12 animate-fade-in">
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+                  Comprehensive
+                  <span className="gradient-text"> Solutions</span>
+                </h2>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
 
-              <p className="text-sm md:text-base text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                From talent acquisition to employment branding, we offer end-to-end solutions for your HR needs
-              </p>
+                <p className="text-sm md:text-base text-muted-foreground max-w-3xl leading-relaxed">
+                  From talent acquisition to employment branding, we offer end-to-end solutions for your HR needs
+                </p>
+              </div>
             </div>
 
             <div className="space-y-12 max-w-6xl mx-auto">

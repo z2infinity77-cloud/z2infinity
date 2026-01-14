@@ -106,12 +106,12 @@ const Consultants = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-6xl mx-auto">
-              <div className="text-center space-y-6 mb-16 animate-fade-in">
+              <div className="space-y-6 mb-16 animate-fade-in">
                 <h2 className="text-2xl font-bold leading-tight">
 
                   <span className="gradient-text"> Partner and Founder</span>
                 </h2>
-                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
               </div>
 
               <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">
@@ -165,12 +165,12 @@ const Consultants = () => {
 
           <div className="container mx-auto px-4 relative">
             <div className="max-w-6xl mx-auto">
-              <div className="text-center space-y-6 mb-16 animate-fade-in">
+              <div className="space-y-6 mb-16 animate-fade-in">
                 <h2 className="text-2xl font-bold leading-tight">
                   Our
                   <span className="gradient-text"> Consultant</span>
                 </h2>
-                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
+                <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
               </div>
 
               <Card className="overflow-hidden hover-lift bg-gradient-to-br from-card via-card to-muted/20 border border-border/50 shadow-xl animate-slide-up">

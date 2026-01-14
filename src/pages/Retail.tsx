@@ -62,7 +62,7 @@ Looking ahead, the future of retail and e-commerce will be define cohesive journ
                 <br />
                 <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">&</span>
                 <br />
-                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">E-commerce</span>
+                <span className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] font-extrabold">E-Commerce</span>
               </h1>
 
               <p className="text-base md:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed font-medium drop-shadow-[0_3px_8px_rgba(0,0,0,1)]">
@@ -84,7 +84,7 @@ Looking ahead, the future of retail and e-commerce will be define cohesive journ
                 <div className="space-y-6">
                   <div className="text-center space-y-6 mb-8 lg:text-left">
                     <h2 className="text-2xl font-bold leading-tight">
-                      <span className="text-foreground">Retail</span> <span className="gradient-text">& E-commerce</span>
+                      <span className="text-foreground">Retail</span> <span className="gradient-text">& E-Commerce</span>
                     </h2>
                   </div>
 
